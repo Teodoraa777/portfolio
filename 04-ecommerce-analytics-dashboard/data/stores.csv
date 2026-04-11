@@ -1,0 +1,421 @@
+store_id,store_name,platform,category,launch_date,country
+1,Bryant and Sons,WooCommerce,Food & Beverage,2019-01-31,Argentina
+2,Mccoy LLC,WooCommerce,Electronics,2022-05-18,Chile
+3,Morales Group,WooCommerce,Toys,2022-01-05,Costa Rica
+4,"Beasley, Brown and Burton",Shopify,Books,2018-03-11,Argentina
+5,Rodriguez and Sons,Shopify,Pet Supplies,2020-03-31,Mexico
+6,Bautista PLC,Shopify,Health,2021-05-20,Panama
+7,Williams-Thomas,Shopify,Health,2019-07-26,Colombia
+8,Montoya-Black,Shopify,Sports,2020-10-22,Colombia
+9,"Francis, Mendez and Pena",WooCommerce,Sports,2018-04-11,Costa Rica
+10,"Best, Mccoy and Hernandez",Shopify,Sports,2018-02-15,Mexico
+11,Rojas PLC,Shopify,Electronics,2019-09-10,Chile
+12,Schmidt-Oconnell,WooCommerce,Fashion,2021-01-27,Colombia
+13,"Park, Mccormick and Mcdaniel",WooCommerce,Sports,2021-07-19,Chile
+14,Byrd-Webb,WooCommerce,Fashion,2019-09-05,Colombia
+15,Hopkins and Sons,WooCommerce,Beauty,2019-02-19,Brazil
+16,Harrison-Mason,WooCommerce,Beauty,2018-05-10,Mexico
+17,Peterson-Chapman,Shopify,Health,2019-02-27,Colombia
+18,Ramirez Inc,WooCommerce,Pet Supplies,2019-12-05,Costa Rica
+19,Yoder Inc,WooCommerce,Pet Supplies,2018-03-17,Panama
+20,"Gonzales, Turner and Cook",Shopify,Books,2020-11-25,Argentina
+21,Coleman Ltd,Shopify,Health,2018-09-21,Ecuador
+22,"Snyder, Murphy and Martinez",Shopify,Home & Garden,2018-04-18,Mexico
+23,"Wright, Wise and Reed",WooCommerce,Health,2018-06-14,Mexico
+24,Stewart-Martinez,Shopify,Beauty,2020-03-04,Costa Rica
+25,"Stewart, Thompson and Charles",Shopify,Sports,2020-09-25,Ecuador
+26,Reyes-Bell,Shopify,Fashion,2022-04-22,Argentina
+27,Barton LLC,Shopify,Pet Supplies,2019-11-21,Costa Rica
+28,"Lee, Henry and Wilson",Shopify,Food & Beverage,2018-12-29,Brazil
+29,"Smith, Washington and Mccoy",WooCommerce,Beauty,2018-11-08,Panama
+30,Thompson-Santiago,Shopify,Books,2018-06-06,Uruguay
+31,Houston Ltd,Shopify,Home & Garden,2020-09-20,Mexico
+32,"Johnson, Davis and Haley",WooCommerce,Toys,2020-01-05,Uruguay
+33,"Gonzalez, Peters and Wood",Shopify,Toys,2020-01-08,Uruguay
+34,"Blake, White and Shaffer",Shopify,Sports,2021-08-25,Brazil
+35,Andrade Inc,Shopify,Sports,2019-05-05,Chile
+36,"Bradley, Reed and Lane",Shopify,Health,2020-06-25,Peru
+37,Wilkins LLC,WooCommerce,Fashion,2021-08-23,Brazil
+38,"Cooper, Johnson and Prince",WooCommerce,Pet Supplies,2022-02-23,Colombia
+39,"Bryant, Allen and Luna",Shopify,Toys,2021-03-30,Peru
+40,"Wright, Crawford and Fisher",Shopify,Toys,2022-05-19,Uruguay
+41,"Elliott, Robles and Kennedy",WooCommerce,Sports,2020-06-21,Peru
+42,"Villa, Watson and Jacobs",WooCommerce,Fashion,2018-08-09,Panama
+43,Gomez-Gonzalez,Shopify,Sports,2020-09-05,Panama
+44,Christensen-Anderson,Shopify,Beauty,2021-04-08,Peru
+45,Keith LLC,Shopify,Toys,2018-05-19,Peru
+46,Rivera and Sons,WooCommerce,Health,2022-03-08,Ecuador
+47,"Stevens, Stevenson and Diaz",Shopify,Food & Beverage,2022-02-07,Panama
+48,Scott PLC,Shopify,Fashion,2019-07-28,Costa Rica
+49,Pope Ltd,WooCommerce,Beauty,2019-08-31,Colombia
+50,Barron Inc,Shopify,Books,2021-09-29,Mexico
+51,"Bennett, Nicholson and Fisher",WooCommerce,Pet Supplies,2018-12-02,Uruguay
+52,Murray-Mills,Shopify,Books,2019-07-28,Uruguay
+53,"Jones, Williams and Turner",Shopify,Beauty,2018-03-13,Costa Rica
+54,Martin-Page,WooCommerce,Health,2020-04-24,Colombia
+55,Maldonado-Hall,WooCommerce,Health,2018-09-15,Argentina
+56,"Bridges, Powers and Glenn",WooCommerce,Electronics,2019-02-09,Ecuador
+57,"Christensen, Barry and Mathis",WooCommerce,Electronics,2018-11-02,Costa Rica
+58,Romero-Hanson,Shopify,Pet Supplies,2021-05-16,Argentina
+59,Fisher Ltd,WooCommerce,Home & Garden,2018-10-10,Argentina
+60,Brown-Williams,WooCommerce,Beauty,2018-04-05,Panama
+61,Strickland Ltd,Shopify,Beauty,2020-10-29,Brazil
+62,Jones LLC,WooCommerce,Health,2020-10-12,Mexico
+63,Stone Group,Shopify,Books,2018-12-08,Ecuador
+64,Griffin Inc,Shopify,Sports,2021-12-22,Costa Rica
+65,Cox-Lopez,WooCommerce,Toys,2018-09-04,Panama
+66,Russell-Brown,Shopify,Beauty,2019-08-24,Costa Rica
+67,Oconnor Ltd,WooCommerce,Home & Garden,2022-05-18,Brazil
+68,"Wu, Caldwell and Holland",Shopify,Sports,2021-09-18,Ecuador
+69,"Flowers, Hunter and House",Shopify,Sports,2019-07-06,Costa Rica
+70,Liu-Adams,Shopify,Fashion,2019-05-22,Uruguay
+71,"Ramirez, Miller and Harrison",Shopify,Electronics,2021-08-22,Chile
+72,"Hughes, Stafford and Martin",Shopify,Beauty,2019-04-03,Panama
+73,"Garcia, Johnson and Clayton",Shopify,Books,2020-02-24,Ecuador
+74,Roman-Sanchez,Shopify,Books,2018-02-21,Panama
+75,"King, Smith and Parrish",Shopify,Sports,2021-04-25,Chile
+76,Hughes Group,WooCommerce,Books,2020-07-22,Mexico
+77,"Cobb, Sanchez and Dunn",WooCommerce,Beauty,2019-12-23,Peru
+78,Jones-Dawson,Shopify,Fashion,2021-09-23,Ecuador
+79,"Garcia, Lam and Walsh",WooCommerce,Sports,2018-07-20,Uruguay
+80,Smith PLC,Shopify,Fashion,2020-11-15,Mexico
+81,Williams-Russell,WooCommerce,Fashion,2021-12-13,Panama
+82,Blankenship-Garcia,Shopify,Fashion,2021-07-04,Mexico
+83,"Williams, Phillips and Davis",Shopify,Fashion,2019-09-25,Chile
+84,"Jackson, Riley and Lee",Shopify,Beauty,2019-11-19,Argentina
+85,Villarreal-Sanchez,Shopify,Health,2021-07-16,Argentina
+86,Jones-Nguyen,Shopify,Books,2021-12-14,Uruguay
+87,"Cox, Williams and Sullivan",Shopify,Toys,2019-05-08,Mexico
+88,Gross Ltd,Shopify,Health,2021-06-23,Brazil
+89,Durham-Richard,Shopify,Food & Beverage,2022-02-05,Ecuador
+90,Owens Ltd,Shopify,Sports,2021-02-21,Ecuador
+91,Johnson-Lewis,Shopify,Beauty,2020-07-16,Uruguay
+92,Reid-Zhang,Shopify,Books,2020-12-06,Costa Rica
+93,Romero-Murray,WooCommerce,Home & Garden,2018-04-26,Colombia
+94,Hinton LLC,Shopify,Pet Supplies,2018-12-28,Panama
+95,Ford LLC,Shopify,Sports,2019-07-02,Colombia
+96,Brown-Taylor,Shopify,Food & Beverage,2022-02-25,Argentina
+97,Garcia-Rodriguez,WooCommerce,Food & Beverage,2021-12-19,Argentina
+98,Flowers-Cantrell,Shopify,Home & Garden,2018-09-14,Panama
+99,Casey-Hayes,Shopify,Pet Supplies,2019-03-28,Brazil
+100,Parker Ltd,Shopify,Sports,2022-04-08,Argentina
+101,"Walker, Wilkerson and Fisher",Shopify,Fashion,2018-12-10,Peru
+102,Keller Inc,Shopify,Books,2018-06-17,Ecuador
+103,Solis and Sons,Shopify,Health,2022-04-20,Peru
+104,Hamilton-Cook,Shopify,Home & Garden,2018-11-05,Colombia
+105,Dalton-Smith,Shopify,Toys,2021-12-25,Brazil
+106,"Barnes, Silva and Macdonald",Shopify,Pet Supplies,2022-01-11,Costa Rica
+107,Green PLC,WooCommerce,Pet Supplies,2020-06-30,Argentina
+108,Hodges-Conner,Shopify,Sports,2020-05-27,Colombia
+109,Clay-Richmond,Shopify,Food & Beverage,2020-10-20,Brazil
+110,Rodriguez-Fisher,Shopify,Pet Supplies,2018-08-25,Panama
+111,Barton-Wolfe,Shopify,Food & Beverage,2020-06-03,Uruguay
+112,Johnson-Ryan,Shopify,Electronics,2021-12-21,Panama
+113,"Massey, Bryan and Rodriguez",Shopify,Electronics,2021-06-05,Uruguay
+114,"Sampson, Fowler and James",WooCommerce,Home & Garden,2022-01-08,Colombia
+115,"Hunter, Ibarra and Brady",Shopify,Electronics,2020-08-08,Panama
+116,Rogers-Perez,Shopify,Home & Garden,2020-12-01,Colombia
+117,Nolan-Miller,WooCommerce,Books,2018-12-15,Panama
+118,"Casey, Lynn and James",WooCommerce,Pet Supplies,2021-04-04,Brazil
+119,"Reyes, Chang and Garcia",Shopify,Pet Supplies,2021-07-31,Argentina
+120,Calderon-Douglas,WooCommerce,Fashion,2018-12-16,Colombia
+121,Porter LLC,Shopify,Toys,2020-10-29,Mexico
+122,Campbell Inc,Shopify,Books,2021-12-24,Brazil
+123,Hobbs Inc,Shopify,Beauty,2018-04-22,Panama
+124,Lewis PLC,WooCommerce,Home & Garden,2019-03-26,Colombia
+125,Williams Ltd,WooCommerce,Toys,2018-02-19,Panama
+126,Davenport Inc,Shopify,Home & Garden,2018-12-06,Argentina
+127,Wilkins LLC,WooCommerce,Pet Supplies,2021-08-09,Argentina
+128,Smith Inc,WooCommerce,Books,2019-02-22,Costa Rica
+129,"Taylor, Molina and Wilson",Shopify,Food & Beverage,2020-02-22,Costa Rica
+130,Thompson-Todd,Shopify,Health,2021-05-30,Colombia
+131,"Baker, Walls and Johnson",Shopify,Pet Supplies,2020-04-17,Colombia
+132,Mullins-Kelly,WooCommerce,Sports,2019-04-02,Ecuador
+133,"Young, Fox and Nelson",WooCommerce,Fashion,2021-06-19,Peru
+134,"Kramer, Barnes and Ruiz",WooCommerce,Fashion,2021-02-27,Mexico
+135,Smith and Sons,Shopify,Books,2018-09-29,Chile
+136,Williams Ltd,Shopify,Home & Garden,2018-10-24,Panama
+137,Wallace LLC,WooCommerce,Books,2020-12-02,Mexico
+138,Logan-Mitchell,Shopify,Toys,2018-06-23,Panama
+139,Garrett-Gomez,WooCommerce,Health,2022-02-09,Mexico
+140,Hernandez Inc,Shopify,Beauty,2019-09-17,Panama
+141,"Olsen, James and Mccall",Shopify,Sports,2022-03-01,Colombia
+142,Kennedy-Christensen,WooCommerce,Pet Supplies,2021-03-03,Colombia
+143,"Robinson, Deleon and Hendricks",WooCommerce,Home & Garden,2021-03-27,Panama
+144,Peterson Group,WooCommerce,Books,2021-02-03,Costa Rica
+145,"Bell, Hartman and Brown",Shopify,Pet Supplies,2019-09-24,Costa Rica
+146,Taylor Ltd,Shopify,Fashion,2021-05-06,Panama
+147,Johnson Ltd,Shopify,Electronics,2020-01-26,Brazil
+148,"Brewer, Young and Hughes",Shopify,Beauty,2020-06-30,Chile
+149,"Martinez, Sharp and Gray",Shopify,Beauty,2021-10-08,Chile
+150,Dawson-Ayers,Shopify,Pet Supplies,2021-03-31,Uruguay
+151,"Berger, Harris and Shaffer",Shopify,Toys,2020-07-16,Peru
+152,Lloyd-Choi,Shopify,Beauty,2019-08-23,Mexico
+153,Peters-Thomas,Shopify,Health,2019-07-08,Mexico
+154,Moreno-Martinez,WooCommerce,Pet Supplies,2019-12-14,Brazil
+155,Dickerson Group,Shopify,Home & Garden,2022-05-21,Chile
+156,"Ortiz, Barr and Benton",WooCommerce,Electronics,2021-10-28,Uruguay
+157,Walker-Daniels,Shopify,Toys,2019-04-15,Costa Rica
+158,Pierce and Sons,Shopify,Electronics,2018-05-03,Chile
+159,"Brown, Sanchez and Gibbs",WooCommerce,Toys,2022-01-06,Ecuador
+160,Thomas PLC,Shopify,Sports,2022-02-27,Colombia
+161,"Young, Ray and Velez",WooCommerce,Pet Supplies,2019-04-24,Peru
+162,"Russell, Gonzalez and Abbott",Shopify,Home & Garden,2019-08-08,Panama
+163,Meadows-Juarez,WooCommerce,Pet Supplies,2019-07-20,Costa Rica
+164,Jackson Inc,WooCommerce,Home & Garden,2021-11-18,Panama
+165,"Delgado, Davis and Diaz",WooCommerce,Beauty,2018-10-18,Brazil
+166,Reed and Sons,Shopify,Pet Supplies,2020-05-23,Colombia
+167,"Taylor, Glenn and Gordon",Shopify,Toys,2020-02-06,Brazil
+168,Casey-Thompson,WooCommerce,Food & Beverage,2019-03-03,Mexico
+169,Pierce Ltd,WooCommerce,Electronics,2020-02-18,Colombia
+170,"Vincent, Torres and Nunez",Shopify,Toys,2019-09-16,Panama
+171,Thompson-Cook,Shopify,Electronics,2022-05-29,Argentina
+172,Brown-Johnson,Shopify,Beauty,2021-02-02,Ecuador
+173,George and Sons,WooCommerce,Health,2021-11-12,Colombia
+174,"Parks, Wilkinson and Collins",WooCommerce,Health,2019-07-10,Uruguay
+175,Kennedy and Sons,WooCommerce,Electronics,2021-01-02,Mexico
+176,"Cabrera, Chavez and Smith",WooCommerce,Home & Garden,2018-11-22,Mexico
+177,Reed-Barber,Shopify,Home & Garden,2018-05-04,Panama
+178,"Clark, Delacruz and Smith",Shopify,Sports,2021-05-13,Colombia
+179,Sanchez-Short,WooCommerce,Pet Supplies,2018-07-08,Chile
+180,Miller-Barajas,WooCommerce,Pet Supplies,2018-05-22,Uruguay
+181,Garcia-Winters,Shopify,Toys,2018-01-04,Costa Rica
+182,Thompson-Campbell,Shopify,Food & Beverage,2021-05-12,Brazil
+183,Walker Inc,WooCommerce,Sports,2020-06-07,Chile
+184,"Owens, Williams and Austin",Shopify,Fashion,2019-11-24,Chile
+185,Randolph-Day,WooCommerce,Beauty,2020-12-22,Mexico
+186,Mitchell-Jones,WooCommerce,Electronics,2019-08-27,Ecuador
+187,"Chan, Owens and Lopez",Shopify,Sports,2019-09-18,Costa Rica
+188,"Fitzpatrick, Hall and Skinner",Shopify,Pet Supplies,2022-05-13,Peru
+189,Chapman-Rios,Shopify,Sports,2020-12-08,Ecuador
+190,Sanchez Inc,WooCommerce,Toys,2020-10-13,Ecuador
+191,"Grant, Robbins and Nichols",WooCommerce,Sports,2019-04-14,Uruguay
+192,Sanders PLC,Shopify,Home & Garden,2018-08-13,Colombia
+193,Smith-Peterson,WooCommerce,Food & Beverage,2018-03-27,Colombia
+194,Lane PLC,WooCommerce,Pet Supplies,2019-03-21,Colombia
+195,"Bailey, Romero and Blevins",WooCommerce,Electronics,2019-04-18,Panama
+196,"Bailey, Odonnell and Murphy",WooCommerce,Books,2018-10-09,Colombia
+197,Salas-Cole,WooCommerce,Sports,2019-12-02,Mexico
+198,"Nguyen, Hogan and Fitzgerald",Shopify,Toys,2020-03-30,Chile
+199,Ford-Taylor,WooCommerce,Food & Beverage,2018-10-12,Argentina
+200,Sharp LLC,Shopify,Home & Garden,2019-10-05,Uruguay
+201,"Stevenson, Green and White",WooCommerce,Pet Supplies,2018-06-29,Ecuador
+202,"Rich, Smith and Pena",WooCommerce,Home & Garden,2018-10-06,Costa Rica
+203,Johnston-Harrison,Shopify,Books,2018-08-23,Panama
+204,Alexander Group,WooCommerce,Electronics,2019-01-14,Brazil
+205,Gordon Inc,WooCommerce,Home & Garden,2020-10-07,Chile
+206,Hoffman Group,Shopify,Electronics,2020-11-22,Brazil
+207,Mcpherson and Sons,WooCommerce,Home & Garden,2020-11-26,Peru
+208,"Carter, Robertson and Buck",WooCommerce,Health,2021-09-10,Colombia
+209,Walls-Green,Shopify,Beauty,2020-10-03,Costa Rica
+210,"Ruiz, Ibarra and Walker",WooCommerce,Home & Garden,2019-02-20,Ecuador
+211,Lucas LLC,Shopify,Sports,2020-10-14,Peru
+212,"Allen, Parker and Barrett",WooCommerce,Pet Supplies,2022-05-20,Mexico
+213,Patterson Group,WooCommerce,Sports,2018-07-22,Argentina
+214,Anderson-Manning,Shopify,Electronics,2018-08-02,Ecuador
+215,Sheppard PLC,WooCommerce,Fashion,2018-03-10,Chile
+216,"Harvey, Gutierrez and Logan",Shopify,Sports,2021-06-20,Brazil
+217,Cardenas and Sons,WooCommerce,Sports,2022-02-17,Colombia
+218,Lee Group,Shopify,Food & Beverage,2020-04-01,Mexico
+219,"Hawkins, Rivera and Torres",Shopify,Books,2020-07-02,Chile
+220,Ford-Garcia,WooCommerce,Books,2019-07-16,Brazil
+221,Arellano-Phillips,WooCommerce,Fashion,2019-03-02,Costa Rica
+222,Howard and Sons,Shopify,Electronics,2020-03-29,Costa Rica
+223,"Horton, Walls and Chavez",Shopify,Health,2019-06-17,Uruguay
+224,Turner-Johnson,WooCommerce,Beauty,2020-10-26,Ecuador
+225,George LLC,Shopify,Health,2020-01-05,Mexico
+226,Romero-Blair,Shopify,Food & Beverage,2019-09-22,Argentina
+227,Washington LLC,Shopify,Food & Beverage,2021-04-16,Panama
+228,"Montoya, Patrick and Copeland",Shopify,Health,2018-10-26,Uruguay
+229,Heath-Carr,WooCommerce,Books,2019-04-14,Uruguay
+230,Gray Inc,Shopify,Pet Supplies,2019-02-17,Mexico
+231,"Hansen, Alvarez and Blanchard",WooCommerce,Health,2021-06-23,Costa Rica
+232,Le PLC,Shopify,Toys,2021-10-05,Costa Rica
+233,"Morris, Hill and Gentry",WooCommerce,Food & Beverage,2022-02-13,Argentina
+234,"Hubbard, Petersen and Smith",WooCommerce,Beauty,2020-12-15,Panama
+235,Brown and Sons,WooCommerce,Books,2020-03-19,Chile
+236,Reed Inc,Shopify,Electronics,2020-04-12,Argentina
+237,Davis-Mayo,Shopify,Health,2021-11-21,Ecuador
+238,Jones-Adams,Shopify,Electronics,2022-01-03,Argentina
+239,"Warner, Herrera and Jones",WooCommerce,Toys,2018-11-19,Peru
+240,Carrillo-Flowers,WooCommerce,Food & Beverage,2022-04-06,Costa Rica
+241,Reed-Baxter,WooCommerce,Fashion,2020-02-29,Costa Rica
+242,Rogers-Bennett,Shopify,Health,2020-08-02,Uruguay
+243,"Anderson, Brewer and Harris",Shopify,Health,2018-09-07,Argentina
+244,Johnson Ltd,Shopify,Sports,2019-03-15,Chile
+245,Hobbs LLC,Shopify,Electronics,2019-10-02,Argentina
+246,Johnson-Howell,WooCommerce,Fashion,2020-06-27,Chile
+247,Howard-Garcia,WooCommerce,Beauty,2020-02-08,Argentina
+248,Morrison-Palmer,Shopify,Home & Garden,2018-07-22,Panama
+249,Sutton-Jensen,WooCommerce,Food & Beverage,2020-03-13,Brazil
+250,Rhodes-Lewis,Shopify,Beauty,2021-07-12,Brazil
+251,"Weber, Smith and Johnson",Shopify,Health,2021-03-06,Argentina
+252,"Flowers, Duncan and Elliott",WooCommerce,Pet Supplies,2022-03-24,Mexico
+253,Mcbride-Hill,WooCommerce,Pet Supplies,2020-01-23,Argentina
+254,James-Dennis,Shopify,Pet Supplies,2019-03-08,Ecuador
+255,"Smith, Young and Phillips",Shopify,Food & Beverage,2020-01-17,Panama
+256,"Joseph, Harmon and Garcia",Shopify,Beauty,2020-01-09,Costa Rica
+257,"Mendez, Escobar and Wright",Shopify,Home & Garden,2021-08-08,Mexico
+258,Patton Group,WooCommerce,Books,2019-11-23,Brazil
+259,"Kane, West and Young",Shopify,Fashion,2020-02-11,Colombia
+260,Taylor Inc,WooCommerce,Beauty,2021-10-18,Uruguay
+261,"Abbott, Kim and Lutz",WooCommerce,Electronics,2018-03-23,Ecuador
+262,"Ashley, Hood and Smith",Shopify,Beauty,2019-07-14,Costa Rica
+263,Thompson-Johnson,Shopify,Health,2021-08-18,Uruguay
+264,Meza-Decker,Shopify,Home & Garden,2020-02-19,Peru
+265,Cooke Group,Shopify,Food & Beverage,2021-09-19,Ecuador
+266,Byrd-Burns,Shopify,Electronics,2018-02-18,Colombia
+267,"Goodman, Moreno and Buchanan",WooCommerce,Beauty,2019-02-20,Chile
+268,"Banks, Payne and Spencer",WooCommerce,Health,2018-03-01,Chile
+269,Barron Ltd,WooCommerce,Sports,2022-02-15,Chile
+270,"Savage, Guerrero and Kelly",WooCommerce,Beauty,2022-02-22,Mexico
+271,Vasquez PLC,WooCommerce,Pet Supplies,2020-04-01,Peru
+272,Powers-Schultz,WooCommerce,Beauty,2018-11-03,Colombia
+273,"Mitchell, Sanchez and Rodriguez",WooCommerce,Books,2019-11-07,Brazil
+274,"Weaver, Smith and Mitchell",Shopify,Food & Beverage,2020-09-07,Mexico
+275,"Brown, Rivera and Bailey",Shopify,Sports,2020-02-12,Peru
+276,Rogers Group,WooCommerce,Food & Beverage,2019-12-08,Ecuador
+277,Wiggins-Wong,WooCommerce,Home & Garden,2021-02-07,Colombia
+278,"Houston, Rogers and Snow",WooCommerce,Health,2018-11-17,Chile
+279,Hoover-Carter,WooCommerce,Beauty,2019-12-16,Colombia
+280,Martin Ltd,Shopify,Sports,2021-03-25,Peru
+281,Montes Group,Shopify,Electronics,2020-10-24,Costa Rica
+282,Tapia and Sons,Shopify,Sports,2019-03-06,Chile
+283,Walter and Sons,Shopify,Health,2019-07-17,Panama
+284,Hayes-Barnett,Shopify,Health,2020-06-19,Panama
+285,Chan-Church,Shopify,Home & Garden,2021-09-30,Ecuador
+286,Dean Inc,WooCommerce,Toys,2021-07-20,Argentina
+287,Wright-Brown,Shopify,Pet Supplies,2021-02-13,Uruguay
+288,Parker PLC,Shopify,Electronics,2018-10-19,Peru
+289,Wells-Cole,Shopify,Food & Beverage,2018-08-04,Colombia
+290,"Mckinney, Johnson and Freeman",WooCommerce,Home & Garden,2018-03-16,Panama
+291,Bryant Inc,WooCommerce,Toys,2020-08-23,Brazil
+292,Rasmussen LLC,WooCommerce,Pet Supplies,2021-01-19,Ecuador
+293,Leach-Dillon,Shopify,Pet Supplies,2020-10-26,Chile
+294,"Stewart, Anderson and Jacobs",Shopify,Books,2018-09-12,Argentina
+295,Best-Haynes,Shopify,Toys,2021-03-03,Mexico
+296,Rodriguez Ltd,WooCommerce,Pet Supplies,2020-03-20,Ecuador
+297,"Powell, Chambers and Rogers",WooCommerce,Beauty,2019-07-17,Costa Rica
+298,"Smith, Lee and Lee",WooCommerce,Health,2021-10-04,Chile
+299,Schwartz Group,WooCommerce,Health,2020-05-29,Colombia
+300,Mendez-Collins,Shopify,Sports,2018-10-01,Uruguay
+301,Goodwin LLC,Shopify,Sports,2018-05-13,Panama
+302,Guerrero-Hanson,WooCommerce,Sports,2020-01-16,Mexico
+303,Dominguez-Stein,WooCommerce,Fashion,2019-01-10,Brazil
+304,Patterson-Taylor,WooCommerce,Sports,2022-05-06,Ecuador
+305,"Hines, Ramirez and Williams",WooCommerce,Toys,2018-08-31,Panama
+306,Aguilar and Sons,WooCommerce,Pet Supplies,2021-09-10,Mexico
+307,"Savage, Marsh and Townsend",Shopify,Sports,2021-07-15,Colombia
+308,Moore-Blair,Shopify,Home & Garden,2020-10-08,Costa Rica
+309,"Jenkins, Booker and Reid",WooCommerce,Sports,2019-07-09,Peru
+310,Gill Group,Shopify,Home & Garden,2019-08-20,Brazil
+311,Pierce Ltd,Shopify,Food & Beverage,2018-12-24,Colombia
+312,Patel and Sons,Shopify,Home & Garden,2020-09-13,Uruguay
+313,"Hoffman, Weber and Dixon",WooCommerce,Toys,2019-08-02,Panama
+314,Travis Group,Shopify,Beauty,2019-10-04,Panama
+315,Cline LLC,Shopify,Beauty,2020-01-31,Peru
+316,"Livingston, Williams and Jordan",Shopify,Food & Beverage,2020-12-12,Brazil
+317,Davis-Gray,Shopify,Beauty,2021-11-24,Brazil
+318,"Bruce, Monroe and Craig",Shopify,Fashion,2019-01-17,Mexico
+319,Johnson-Mclean,Shopify,Fashion,2018-04-17,Argentina
+320,Myers Group,WooCommerce,Toys,2020-06-25,Mexico
+321,Adams-Simon,WooCommerce,Books,2021-08-18,Ecuador
+322,"Brown, Walker and Le",WooCommerce,Health,2021-06-09,Argentina
+323,Kirk-Lopez,WooCommerce,Pet Supplies,2021-08-23,Argentina
+324,Scott LLC,Shopify,Food & Beverage,2019-11-06,Uruguay
+325,Brock-Lopez,WooCommerce,Books,2021-04-28,Ecuador
+326,"Wood, Velazquez and Sampson",Shopify,Pet Supplies,2018-08-06,Mexico
+327,Steele LLC,Shopify,Home & Garden,2021-01-07,Uruguay
+328,"Schmitt, Jimenez and Dominguez",WooCommerce,Pet Supplies,2021-02-16,Ecuador
+329,Snyder Ltd,WooCommerce,Pet Supplies,2021-07-28,Uruguay
+330,"Martinez, Cross and Alvarado",Shopify,Pet Supplies,2020-11-13,Colombia
+331,Olson Group,Shopify,Home & Garden,2020-02-15,Argentina
+332,Hurst-Mendoza,Shopify,Food & Beverage,2020-08-25,Argentina
+333,Evans PLC,Shopify,Fashion,2018-02-09,Panama
+334,"Lawson, Hamilton and Salazar",Shopify,Pet Supplies,2018-03-03,Panama
+335,"Hamilton, Martin and Dunn",WooCommerce,Beauty,2018-08-18,Brazil
+336,"White, Leon and Castaneda",Shopify,Beauty,2020-11-08,Colombia
+337,White LLC,WooCommerce,Fashion,2020-01-19,Argentina
+338,"Robinson, Ryan and Rivera",Shopify,Electronics,2021-07-20,Colombia
+339,Hansen and Sons,WooCommerce,Electronics,2019-08-12,Argentina
+340,Johnson PLC,Shopify,Beauty,2018-04-20,Brazil
+341,"Parker, Cabrera and Peck",Shopify,Health,2021-10-01,Panama
+342,"Johnston, Evans and Tucker",Shopify,Home & Garden,2018-12-17,Argentina
+343,Brown-Bond,WooCommerce,Toys,2022-05-16,Ecuador
+344,Jones-Payne,WooCommerce,Toys,2020-07-15,Mexico
+345,Herrera Group,Shopify,Toys,2018-01-19,Colombia
+346,"Hendricks, Beck and Thompson",Shopify,Toys,2021-01-05,Argentina
+347,"Huber, Fields and Garrett",WooCommerce,Toys,2019-04-25,Argentina
+348,Freeman-Chen,WooCommerce,Pet Supplies,2020-01-19,Peru
+349,"Lopez, Lee and Gregory",Shopify,Electronics,2019-10-14,Chile
+350,"Jackson, Jenkins and Dalton",WooCommerce,Toys,2021-10-06,Brazil
+351,Gibson Inc,Shopify,Toys,2019-03-20,Brazil
+352,Cooper-Lee,Shopify,Toys,2019-06-25,Chile
+353,"Johnson, Jones and Anderson",Shopify,Toys,2019-10-28,Peru
+354,Cross Group,Shopify,Food & Beverage,2018-02-22,Uruguay
+355,Johnson and Sons,WooCommerce,Toys,2022-02-20,Colombia
+356,"Jones, Hoover and Hall",WooCommerce,Health,2021-12-31,Panama
+357,"Clark, Alexander and Boyd",Shopify,Health,2018-10-08,Ecuador
+358,"Maxwell, Green and Perez",WooCommerce,Home & Garden,2019-10-14,Argentina
+359,Gomez PLC,Shopify,Home & Garden,2018-03-18,Ecuador
+360,Miles Inc,Shopify,Food & Beverage,2021-01-19,Brazil
+361,Foley-Zhang,Shopify,Toys,2018-12-04,Brazil
+362,Baxter Ltd,WooCommerce,Toys,2020-07-04,Costa Rica
+363,Yang-Chapman,Shopify,Books,2021-08-28,Argentina
+364,Gutierrez PLC,Shopify,Electronics,2018-04-28,Argentina
+365,"Li, Rodriguez and George",Shopify,Pet Supplies,2019-09-23,Peru
+366,Conner LLC,Shopify,Books,2018-08-17,Peru
+367,Ryan LLC,Shopify,Books,2022-05-02,Mexico
+368,"Ballard, Campbell and Clark",Shopify,Sports,2020-11-15,Panama
+369,Roberts PLC,Shopify,Toys,2021-11-08,Peru
+370,Campbell Inc,WooCommerce,Books,2019-08-02,Costa Rica
+371,"Watts, Walton and Martin",Shopify,Electronics,2018-02-25,Ecuador
+372,Murray Ltd,WooCommerce,Toys,2021-11-08,Colombia
+373,"Jones, Cross and Ortiz",WooCommerce,Fashion,2020-10-23,Peru
+374,"Marks, Harper and Raymond",WooCommerce,Toys,2018-04-05,Mexico
+375,"Lynch, Braun and Richardson",WooCommerce,Toys,2020-05-10,Panama
+376,Smith-Williams,WooCommerce,Beauty,2019-08-12,Argentina
+377,"Norris, Moore and Perkins",Shopify,Books,2022-03-15,Argentina
+378,"Novak, Nicholson and Robinson",WooCommerce,Pet Supplies,2020-09-03,Chile
+379,Moore LLC,Shopify,Sports,2018-09-16,Ecuador
+380,Webb-Ball,Shopify,Toys,2020-04-23,Costa Rica
+381,James Group,Shopify,Fashion,2022-04-22,Colombia
+382,"Lucas, Smith and Byrd",Shopify,Pet Supplies,2019-07-29,Costa Rica
+383,Moore and Sons,Shopify,Food & Beverage,2019-03-10,Argentina
+384,Wiggins Group,Shopify,Pet Supplies,2021-04-09,Mexico
+385,Campos PLC,WooCommerce,Home & Garden,2019-11-20,Peru
+386,"Silva, Rogers and Powell",WooCommerce,Electronics,2019-10-05,Mexico
+387,Turner-Vang,WooCommerce,Food & Beverage,2018-04-22,Argentina
+388,"Miller, Romero and Andrade",WooCommerce,Books,2021-07-12,Mexico
+389,Forbes-Moyer,WooCommerce,Beauty,2022-03-26,Uruguay
+390,Garcia-Wilson,Shopify,Electronics,2020-05-18,Panama
+391,Allen-Nguyen,WooCommerce,Fashion,2018-11-16,Ecuador
+392,Grimes LLC,Shopify,Fashion,2022-03-31,Costa Rica
+393,"Watkins, Garcia and Henry",WooCommerce,Beauty,2020-05-03,Ecuador
+394,Norris-Bailey,Shopify,Books,2019-03-04,Argentina
+395,"Vasquez, Jefferson and Washington",Shopify,Fashion,2021-10-21,Mexico
+396,Morrison-Sullivan,WooCommerce,Beauty,2021-02-07,Brazil
+397,"Miller, Johnson and Figueroa",WooCommerce,Home & Garden,2020-02-20,Argentina
+398,Bates-Adams,WooCommerce,Pet Supplies,2019-06-15,Colombia
+399,"Dillon, Harper and Mann",Shopify,Electronics,2018-04-22,Peru
+400,Galloway and Sons,Shopify,Sports,2020-12-19,Chile
+401,Salazar-Fischer,Shopify,Toys,2018-12-18,Peru
+402,"Bailey, Valenzuela and Winters",Shopify,Electronics,2018-10-15,Mexico
+403,"Floyd, James and Rodriguez",Shopify,Home & Garden,2021-04-17,Colombia
+404,Daniels and Sons,Shopify,Fashion,2021-01-09,Colombia
+405,Greene-Ware,WooCommerce,Home & Garden,2022-04-17,Uruguay
+406,Estes-Garcia,Shopify,Home & Garden,2021-05-16,Panama
+407,Lawrence Group,WooCommerce,Fashion,2019-06-01,Costa Rica
+408,Graham Ltd,WooCommerce,Home & Garden,2018-12-17,Costa Rica
+409,"Alvarez, Martinez and Harrison",WooCommerce,Pet Supplies,2021-08-04,Chile
+410,"Spencer, Reed and Hanson",Shopify,Toys,2020-05-31,Costa Rica
+411,"Vaughn, Hicks and Freeman",Shopify,Electronics,2022-01-09,Argentina
+412,Harrison-Diaz,Shopify,Toys,2020-05-20,Chile
+413,"Erickson, Cook and Delgado",WooCommerce,Beauty,2018-10-15,Ecuador
+414,Coleman-Krueger,WooCommerce,Electronics,2019-11-19,Peru
+415,"Moss, Pittman and Page",WooCommerce,Health,2019-12-17,Peru
+416,Jones-Parker,WooCommerce,Pet Supplies,2019-04-19,Argentina
+417,"Thompson, Schultz and Clark",Shopify,Fashion,2018-04-27,Mexico
+418,"Murphy, Clark and Terry",Shopify,Sports,2019-11-09,Ecuador
+419,"Navarro, Ortega and Gardner",Shopify,Health,2020-01-02,Costa Rica
+420,Meadows-Nunez,Shopify,Fashion,2019-09-18,Colombia

@@ -1,0 +1,135 @@
+# Data validation schema for ETL pipeline
+# Defines expected columns, types, and constraints for each data source
+
+sales:
+  columns:
+    - name: transaction_id
+      type: string
+      nullable: false
+      unique: true
+    - name: date
+      type: date
+      nullable: false
+      format: "%Y-%m-%d"
+    - name: product_id
+      type: string
+      nullable: false
+    - name: product_name
+      type: string
+      nullable: false
+    - name: category
+      type: string
+      nullable: false
+      allowed_values: [Electronics, Clothing, Food, Home, Sports]
+    - name: quantity
+      type: integer
+      nullable: false
+      min: 1
+      max: 1000
+    - name: unit_price
+      type: float
+      nullable: false
+      min: 0.01
+      max: 50000
+    - name: total
+      type: float
+      nullable: false
+      min: 0.01
+    - name: store_id
+      type: string
+      nullable: false
+
+customers:
+  columns:
+    - name: customer_id
+      type: string
+      nullable: false
+      unique: true
+    - name: name
+      type: string
+      nullable: false
+    - name: email
+      type: string
+      nullable: false
+      pattern: "^[\\w.+-]+@[\\w-]+\\.[a-zA-Z]{2,}$"
+    - name: phone
+      type: string
+      nullable: true
+    - name: city
+      type: string
+      nullable: false
+    - name: state
+      type: string
+      nullable: false
+    - name: registration_date
+      type: date
+      nullable: false
+
+inventory:
+  columns:
+    - name: product_id
+      type: string
+      nullable: false
+    - name: product_name
+      type: string
+      nullable: false
+    - name: category
+      type: string
+      nullable: false
+    - name: stock_quantity
+      type: integer
+      nullable: false
+      min: 0
+    - name: reorder_point
+      type: integer
+      nullable: false
+      min: 0
+    - name: supplier
+      type: string
+      nullable: false
+    - name: last_restock_date
+      type: date
+      nullable: true
+
+stores:
+  columns:
+    - name: store_id
+      type: string
+      nullable: false
+      unique: true
+    - name: store_name
+      type: string
+      nullable: false
+    - name: city
+      type: string
+      nullable: false
+    - name: state
+      type: string
+      nullable: false
+    - name: manager
+      type: string
+      nullable: false
+    - name: open_date
+      type: date
+      nullable: false
+
+returns:
+  columns:
+    - name: return_id
+      type: string
+      nullable: false
+      unique: true
+    - name: transaction_id
+      type: string
+      nullable: false
+    - name: return_date
+      type: date
+      nullable: false
+    - name: reason
+      type: string
+      nullable: false
+      allowed_values: [Defective, Wrong Size, Changed Mind, Damaged, Other]
+    - name: refund_amount
+      type: float
+      nullable: false
+      min: 0.01

@@ -1,0 +1,85 @@
+# Pipeline Configuration
+# ---------------------
+# All file paths, cleaning rules, and thresholds are defined here.
+
+data_dir: data/raw
+output_dir: data/processed
+schema_path: config/schema.yaml
+max_null_pct: 5.0
+
+source_files:
+  - sales_raw.csv
+  - customers_raw.csv
+  - inventory_raw.csv
+
+transforms:
+  # ── Sales Data ──────────────────────────────────────────────
+  sales_raw:
+    dedup_subset:
+      - order_id
+      - date
+      - product_name
+      - customer_id
+    date_columns:
+      - date
+    currency_columns:
+      - price
+    text_columns:
+      title:
+        - product_name
+        - category
+    ranges:
+      quantity:
+        min: 0
+        max: 1000
+        action: clip
+      price:
+        min: 0.01
+        max: 50000
+        action: clip
+    missing_strategy: fill_map
+    fill_map:
+      quantity: 1
+      category: "Unknown"
+      product_name: "Unknown Product"
+
+  # ── Customer Data ───────────────────────────────────────────
+  customers_raw:
+    dedup_subset:
+      - customer_id
+    text_columns:
+      title:
+        - name
+        - city
+      upper:
+        - country
+    missing_strategy: fill_map
+    fill_map:
+      name: "Unknown"
+      email: "unknown@placeholder.com"
+      phone: "000-000-0000"
+      city: "Unknown"
+      country: "US"
+
+  # ── Inventory Data ──────────────────────────────────────────
+  inventory_raw:
+    dedup_subset:
+      - product_id
+    date_columns:
+      - last_updated
+    text_columns:
+      upper:
+        - product_id
+        - warehouse
+      title:
+        - product_name
+    ranges:
+      quantity_on_hand:
+        min: 0
+        max: 10000
+        action: clip
+    missing_strategy: fill_map
+    fill_map:
+      product_name: "Unknown Product"
+      quantity_on_hand: 0
+      warehouse: "Unassigned"

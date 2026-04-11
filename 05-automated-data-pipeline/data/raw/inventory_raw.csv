@@ -1,0 +1,2001 @@
+product_id,product_name,quantity_on_hand,warehouse,last_updated
+PROD-0,Wireless Mouse,52.0,WH_E,2025-02-15
+PROD0001,Building Blocks,207.0,WH_E,2024-04-22
+P-0002,Yoga Mat,9.0,Warehouse-B,2025-02-14
+prod-0003,Plant Pot,287.0,warehouse-d,2024-09-09
+PROD-4,USB-C Hub,255.0,Warehouse-B,2024-05-18
+P-0005,Bluetooth Speaker,148.0,warehouse-d,2024-06-10
+PROD0006,Phone Mount,452.0,Warehouse-C,2025-01-15
+PROD-0007,Jeans,404.0,Warehouse-B,2024-11-03
+P-0008,Dumbbell Set,333.0,WH_E,2024-01-30
+prod-0009,Wireless Mouse,255.0,warehouse-d,2025-03-10
+PROD0010,Jeans,137.0,WH_E,2025-01-05
+PROD-0011,Phone Mount,-44.0,Warehouse-B,2024-08-12
+P-0012,USB-C Hub,487.0,WH_E,2024-09-19
+P-0013,Sneakers,375.0,WH_E,2024-08-19
+prod-0014,T-Shirt,309.0,WH_E,2024-04-17
+prod-0015,Pen Set,133.0,Warehouse-A,2025-02-21
+PROD-16,Keyboard,422.0,Warehouse-C,2025-02-24
+prod-0017,LED Bulb,157.0,Warehouse-C,2024-08-14
+PROD0018,Face Cream,280.0,Warehouse-C,2025-02-11
+PROD0019,Bluetooth Speaker,,Warehouse-A,2025-03-03
+PROD-0020,Phone Mount,71.0,Warehouse-C,2024-03-24
+PROD-21,Dumbbell Set,77.0,warehouse-d,2024-04-05
+PROD-22,Bluetooth Speaker,31.0,warehouse-d,2024-03-07
+PROD-0023,Python Cookbook,456.0,Warehouse-C,2024-08-25
+P-0024,Phone Mount,57.0,Warehouse-C,2024-01-30
+PROD-25,Notebook,51.0,warehouse-d,2024-10-16
+PROD-0026,Building Blocks,389.0,WH_E,2024-05-07
+P-0027,Wireless Mouse,366.0,warehouse-d,2024-08-24
+PROD-28,USB-C Hub,-37.0,warehouse-d,2024-07-08
+prod-0029,LED Bulb,198.0,WH_E,2024-04-14
+prod-0030,Wireless Mouse,92.0,Warehouse-B,2024-03-09
+P-0031,Phone Mount,135.0,Warehouse-A,2025-01-16
+prod-0032,Water Bottle,339.0,Warehouse-B,2025-02-20
+prod-0033,Plant Pot,432.0,Warehouse-B,2025-02-15
+PROD0034,Plant Pot,316.0,WH_E,2024-09-17
+PROD-35,Plant Pot,61.0,Warehouse-A,
+P-0036,Phone Mount,41.0,Warehouse-C,2025-03-08
+PROD-37,T-Shirt,371.0,Warehouse-A,2024-05-15
+P-0038,Pen Set,418.0,warehouse-d,2024-01-27
+PROD-39,Bluetooth Speaker,188.0,Warehouse-A,2025-01-08
+P-0040,Notebook,388.0,Warehouse-B,2024-09-12
+PROD-41,Plant Pot,113.0,Warehouse-B,2024-03-14
+PROD-42,LED Bulb,58.0,Warehouse-B,2024-06-11
+PROD0043,Python Cookbook,84.0,WH_E,2025-02-28
+prod-0044,Keyboard,359.0,Warehouse-A,2024-02-09
+PROD-0045,Webcam,177.0,WH_E,2024-07-11
+PROD0046,Dumbbell Set,135.0,Warehouse-C,2025-01-25
+PROD0047,Water Bottle,331.0,warehouse-d,2024-02-19
+P-0048,Notebook,315.0,Warehouse-A,
+P-0049,Bluetooth Speaker,73.0,Warehouse-A,2024-07-22
+PROD-50,Keyboard,315.0,warehouse-d,2024-01-21
+prod-0051,USB-C Hub,76.0,WH_E,2024-09-26
+PROD-0052,Face Cream,35.0,Warehouse-C,2024-06-25
+PROD0053,T-Shirt,107.0,warehouse-d,2024-10-29
+PROD0054,Face Cream,51.0,warehouse-d,2024-02-03
+prod-0055,USB-C Hub,446.0,Warehouse-A,2024-11-17
+PROD-56,Jeans,376.0,Warehouse-A,2024-06-07
+PROD0057,Wireless Mouse,80.0,warehouse-d,2025-01-11
+PROD-0058,Dumbbell Set,239.0,Warehouse-C,2025-02-27
+prod-0059,Python Cookbook,10.0,Warehouse-A,2024-01-22
+PROD-0060,Face Cream,481.0,WH_E,2024-08-04
+P-0061,Water Bottle,448.0,Warehouse-A,2024-10-25
+prod-0062,Dumbbell Set,72.0,warehouse-d,2024-09-26
+P-0063,Keyboard,334.0,Warehouse-A,2024-10-04
+prod-0064,Sneakers,358.0,Warehouse-C,2024-03-12
+PROD0065,LED Bulb,383.0,Warehouse-A,2024-02-21
+prod-0066,Dumbbell Set,173.0,Warehouse-A,2024-12-30
+P-0067,Notebook,381.0,Warehouse-A,2024-12-06
+PROD-0068,,141.0,Warehouse-C,2024-01-23
+P-0069,Yoga Mat,,Warehouse-C,2024-07-25
+P-0070,Wireless Mouse,169.0,Warehouse-A,2024-08-24
+PROD-0071,USB-C Hub,172.0,Warehouse-B,2024-06-15
+PROD-72,Water Bottle,358.0,Warehouse-A,2024-07-29
+PROD0073,Keyboard,77.0,Warehouse-C,2024-07-23
+prod-0074,Pen Set,428.0,warehouse-d,2024-11-07
+P-0075,Notebook,17.0,warehouse-d,2024-11-06
+P-0076,Water Bottle,235.0,warehouse-d,2025-02-23
+PROD0077,Webcam,389.0,warehouse-d,2024-11-18
+P-0078,USB-C Hub,-45.0,Warehouse-B,2024-12-01
+PROD0079,Water Bottle,-16.0,Warehouse-C,2024-06-17
+P-0080,Plant Pot,384.0,WH_E,2024-12-26
+PROD-81,Python Cookbook,49.0,warehouse-d,2024-08-04
+P-0082,Keyboard,388.0,Warehouse-A,2025-02-20
+PROD-83,Building Blocks,168.0,Warehouse-A,2024-01-27
+PROD-84,Wireless Mouse,463.0,Warehouse-A,2024-07-09
+P-0085,Bluetooth Speaker,312.0,WH_E,2024-08-02
+PROD0086,Yoga Mat,189.0,warehouse-d,2024-05-24
+PROD-87,Plant Pot,111.0,Warehouse-B,2024-05-17
+prod-0088,T-Shirt,-49.0,,2025-01-02
+PROD-89,USB-C Hub,218.0,WH_E,2024-07-14
+P-0090,USB-C Hub,220.0,Warehouse-C,2024-07-18
+prod-0091,Building Blocks,378.0,Warehouse-B,2025-01-03
+prod-0092,Jeans,91.0,warehouse-d,2024-07-06
+prod-0093,Notebook,183.0,warehouse-d,2024-04-06
+P-0094,Python Cookbook,20.0,warehouse-d,2024-06-02
+PROD-95,Jeans,208.0,Warehouse-A,2024-06-25
+PROD-0096,Sneakers,120.0,Warehouse-B,2024-04-24
+P-0097,Notebook,165.0,WH_E,2024-07-01
+PROD-98,Sneakers,381.0,Warehouse-B,2024-02-01
+PROD-99,Bluetooth Speaker,461.0,Warehouse-B,2025-03-09
+P-0100,T-Shirt,225.0,Warehouse-B,2024-09-27
+P-0101,LED Bulb,271.0,Warehouse-A,2024-03-10
+PROD-102,LED Bulb,255.0,warehouse-d,2024-05-25
+PROD-0103,Pen Set,168.0,WH_E,2024-08-05
+prod-0104,USB-C Hub,300.0,Warehouse-C,2024-09-02
+P-0105,,118.0,Warehouse-A,2024-04-02
+prod-0106,USB-C Hub,468.0,Warehouse-A,
+PROD-0107,Building Blocks,220.0,WH_E,2024-03-20
+P-0108,LED Bulb,225.0,WH_E,2024-05-08
+PROD-0109,Dumbbell Set,439.0,Warehouse-C,2024-08-11
+PROD-0110,USB-C Hub,365.0,WH_E,2024-11-23
+PROD-111,Bluetooth Speaker,0.0,Warehouse-C,2024-07-21
+PROD-112,Sneakers,210.0,WH_E,2024-04-19
+prod-0113,Bluetooth Speaker,433.0,Warehouse-C,2024-11-24
+PROD-0114,LED Bulb,377.0,Warehouse-B,2024-10-08
+P-0115,Phone Mount,416.0,Warehouse-B,2025-03-15
+PROD-0116,Notebook,260.0,warehouse-d,2024-08-31
+prod-0117,USB-C Hub,492.0,Warehouse-B,2024-03-04
+P-0118,T-Shirt,33.0,WH_E,2024-09-15
+PROD-0119,Bluetooth Speaker,244.0,Warehouse-B,2024-09-11
+P-0120,,227.0,Warehouse-A,2024-07-19
+PROD-0121,Jeans,419.0,Warehouse-C,2024-04-18
+PROD0122,Olive Oil,421.0,WH_E,2024-11-09
+PROD0123,Olive Oil,397.0,Warehouse-B,2024-06-28
+PROD-0124,Phone Mount,26.0,WH_E,2024-12-06
+PROD-0125,Python Cookbook,-32.0,Warehouse-B,2024-10-03
+PROD0126,Wireless Mouse,229.0,warehouse-d,2024-10-01
+PROD-127,Webcam,271.0,warehouse-d,2025-01-13
+PROD-0128,Wireless Mouse,243.0,Warehouse-A,2024-02-29
+PROD0129,Face Cream,265.0,WH_E,2024-04-14
+prod-0130,Plant Pot,310.0,warehouse-d,2024-07-04
+PROD0131,Phone Mount,9.0,Warehouse-C,2024-01-23
+PROD-0132,Phone Mount,95.0,Warehouse-B,2024-11-05
+PROD0133,Notebook,190.0,WH_E,2024-03-21
+PROD-0134,Python Cookbook,313.0,Warehouse-A,2024-11-03
+P-0135,Notebook,-17.0,Warehouse-B,2024-01-17
+PROD-0136,Jeans,367.0,Warehouse-B,2024-10-29
+prod-0137,Plant Pot,103.0,Warehouse-C,2024-05-24
+PROD-138,Building Blocks,230.0,Warehouse-C,2024-11-12
+PROD-139,Olive Oil,203.0,Warehouse-A,2024-05-22
+PROD-140,Notebook,431.0,Warehouse-A,2024-09-06
+PROD0141,T-Shirt,35.0,warehouse-d,2024-06-30
+prod-0142,Webcam,203.0,Warehouse-A,2025-03-03
+PROD-0143,Wireless Mouse,149.0,warehouse-d,2024-06-05
+PROD-144,Water Bottle,271.0,Warehouse-B,2024-02-26
+prod-0145,Sneakers,497.0,warehouse-d,2024-02-21
+PROD-146,Water Bottle,-15.0,Warehouse-A,2025-01-21
+PROD-0147,Building Blocks,377.0,Warehouse-B,2024-03-08
+PROD0148,Phone Mount,309.0,WH_E,2024-11-11
+PROD-0149,Keyboard,26.0,warehouse-d,2024-06-21
+PROD0150,Webcam,421.0,Warehouse-C,2024-07-13
+PROD-151,Pen Set,466.0,WH_E,2024-01-28
+PROD-0152,Wireless Mouse,304.0,Warehouse-C,2024-09-18
+PROD0153,Sneakers,433.0,Warehouse-A,2024-06-27
+P-0154,Olive Oil,54.0,warehouse-d,2024-03-02
+PROD-155,Face Cream,36.0,Warehouse-A,2024-03-21
+P-0156,Wireless Mouse,236.0,Warehouse-A,2024-10-17
+PROD-157,Sneakers,267.0,WH_E,2025-01-23
+P-0158,Olive Oil,465.0,WH_E,2025-03-06
+P-0159,Plant Pot,191.0,Warehouse-C,2025-01-16
+prod-0160,Keyboard,311.0,warehouse-d,2024-02-08
+PROD-0161,Yoga Mat,174.0,Warehouse-C,2025-01-02
+P-0162,Yoga Mat,441.0,Warehouse-B,2024-05-30
+PROD-163,Yoga Mat,388.0,WH_E,2024-04-28
+PROD0164,Yoga Mat,369.0,Warehouse-C,2024-01-16
+PROD-165,Jeans,405.0,WH_E,2024-08-10
+PROD0166,Olive Oil,211.0,Warehouse-B,2024-05-07
+prod-0167,USB-C Hub,56.0,warehouse-d,2024-07-06
+PROD-168,Jeans,3.0,Warehouse-B,2024-01-27
+PROD0169,Water Bottle,369.0,Warehouse-A,2024-07-09
+PROD-0170,Sneakers,463.0,Warehouse-B,2025-01-31
+P-0171,Python Cookbook,266.0,WH_E,2024-07-03
+PROD0172,Webcam,260.0,Warehouse-B,2025-01-31
+P-0173,LED Bulb,54.0,Warehouse-C,2024-09-20
+P-0174,Yoga Mat,439.0,Warehouse-C,2024-06-16
+PROD0175,Pen Set,261.0,warehouse-d,2025-01-30
+P-0176,Keyboard,19.0,WH_E,2024-07-13
+PROD-0177,Notebook,357.0,warehouse-d,2024-01-17
+P-0178,Wireless Mouse,454.0,Warehouse-C,2024-08-26
+prod-0179,USB-C Hub,281.0,warehouse-d,2024-09-22
+PROD-180,Python Cookbook,181.0,warehouse-d,2024-05-20
+PROD0181,Face Cream,143.0,Warehouse-A,2024-10-14
+PROD-182,Phone Mount,229.0,Warehouse-A,2024-07-02
+PROD-183,Olive Oil,30.0,Warehouse-B,2024-03-29
+PROD0184,Yoga Mat,170.0,Warehouse-A,2024-09-23
+PROD-185,USB-C Hub,309.0,Warehouse-B,2024-05-23
+PROD-0186,USB-C Hub,385.0,warehouse-d,2024-10-13
+PROD-0187,Notebook,215.0,WH_E,2024-11-29
+PROD0188,Building Blocks,4.0,warehouse-d,2025-02-20
+prod-0189,Python Cookbook,397.0,Warehouse-A,2024-08-20
+P-0190,Webcam,20.0,Warehouse-B,2024-06-07
+PROD-191,T-Shirt,79.0,Warehouse-C,2025-03-03
+PROD-0192,Notebook,105.0,warehouse-d,2024-09-13
+PROD0193,LED Bulb,353.0,warehouse-d,2024-12-22
+PROD-0194,T-Shirt,247.0,Warehouse-B,2025-02-16
+PROD0195,Jeans,294.0,WH_E,2024-09-19
+PROD-0196,Olive Oil,413.0,Warehouse-B,2024-11-26
+PROD-197,T-Shirt,-46.0,Warehouse-B,2024-12-27
+PROD-198,Water Bottle,226.0,Warehouse-B,2024-11-12
+prod-0199,Olive Oil,376.0,Warehouse-C,2024-01-17
+PROD-0200,Water Bottle,165.0,Warehouse-B,2024-09-08
+PROD-201,Building Blocks,152.0,Warehouse-C,2024-06-26
+P-0202,Python Cookbook,6.0,warehouse-d,2024-12-21
+P-0203,Olive Oil,137.0,warehouse-d,2025-02-14
+P-0204,T-Shirt,121.0,WH_E,2024-11-22
+prod-0205,Face Cream,350.0,Warehouse-B,2024-10-27
+prod-0206,Pen Set,117.0,warehouse-d,2024-05-27
+P-0207,Plant Pot,491.0,WH_E,2025-03-04
+PROD-0208,Notebook,302.0,warehouse-d,2024-06-01
+P-0209,Webcam,391.0,warehouse-d,2024-06-01
+PROD-0210,Pen Set,149.0,Warehouse-B,2024-09-26
+P-0211,Face Cream,260.0,Warehouse-C,2024-01-30
+P-0212,Notebook,140.0,WH_E,2024-05-12
+prod-0213,Notebook,413.0,WH_E,2024-02-06
+PROD-214,T-Shirt,224.0,WH_E,2024-03-14
+PROD-215,Water Bottle,378.0,Warehouse-B,2025-01-08
+PROD0216,Olive Oil,381.0,Warehouse-B,2024-03-02
+PROD-0217,Olive Oil,156.0,Warehouse-C,2024-07-20
+P-0218,Jeans,331.0,warehouse-d,2024-06-04
+P-0219,Sneakers,442.0,WH_E,2024-10-22
+PROD0220,Face Cream,182.0,Warehouse-B,2025-01-13
+P-0221,Notebook,459.0,Warehouse-B,2024-12-27
+PROD0222,Dumbbell Set,127.0,Warehouse-B,2024-04-26
+PROD0223,Plant Pot,355.0,Warehouse-C,2024-08-21
+prod-0224,Olive Oil,132.0,warehouse-d,2024-11-22
+PROD-225,Plant Pot,299.0,Warehouse-A,2024-12-02
+prod-0226,Dumbbell Set,145.0,Warehouse-B,2024-02-16
+PROD-0227,LED Bulb,369.0,WH_E,2024-03-10
+PROD-0228,Webcam,225.0,Warehouse-A,2024-05-24
+PROD0229,Wireless Mouse,189.0,Warehouse-C,2024-08-11
+P-0230,Olive Oil,188.0,WH_E,2024-08-02
+PROD-0231,Water Bottle,471.0,Warehouse-A,2024-02-16
+prod-0232,Olive Oil,420.0,warehouse-d,2025-03-11
+prod-0233,Face Cream,147.0,WH_E,2024-05-28
+PROD-234,Notebook,-17.0,Warehouse-C,2024-11-13
+PROD-235,Plant Pot,364.0,warehouse-d,2024-02-29
+PROD-236,Keyboard,242.0,WH_E,2024-10-19
+PROD-0237,Dumbbell Set,72.0,Warehouse-A,2024-12-22
+PROD-0238,T-Shirt,205.0,Warehouse-B,2025-02-04
+PROD-0239,LED Bulb,401.0,warehouse-d,2024-11-24
+PROD-0240,Notebook,333.0,Warehouse-B,2025-01-04
+PROD-241,Phone Mount,418.0,Warehouse-C,2025-02-11
+prod-0242,Dumbbell Set,367.0,WH_E,2024-11-18
+prod-0243,USB-C Hub,204.0,warehouse-d,2024-06-23
+PROD-0244,Keyboard,68.0,Warehouse-B,2024-11-02
+PROD0245,USB-C Hub,93.0,warehouse-d,2024-10-01
+PROD-0246,Phone Mount,194.0,Warehouse-A,2024-10-03
+P-0247,Sneakers,400.0,Warehouse-A,2025-02-28
+prod-0248,Plant Pot,401.0,warehouse-d,2025-01-30
+PROD-249,Building Blocks,102.0,warehouse-d,2024-05-05
+prod-0250,Keyboard,429.0,Warehouse-A,2024-12-03
+P-0251,USB-C Hub,369.0,Warehouse-A,2024-01-22
+PROD0252,Water Bottle,185.0,warehouse-d,2024-05-03
+PROD-0253,Python Cookbook,-37.0,warehouse-d,2024-05-29
+PROD0254,Plant Pot,249.0,Warehouse-A,2024-03-28
+prod-0255,USB-C Hub,31.0,Warehouse-C,2024-10-27
+prod-0256,Yoga Mat,439.0,Warehouse-B,2024-02-09
+P-0257,Notebook,60.0,Warehouse-A,2024-03-16
+P-0258,Sneakers,275.0,Warehouse-B,2024-04-16
+PROD-0259,Keyboard,300.0,WH_E,2024-12-22
+PROD-260,Face Cream,254.0,Warehouse-A,2024-08-10
+prod-0261,Yoga Mat,86.0,Warehouse-B,2024-03-28
+PROD0262,Water Bottle,351.0,Warehouse-B,2024-12-25
+P-0263,Wireless Mouse,324.0,Warehouse-C,2024-06-23
+PROD0264,T-Shirt,138.0,Warehouse-A,2024-07-10
+P-0265,Phone Mount,200.0,Warehouse-A,2024-05-30
+prod-0266,Notebook,322.0,warehouse-d,2025-01-30
+P-0267,Python Cookbook,102.0,Warehouse-A,2024-05-04
+P-0268,Olive Oil,236.0,Warehouse-C,2024-07-01
+PROD0269,Water Bottle,464.0,warehouse-d,2024-09-25
+prod-0270,Notebook,482.0,Warehouse-A,2025-02-06
+PROD0271,Water Bottle,62.0,Warehouse-A,2024-11-26
+P-0272,Jeans,115.0,warehouse-d,2024-03-29
+prod-0273,Webcam,109.0,Warehouse-B,2025-02-11
+P-0274,Python Cookbook,212.0,warehouse-d,2024-11-07
+PROD-275,USB-C Hub,248.0,WH_E,
+PROD-276,LED Bulb,171.0,WH_E,2025-01-27
+P-0277,Building Blocks,275.0,Warehouse-B,2025-01-29
+PROD0278,Face Cream,24.0,WH_E,2024-07-06
+PROD-0279,Pen Set,-12.0,Warehouse-C,2024-05-18
+PROD-0280,Yoga Mat,222.0,Warehouse-A,2024-04-09
+PROD-281,Jeans,361.0,Warehouse-C,2024-04-21
+PROD0282,Building Blocks,481.0,Warehouse-B,2024-08-05
+PROD-283,Bluetooth Speaker,126.0,Warehouse-A,2024-12-29
+prod-0284,Plant Pot,428.0,Warehouse-B,2024-07-30
+PROD-0285,Notebook,80.0,warehouse-d,2024-06-30
+prod-0286,Phone Mount,244.0,warehouse-d,2024-10-03
+P-0287,Webcam,246.0,Warehouse-C,2024-10-26
+PROD-288,Jeans,79.0,Warehouse-A,2024-04-04
+P-0289,Notebook,107.0,warehouse-d,2024-09-17
+PROD0290,Python Cookbook,10.0,Warehouse-B,2024-07-29
+PROD-0291,Bluetooth Speaker,243.0,Warehouse-C,2024-09-27
+PROD-292,Wireless Mouse,18.0,warehouse-d,2024-07-25
+PROD-293,Phone Mount,295.0,Warehouse-C,2025-01-28
+P-0294,Bluetooth Speaker,0.0,Warehouse-C,2024-02-05
+PROD0295,Building Blocks,409.0,Warehouse-B,2024-10-13
+PROD-0296,Jeans,458.0,Warehouse-C,2024-02-20
+PROD-0297,Building Blocks,322.0,Warehouse-B,2025-03-05
+PROD-0298,Bluetooth Speaker,380.0,WH_E,2024-06-13
+P-0299,Jeans,476.0,Warehouse-B,2025-03-10
+prod-0300,LED Bulb,274.0,Warehouse-C,2024-09-26
+P-0301,Phone Mount,44.0,Warehouse-B,2024-10-02
+PROD-0302,Bluetooth Speaker,-9.0,Warehouse-C,2024-03-20
+PROD-0303,Jeans,495.0,Warehouse-A,2024-08-09
+PROD0304,Keyboard,9.0,Warehouse-A,2024-07-06
+PROD0305,Phone Mount,300.0,Warehouse-C,2024-11-20
+P-0306,Olive Oil,-42.0,Warehouse-A,2024-04-01
+P-0307,Face Cream,340.0,Warehouse-A,2024-03-07
+PROD0308,Building Blocks,228.0,Warehouse-B,2024-10-14
+PROD-0309,Building Blocks,146.0,Warehouse-C,2025-03-02
+PROD-0310,Notebook,-41.0,Warehouse-C,2025-02-14
+P-0311,Pen Set,227.0,Warehouse-B,2024-10-29
+PROD0312,LED Bulb,156.0,warehouse-d,2024-04-02
+prod-0313,Keyboard,23.0,Warehouse-A,2024-11-26
+P-0314,Dumbbell Set,383.0,warehouse-d,2024-12-06
+PROD0315,Webcam,120.0,Warehouse-C,2025-01-13
+P-0316,Phone Mount,436.0,Warehouse-C,2024-11-06
+P-0317,Sneakers,206.0,Warehouse-C,2024-03-05
+PROD-0318,T-Shirt,419.0,Warehouse-C,2024-08-07
+PROD-319,,240.0,Warehouse-C,2024-12-08
+PROD-320,Phone Mount,-17.0,Warehouse-A,2024-09-19
+prod-0321,,-27.0,warehouse-d,2024-10-18
+PROD0322,Sneakers,148.0,Warehouse-B,2024-12-13
+P-0323,Olive Oil,286.0,warehouse-d,2025-03-09
+PROD-324,Wireless Mouse,213.0,warehouse-d,2024-11-24
+PROD-0325,Olive Oil,290.0,Warehouse-C,2024-06-15
+P-0326,Olive Oil,333.0,WH_E,2024-03-08
+P-0327,Building Blocks,493.0,WH_E,2024-03-19
+PROD-0328,Python Cookbook,,WH_E,2025-02-22
+PROD0329,LED Bulb,232.0,Warehouse-B,2024-02-14
+PROD-0330,Wireless Mouse,446.0,WH_E,2024-11-13
+PROD-0331,Webcam,465.0,Warehouse-A,2024-08-22
+prod-0332,Yoga Mat,483.0,Warehouse-C,2024-08-13
+PROD-333,Sneakers,13.0,Warehouse-A,2024-04-09
+prod-0334,Phone Mount,448.0,warehouse-d,2024-12-09
+P-0335,Yoga Mat,314.0,Warehouse-B,2024-05-26
+PROD-336,Bluetooth Speaker,463.0,Warehouse-A,2024-09-05
+PROD-337,Keyboard,347.0,Warehouse-A,2024-10-15
+PROD0338,Water Bottle,368.0,Warehouse-C,2024-12-31
+PROD-0339,Olive Oil,239.0,warehouse-d,2024-12-01
+P-0340,Sneakers,226.0,Warehouse-B,2025-02-06
+PROD-0341,Phone Mount,377.0,warehouse-d,2025-02-21
+P-0342,Notebook,204.0,Warehouse-C,2024-03-31
+PROD-0343,Wireless Mouse,317.0,warehouse-d,2024-10-24
+PROD-344,USB-C Hub,106.0,Warehouse-A,2024-09-15
+PROD-0345,Bluetooth Speaker,88.0,Warehouse-C,2024-10-11
+prod-0346,Webcam,60.0,Warehouse-A,2024-08-25
+prod-0347,Yoga Mat,440.0,WH_E,2025-02-01
+prod-0348,Keyboard,260.0,Warehouse-A,2025-02-12
+PROD0349,Plant Pot,73.0,Warehouse-B,2024-11-15
+PROD0350,Python Cookbook,70.0,warehouse-d,2024-04-14
+P-0351,Dumbbell Set,214.0,Warehouse-B,2024-05-18
+PROD-352,Yoga Mat,292.0,Warehouse-A,2025-01-29
+prod-0353,Wireless Mouse,66.0,WH_E,2024-08-27
+PROD0354,Building Blocks,124.0,warehouse-d,2024-04-13
+PROD0355,Webcam,335.0,Warehouse-C,2025-03-06
+PROD-0356,Bluetooth Speaker,331.0,Warehouse-B,2024-07-07
+PROD-357,Face Cream,270.0,WH_E,2024-04-23
+PROD0358,Jeans,425.0,WH_E,2024-02-17
+PROD0359,Pen Set,351.0,Warehouse-C,2024-07-18
+PROD0360,Plant Pot,468.0,Warehouse-B,2024-12-20
+PROD0361,Plant Pot,305.0,Warehouse-A,2024-03-22
+prod-0362,Dumbbell Set,259.0,warehouse-d,2024-10-01
+PROD0363,Building Blocks,360.0,Warehouse-A,2024-11-22
+prod-0364,Yoga Mat,128.0,Warehouse-A,2024-10-27
+PROD0365,Wireless Mouse,362.0,,2025-01-08
+PROD-0366,Jeans,209.0,Warehouse-A,2024-09-11
+PROD-0367,Yoga Mat,59.0,WH_E,2025-01-06
+prod-0368,Bluetooth Speaker,284.0,warehouse-d,2024-03-07
+prod-0369,Dumbbell Set,295.0,Warehouse-B,2024-06-01
+prod-0370,Sneakers,-21.0,warehouse-d,2025-03-13
+PROD-0371,Phone Mount,460.0,warehouse-d,2024-02-24
+PROD0372,Sneakers,219.0,Warehouse-B,2024-11-28
+PROD-0373,Jeans,384.0,Warehouse-C,2024-12-13
+P-0374,Bluetooth Speaker,353.0,warehouse-d,2024-01-29
+prod-0375,Bluetooth Speaker,456.0,Warehouse-C,2024-10-13
+PROD-376,Bluetooth Speaker,271.0,Warehouse-A,2024-03-19
+prod-0377,USB-C Hub,184.0,Warehouse-B,2024-02-26
+prod-0378,T-Shirt,197.0,warehouse-d,2024-08-03
+P-0379,Water Bottle,409.0,WH_E,2024-05-29
+PROD0380,Water Bottle,-29.0,Warehouse-C,2024-05-14
+P-0381,Dumbbell Set,157.0,Warehouse-A,2024-11-29
+PROD0382,Wireless Mouse,446.0,WH_E,2024-05-29
+prod-0383,Python Cookbook,454.0,warehouse-d,2024-11-26
+prod-0384,Phone Mount,107.0,WH_E,2024-02-21
+P-0385,Notebook,315.0,Warehouse-A,2025-03-04
+PROD-0386,T-Shirt,463.0,Warehouse-C,2024-12-30
+P-0387,LED Bulb,437.0,Warehouse-C,2024-02-01
+P-0388,Olive Oil,169.0,Warehouse-A,2024-05-03
+PROD0389,Keyboard,38.0,Warehouse-A,2024-06-10
+PROD-0390,Notebook,244.0,warehouse-d,2024-10-04
+prod-0391,LED Bulb,66.0,Warehouse-A,2024-11-24
+PROD-392,Water Bottle,429.0,Warehouse-C,2024-07-21
+PROD0393,LED Bulb,350.0,Warehouse-A,2025-03-15
+PROD0394,Keyboard,243.0,Warehouse-C,2024-09-04
+PROD-0395,Notebook,384.0,Warehouse-A,2024-12-22
+PROD-396,LED Bulb,400.0,Warehouse-B,2025-02-25
+PROD0397,T-Shirt,467.0,Warehouse-B,2025-01-28
+PROD-0398,USB-C Hub,17.0,Warehouse-A,2024-06-18
+PROD0399,Dumbbell Set,491.0,Warehouse-C,2024-03-26
+P-0400,USB-C Hub,226.0,Warehouse-B,2024-10-06
+P-0401,Wireless Mouse,31.0,Warehouse-A,2024-09-08
+PROD-402,T-Shirt,-44.0,Warehouse-C,2024-11-26
+PROD0403,Yoga Mat,188.0,Warehouse-A,2025-01-30
+P-0404,Face Cream,216.0,WH_E,2024-12-04
+PROD-0405,Olive Oil,210.0,Warehouse-C,2024-12-05
+P-0406,Phone Mount,366.0,Warehouse-A,2024-09-04
+PROD-0407,Yoga Mat,167.0,Warehouse-B,2025-01-07
+PROD0408,Bluetooth Speaker,48.0,Warehouse-B,2024-04-10
+PROD-0409,Sneakers,388.0,WH_E,2024-10-27
+P-0410,Webcam,351.0,Warehouse-C,2024-08-08
+prod-0411,Wireless Mouse,431.0,WH_E,2024-12-13
+PROD-412,Sneakers,,Warehouse-C,2024-05-05
+PROD-0413,Wireless Mouse,-23.0,WH_E,2024-09-12
+PROD-0414,Phone Mount,388.0,Warehouse-B,2025-01-09
+P-0415,Dumbbell Set,224.0,Warehouse-B,2024-06-01
+PROD-0416,Olive Oil,328.0,Warehouse-A,2025-02-20
+PROD-0417,Olive Oil,60.0,WH_E,2025-01-03
+prod-0418,Face Cream,390.0,WH_E,2025-01-27
+P-0419,Phone Mount,115.0,Warehouse-C,2024-08-05
+P-0420,Building Blocks,212.0,Warehouse-A,2024-08-16
+P-0421,Phone Mount,271.0,Warehouse-A,2024-04-11
+P-0422,Wireless Mouse,257.0,Warehouse-B,2024-10-19
+P-0423,T-Shirt,129.0,WH_E,2024-12-29
+PROD-0424,Wireless Mouse,3.0,Warehouse-B,2024-12-13
+P-0425,Notebook,278.0,warehouse-d,2024-10-10
+PROD-426,Yoga Mat,339.0,warehouse-d,2024-11-30
+P-0427,Yoga Mat,433.0,Warehouse-C,2025-01-07
+P-0428,Yoga Mat,482.0,WH_E,2024-11-30
+PROD-0429,Wireless Mouse,391.0,WH_E,2025-02-18
+prod-0430,Wireless Mouse,-19.0,Warehouse-A,2025-02-01
+PROD-431,Pen Set,484.0,Warehouse-C,2024-01-28
+PROD-432,Python Cookbook,165.0,Warehouse-B,2025-01-07
+PROD-433,Building Blocks,255.0,Warehouse-A,2024-04-30
+PROD0434,Face Cream,265.0,Warehouse-A,2025-02-23
+PROD-0435,USB-C Hub,174.0,Warehouse-C,2024-08-07
+PROD-436,Water Bottle,314.0,WH_E,2024-10-23
+PROD-437,Webcam,-41.0,WH_E,2024-06-08
+PROD-0438,Water Bottle,249.0,Warehouse-B,2024-04-10
+PROD-0439,Sneakers,223.0,Warehouse-A,2024-06-25
+P-0440,Jeans,132.0,Warehouse-B,2025-02-05
+P-0441,USB-C Hub,0.0,warehouse-d,2025-01-14
+prod-0442,Phone Mount,244.0,WH_E,2025-01-21
+PROD-443,USB-C Hub,294.0,Warehouse-A,2024-11-04
+prod-0444,Python Cookbook,23.0,Warehouse-C,2024-09-09
+prod-0445,Python Cookbook,423.0,Warehouse-B,2024-05-09
+PROD-0446,Plant Pot,87.0,WH_E,2024-05-23
+prod-0447,Notebook,428.0,WH_E,2024-10-09
+P-0448,USB-C Hub,429.0,warehouse-d,2024-03-09
+PROD-0449,Bluetooth Speaker,364.0,warehouse-d,2024-07-10
+PROD0450,Face Cream,259.0,WH_E,2024-03-01
+P-0451,Pen Set,319.0,warehouse-d,2024-03-30
+PROD-452,USB-C Hub,140.0,Warehouse-C,2025-01-18
+PROD0453,Notebook,55.0,warehouse-d,2024-07-04
+PROD-0454,Jeans,129.0,warehouse-d,2024-07-04
+prod-0455,Water Bottle,400.0,Warehouse-C,2025-03-13
+PROD-456,Water Bottle,138.0,Warehouse-C,2024-08-25
+P-0457,Pen Set,437.0,Warehouse-B,2024-10-23
+PROD-0458,Dumbbell Set,104.0,Warehouse-A,2025-02-12
+prod-0459,T-Shirt,422.0,WH_E,2024-11-14
+P-0460,T-Shirt,405.0,Warehouse-B,2024-11-11
+prod-0461,Phone Mount,483.0,Warehouse-B,2024-03-29
+PROD-462,T-Shirt,162.0,Warehouse-B,2024-08-16
+PROD-463,USB-C Hub,60.0,Warehouse-A,2024-12-07
+PROD0464,Water Bottle,341.0,Warehouse-C,2024-11-03
+PROD-465,Dumbbell Set,463.0,WH_E,2024-05-07
+PROD0466,USB-C Hub,44.0,warehouse-d,2024-06-05
+PROD-467,Building Blocks,112.0,WH_E,2024-10-03
+P-0468,Webcam,328.0,Warehouse-B,2024-05-22
+P-0469,Pen Set,348.0,warehouse-d,2024-07-13
+prod-0470,Water Bottle,-33.0,Warehouse-A,2025-02-02
+PROD-0471,Yoga Mat,419.0,Warehouse-C,2024-10-01
+PROD-0472,Python Cookbook,4.0,warehouse-d,2024-06-24
+PROD0473,T-Shirt,238.0,Warehouse-A,2024-05-11
+PROD-0474,Water Bottle,401.0,Warehouse-C,2025-03-10
+PROD0475,Python Cookbook,393.0,WH_E,2024-07-17
+PROD-0476,Pen Set,194.0,Warehouse-C,2024-03-17
+PROD0477,LED Bulb,74.0,WH_E,2024-10-16
+PROD-478,T-Shirt,287.0,Warehouse-B,2024-10-17
+prod-0479,Webcam,59.0,Warehouse-C,2024-01-21
+PROD-480,Sneakers,60.0,Warehouse-C,2024-06-03
+PROD-481,USB-C Hub,155.0,Warehouse-B,2024-10-26
+P-0482,Wireless Mouse,284.0,Warehouse-A,2024-03-26
+PROD-483,Pen Set,277.0,Warehouse-C,2024-09-20
+PROD-484,Python Cookbook,139.0,Warehouse-B,2024-12-15
+PROD0485,Pen Set,401.0,WH_E,2024-04-21
+PROD0486,Sneakers,195.0,Warehouse-C,2024-06-20
+PROD-0487,Keyboard,110.0,Warehouse-B,2025-01-25
+prod-0488,Keyboard,357.0,Warehouse-C,2024-10-02
+PROD-489,Dumbbell Set,440.0,Warehouse-B,2025-02-26
+PROD-490,Notebook,237.0,Warehouse-A,2024-04-14
+PROD-491,USB-C Hub,452.0,Warehouse-C,2024-05-24
+PROD-492,Olive Oil,2.0,Warehouse-A,2024-04-14
+P-0493,Building Blocks,145.0,Warehouse-C,2024-12-06
+prod-0494,Bluetooth Speaker,386.0,Warehouse-A,2024-07-14
+PROD0495,Dumbbell Set,235.0,,2024-07-31
+prod-0496,Keyboard,21.0,Warehouse-A,2024-09-01
+prod-0497,Keyboard,315.0,Warehouse-C,2024-05-24
+PROD-0498,Phone Mount,115.0,WH_E,2025-02-15
+PROD0499,Wireless Mouse,273.0,Warehouse-B,2024-04-11
+PROD0500,Python Cookbook,463.0,WH_E,2024-03-09
+prod-0501,Water Bottle,500.0,WH_E,2024-09-27
+PROD0502,Keyboard,170.0,WH_E,2025-01-13
+prod-0503,Jeans,264.0,WH_E,2024-08-11
+PROD-504,Pen Set,243.0,Warehouse-A,2025-03-04
+PROD-505,LED Bulb,293.0,WH_E,2025-01-19
+PROD-0506,Python Cookbook,388.0,Warehouse-A,2024-04-01
+PROD0507,Notebook,71.0,Warehouse-B,2024-12-03
+prod-0508,LED Bulb,278.0,WH_E,2024-06-07
+prod-0509,Python Cookbook,263.0,Warehouse-C,2024-12-22
+prod-0510,Pen Set,58.0,warehouse-d,2024-09-17
+PROD0511,Building Blocks,300.0,Warehouse-A,2024-02-12
+PROD-512,Pen Set,206.0,warehouse-d,2024-03-12
+P-0513,Bluetooth Speaker,231.0,Warehouse-B,2024-02-29
+P-0514,Pen Set,28.0,Warehouse-C,2024-12-22
+PROD-0515,Water Bottle,164.0,Warehouse-B,2024-07-13
+prod-0516,Notebook,238.0,WH_E,2024-03-25
+prod-0517,Olive Oil,245.0,Warehouse-B,2024-07-22
+prod-0518,Wireless Mouse,425.0,Warehouse-B,2024-06-10
+PROD0519,Yoga Mat,0.0,Warehouse-A,2024-08-30
+P-0520,Bluetooth Speaker,93.0,WH_E,2024-04-26
+P-0521,T-Shirt,443.0,warehouse-d,2024-09-29
+PROD0522,Bluetooth Speaker,11.0,Warehouse-A,2024-03-10
+prod-0523,Face Cream,285.0,warehouse-d,2025-02-05
+P-0524,USB-C Hub,354.0,Warehouse-B,2024-09-22
+prod-0525,Bluetooth Speaker,254.0,Warehouse-C,2024-05-15
+PROD-526,T-Shirt,54.0,warehouse-d,2024-12-10
+PROD-527,Pen Set,458.0,Warehouse-C,2024-08-09
+P-0528,Notebook,342.0,warehouse-d,2025-01-09
+PROD-529,Webcam,175.0,Warehouse-C,2024-04-09
+P-0530,Webcam,354.0,Warehouse-A,2024-08-26
+prod-0531,Pen Set,437.0,Warehouse-C,2024-09-02
+PROD-0532,,323.0,Warehouse-A,2024-07-23
+P-0533,Wireless Mouse,392.0,WH_E,2024-03-04
+PROD-0534,Keyboard,,Warehouse-B,2024-09-08
+PROD-0535,Olive Oil,318.0,Warehouse-A,2025-01-05
+prod-0536,Water Bottle,55.0,Warehouse-B,2024-06-15
+PROD0537,LED Bulb,225.0,Warehouse-C,2024-05-10
+PROD-538,Webcam,402.0,WH_E,2024-02-12
+P-0539,Plant Pot,349.0,Warehouse-B,2024-02-24
+PROD0540,Olive Oil,356.0,Warehouse-C,2024-02-22
+PROD-0541,Webcam,74.0,Warehouse-B,2024-06-12
+prod-0542,T-Shirt,52.0,warehouse-d,2025-03-09
+P-0543,Water Bottle,301.0,Warehouse-B,2024-04-20
+PROD0544,Bluetooth Speaker,220.0,Warehouse-B,
+prod-0545,Notebook,136.0,WH_E,2024-08-13
+PROD0546,Yoga Mat,279.0,WH_E,2024-08-31
+prod-0547,Plant Pot,-38.0,Warehouse-C,2024-11-22
+PROD-548,Notebook,84.0,WH_E,2025-01-03
+PROD-0549,Jeans,37.0,WH_E,2024-04-03
+PROD-0550,Olive Oil,462.0,Warehouse-C,2024-08-08
+PROD-0551,Notebook,342.0,WH_E,2024-03-27
+PROD0552,Yoga Mat,450.0,Warehouse-C,2024-04-14
+P-0553,Sneakers,430.0,WH_E,2024-10-24
+PROD0554,Jeans,388.0,warehouse-d,2024-06-09
+PROD-0555,USB-C Hub,489.0,warehouse-d,2024-11-12
+PROD-0556,LED Bulb,251.0,Warehouse-A,2024-04-09
+PROD-557,Jeans,381.0,warehouse-d,2024-06-26
+PROD-558,Bluetooth Speaker,238.0,Warehouse-A,2024-10-24
+PROD-559,USB-C Hub,194.0,Warehouse-B,2024-07-14
+prod-0560,Sneakers,20.0,Warehouse-B,2025-01-12
+PROD-561,Jeans,137.0,Warehouse-A,2024-07-31
+PROD-562,Building Blocks,369.0,Warehouse-B,2024-12-10
+P-0563,Yoga Mat,266.0,warehouse-d,2024-02-25
+PROD-564,,349.0,Warehouse-C,2024-04-27
+P-0565,Webcam,484.0,Warehouse-A,2024-10-09
+PROD-566,Yoga Mat,251.0,warehouse-d,2025-01-23
+P-0567,Webcam,438.0,WH_E,2024-10-31
+PROD-568,Sneakers,428.0,WH_E,2024-09-29
+PROD-569,Face Cream,154.0,WH_E,2024-08-29
+prod-0570,Jeans,4.0,warehouse-d,2024-11-23
+P-0571,Building Blocks,-13.0,WH_E,2024-11-04
+prod-0572,Bluetooth Speaker,471.0,WH_E,2024-09-29
+PROD-573,Pen Set,335.0,warehouse-d,2025-02-19
+PROD-574,Pen Set,206.0,Warehouse-C,2025-02-22
+PROD-575,Plant Pot,139.0,Warehouse-B,2024-02-23
+PROD-576,Olive Oil,323.0,WH_E,2024-04-17
+P-0577,Water Bottle,388.0,Warehouse-C,2025-01-04
+PROD0578,Wireless Mouse,267.0,Warehouse-A,2024-07-25
+PROD0579,Building Blocks,466.0,Warehouse-B,2024-11-26
+PROD-580,Keyboard,305.0,Warehouse-C,2024-01-31
+P-0581,Jeans,467.0,Warehouse-B,2025-02-10
+prod-0582,Pen Set,271.0,Warehouse-C,2024-10-29
+PROD-583,Wireless Mouse,146.0,warehouse-d,2024-10-25
+P-0584,T-Shirt,283.0,warehouse-d,2024-10-06
+PROD-0585,Building Blocks,-29.0,warehouse-d,2024-04-06
+prod-0586,Building Blocks,263.0,Warehouse-A,2024-04-19
+PROD0587,Face Cream,9.0,Warehouse-C,2024-12-25
+PROD-588,Notebook,247.0,WH_E,2024-02-28
+PROD-589,Keyboard,142.0,warehouse-d,2024-12-18
+P-0590,Jeans,468.0,Warehouse-A,2024-08-17
+prod-0591,Face Cream,5.0,Warehouse-B,2024-12-29
+P-0592,USB-C Hub,41.0,Warehouse-C,2025-03-16
+P-0593,Notebook,278.0,Warehouse-C,2025-01-31
+PROD-0594,Pen Set,67.0,Warehouse-B,2024-10-01
+PROD0595,Olive Oil,467.0,Warehouse-C,2025-03-03
+PROD-596,,333.0,Warehouse-A,2024-10-11
+prod-0597,Plant Pot,418.0,WH_E,2024-07-02
+prod-0598,Building Blocks,213.0,Warehouse-A,2024-05-09
+PROD0599,Phone Mount,83.0,Warehouse-C,2024-03-27
+prod-0600,Phone Mount,248.0,Warehouse-A,2025-01-10
+PROD-0601,Face Cream,464.0,Warehouse-B,2024-10-30
+P-0602,Pen Set,18.0,Warehouse-A,2024-10-06
+PROD-603,Sneakers,367.0,WH_E,2024-04-27
+prod-0604,Dumbbell Set,280.0,warehouse-d,2025-01-30
+prod-0605,Building Blocks,33.0,warehouse-d,2024-12-04
+PROD-0606,Sneakers,34.0,warehouse-d,2024-01-22
+PROD-0607,Dumbbell Set,462.0,WH_E,2024-10-09
+PROD-608,Dumbbell Set,286.0,warehouse-d,2024-08-17
+prod-0609,Face Cream,-37.0,Warehouse-C,2024-02-16
+PROD-0610,Keyboard,246.0,Warehouse-C,2025-03-08
+PROD-611,Building Blocks,96.0,Warehouse-B,2024-07-27
+prod-0612,LED Bulb,-28.0,Warehouse-C,2025-02-12
+PROD-0613,Dumbbell Set,493.0,warehouse-d,2024-11-30
+PROD0614,Keyboard,370.0,,2024-12-25
+PROD-0615,Phone Mount,362.0,Warehouse-A,2024-08-24
+PROD0616,Jeans,85.0,Warehouse-A,2025-01-09
+PROD-0617,USB-C Hub,225.0,Warehouse-C,2024-01-23
+PROD0618,LED Bulb,499.0,Warehouse-B,2024-11-09
+PROD0619,Bluetooth Speaker,316.0,warehouse-d,2025-03-09
+prod-0620,Water Bottle,333.0,Warehouse-A,2024-05-15
+prod-0621,Pen Set,248.0,WH_E,2024-03-14
+PROD-622,Olive Oil,114.0,Warehouse-C,2024-10-07
+PROD-623,USB-C Hub,1.0,Warehouse-B,2024-04-16
+P-0624,Keyboard,191.0,Warehouse-B,2024-07-05
+prod-0625,Bluetooth Speaker,184.0,Warehouse-C,2024-02-15
+prod-0626,Pen Set,17.0,Warehouse-B,2024-05-05
+P-0627,Keyboard,343.0,warehouse-d,2024-01-29
+PROD0628,Sneakers,417.0,Warehouse-A,2024-02-21
+PROD-629,Phone Mount,,Warehouse-C,2024-07-27
+P-0630,Webcam,99.0,Warehouse-C,2024-08-31
+PROD-0631,Water Bottle,131.0,Warehouse-A,2024-10-21
+PROD0632,Keyboard,,WH_E,2024-07-16
+PROD0633,Plant Pot,110.0,Warehouse-B,2024-06-20
+PROD0634,Phone Mount,100.0,Warehouse-C,2025-01-26
+PROD0635,Dumbbell Set,310.0,Warehouse-A,2024-04-06
+PROD-0636,Bluetooth Speaker,125.0,Warehouse-A,2024-12-30
+PROD-0637,Wireless Mouse,307.0,Warehouse-B,2024-04-12
+PROD-0638,Building Blocks,238.0,Warehouse-B,2024-05-23
+PROD-0639,Jeans,427.0,Warehouse-A,2024-03-07
+P-0640,Notebook,323.0,WH_E,2024-09-18
+prod-0641,Jeans,142.0,Warehouse-B,2025-01-26
+PROD0642,Water Bottle,72.0,Warehouse-A,2024-11-04
+PROD0643,Phone Mount,285.0,Warehouse-C,2024-05-11
+PROD0644,Dumbbell Set,472.0,WH_E,2024-03-29
+PROD-645,Jeans,188.0,WH_E,2024-08-09
+prod-0646,Water Bottle,-39.0,Warehouse-A,2024-05-11
+PROD-0647,USB-C Hub,173.0,Warehouse-A,2024-12-18
+PROD-648,Olive Oil,181.0,,2025-02-28
+PROD0649,Webcam,280.0,warehouse-d,2025-02-15
+PROD-650,Building Blocks,268.0,Warehouse-C,2024-12-03
+PROD0651,Keyboard,,WH_E,2024-01-26
+prod-0652,Notebook,406.0,warehouse-d,2024-06-04
+PROD-653,Olive Oil,235.0,Warehouse-B,2024-02-23
+PROD-0654,Olive Oil,103.0,Warehouse-B,2024-06-16
+PROD-0655,LED Bulb,269.0,Warehouse-C,2024-10-04
+PROD-0656,T-Shirt,139.0,,2024-02-10
+PROD0657,Pen Set,341.0,Warehouse-A,2024-12-24
+PROD-0658,USB-C Hub,462.0,Warehouse-C,2025-02-10
+PROD-0659,USB-C Hub,359.0,Warehouse-C,2024-10-29
+PROD-0660,Plant Pot,274.0,warehouse-d,2025-02-27
+PROD-661,Dumbbell Set,30.0,Warehouse-B,2025-02-14
+P-0662,Sneakers,405.0,warehouse-d,2024-01-31
+PROD0663,Plant Pot,374.0,Warehouse-C,2024-12-13
+PROD0664,Sneakers,284.0,Warehouse-A,2024-11-21
+PROD-0665,Wireless Mouse,27.0,warehouse-d,2024-05-08
+P-0666,Yoga Mat,359.0,WH_E,2024-08-01
+prod-0667,Pen Set,451.0,warehouse-d,2024-10-08
+PROD0668,USB-C Hub,195.0,warehouse-d,2025-01-30
+prod-0669,Python Cookbook,219.0,Warehouse-A,2025-03-08
+PROD0670,Jeans,14.0,Warehouse-A,2024-06-21
+P-0671,Pen Set,217.0,Warehouse-C,2024-12-15
+P-0672,Water Bottle,0.0,WH_E,2024-02-22
+prod-0673,Wireless Mouse,339.0,Warehouse-C,2024-04-20
+PROD-0674,Building Blocks,338.0,Warehouse-C,2024-11-13
+PROD-675,Jeans,190.0,Warehouse-B,2024-02-19
+PROD-676,T-Shirt,264.0,WH_E,2024-10-26
+prod-0677,LED Bulb,404.0,WH_E,2024-03-07
+PROD-678,Jeans,304.0,Warehouse-C,2024-08-12
+PROD-0679,Phone Mount,115.0,Warehouse-C,2025-03-15
+prod-0680,Webcam,84.0,Warehouse-A,2024-08-09
+PROD0681,Keyboard,228.0,Warehouse-B,2024-02-17
+PROD0682,Phone Mount,97.0,WH_E,2024-08-15
+PROD-0683,Face Cream,135.0,Warehouse-C,2024-10-24
+PROD-684,Plant Pot,29.0,Warehouse-B,2024-08-17
+PROD-685,LED Bulb,282.0,warehouse-d,2024-03-05
+prod-0686,Water Bottle,432.0,Warehouse-A,2024-06-29
+prod-0687,Keyboard,-4.0,Warehouse-C,2024-06-25
+PROD-0688,Keyboard,84.0,warehouse-d,2024-11-23
+prod-0689,Face Cream,493.0,WH_E,2024-12-15
+P-0690,Face Cream,256.0,warehouse-d,2024-02-17
+P-0691,Bluetooth Speaker,449.0,Warehouse-B,2024-11-11
+prod-0692,Face Cream,465.0,warehouse-d,2024-12-24
+PROD-0693,LED Bulb,43.0,Warehouse-B,2024-11-02
+prod-0694,Webcam,-38.0,warehouse-d,2024-08-17
+PROD0695,Building Blocks,103.0,Warehouse-B,2024-07-14
+PROD0696,Dumbbell Set,376.0,WH_E,2024-07-13
+P-0697,Face Cream,171.0,warehouse-d,2024-11-21
+PROD0698,Phone Mount,365.0,warehouse-d,2024-06-11
+PROD0699,Olive Oil,205.0,Warehouse-A,2024-11-28
+P-0700,LED Bulb,123.0,Warehouse-A,2025-02-11
+PROD0701,Pen Set,158.0,Warehouse-B,2024-07-26
+PROD-0702,Building Blocks,119.0,Warehouse-B,2025-02-24
+P-0703,Yoga Mat,48.0,Warehouse-B,2024-05-02
+PROD-0704,Pen Set,131.0,warehouse-d,2025-02-18
+prod-0705,Plant Pot,343.0,WH_E,2024-09-03
+prod-0706,Notebook,178.0,warehouse-d,2024-02-09
+PROD-707,Keyboard,73.0,Warehouse-C,2024-07-25
+PROD-708,Webcam,429.0,Warehouse-A,2024-03-07
+PROD-0709,Python Cookbook,269.0,Warehouse-C,2024-11-07
+PROD-0710,Webcam,414.0,warehouse-d,2024-04-07
+PROD-0711,Pen Set,312.0,Warehouse-C,2024-06-05
+prod-0712,Dumbbell Set,115.0,WH_E,2025-02-25
+PROD-713,USB-C Hub,247.0,WH_E,2025-02-14
+P-0714,T-Shirt,310.0,Warehouse-C,2024-07-03
+PROD-0715,Sneakers,460.0,warehouse-d,2024-12-10
+PROD-0716,Python Cookbook,218.0,warehouse-d,2025-03-14
+prod-0717,Sneakers,238.0,warehouse-d,2024-02-18
+PROD0718,Pen Set,328.0,warehouse-d,2024-11-21
+PROD0719,Wireless Mouse,272.0,Warehouse-B,2025-01-18
+P-0720,Phone Mount,79.0,Warehouse-C,2024-04-14
+PROD-0721,Jeans,73.0,Warehouse-A,2025-01-29
+P-0722,Wireless Mouse,66.0,Warehouse-A,2024-12-04
+PROD0723,Sneakers,22.0,WH_E,2024-08-23
+PROD0724,Jeans,365.0,Warehouse-C,2024-06-06
+prod-0725,Python Cookbook,478.0,Warehouse-C,2024-07-30
+P-0726,Phone Mount,430.0,WH_E,2024-07-29
+PROD0727,T-Shirt,461.0,WH_E,2024-05-18
+PROD-728,USB-C Hub,49.0,warehouse-d,2024-11-07
+PROD0729,LED Bulb,282.0,Warehouse-B,2024-12-06
+P-0730,LED Bulb,258.0,Warehouse-A,2025-03-12
+PROD-731,Phone Mount,260.0,Warehouse-C,2024-06-03
+prod-0732,Face Cream,150.0,WH_E,2024-06-16
+PROD0733,Python Cookbook,0.0,Warehouse-B,2024-07-21
+PROD-734,Sneakers,401.0,Warehouse-A,2024-02-17
+PROD-0735,Sneakers,-11.0,Warehouse-A,2024-11-28
+PROD-736,Pen Set,276.0,warehouse-d,2024-08-11
+PROD-737,Yoga Mat,210.0,WH_E,2024-12-25
+prod-0738,Notebook,409.0,Warehouse-A,2024-05-31
+PROD-0739,Dumbbell Set,398.0,Warehouse-C,2025-03-02
+prod-0740,USB-C Hub,197.0,Warehouse-B,2024-09-15
+PROD-741,Plant Pot,26.0,warehouse-d,2024-04-05
+P-0742,Wireless Mouse,-18.0,Warehouse-A,2024-11-16
+PROD0743,T-Shirt,461.0,WH_E,2025-01-02
+P-0744,Wireless Mouse,106.0,WH_E,2024-05-28
+PROD-0745,LED Bulb,405.0,,2025-01-06
+prod-0746,Yoga Mat,47.0,WH_E,2024-04-15
+PROD-747,Webcam,108.0,WH_E,2024-12-21
+PROD-748,Water Bottle,414.0,Warehouse-A,2024-04-18
+PROD-0749,Python Cookbook,348.0,Warehouse-C,2025-03-08
+prod-0750,Building Blocks,134.0,Warehouse-C,2024-10-06
+prod-0751,T-Shirt,60.0,warehouse-d,2024-03-07
+P-0752,Python Cookbook,341.0,Warehouse-B,2025-01-13
+P-0753,Sneakers,144.0,Warehouse-A,2025-02-16
+prod-0754,USB-C Hub,-46.0,warehouse-d,2024-08-08
+PROD0755,Phone Mount,315.0,Warehouse-C,2024-10-06
+P-0756,Sneakers,153.0,Warehouse-A,2024-08-27
+prod-0757,Water Bottle,143.0,Warehouse-B,2024-12-09
+PROD-0758,Notebook,75.0,warehouse-d,2025-01-08
+prod-0759,Wireless Mouse,122.0,WH_E,2024-10-08
+PROD-0760,Phone Mount,356.0,Warehouse-C,2024-03-30
+PROD-0761,Yoga Mat,61.0,warehouse-d,2024-01-30
+PROD-762,Olive Oil,203.0,Warehouse-B,2024-02-16
+PROD-763,Wireless Mouse,301.0,Warehouse-C,2024-12-03
+P-0764,LED Bulb,388.0,WH_E,2024-02-12
+PROD-0765,Webcam,137.0,warehouse-d,2024-05-31
+PROD-766,Jeans,39.0,Warehouse-B,2025-01-08
+P-0767,Plant Pot,348.0,warehouse-d,2024-11-08
+PROD-768,Bluetooth Speaker,119.0,Warehouse-A,2025-02-17
+P-0769,Water Bottle,286.0,Warehouse-A,2024-11-26
+P-0770,Phone Mount,303.0,warehouse-d,2024-08-10
+prod-0771,Face Cream,214.0,Warehouse-A,2024-01-29
+PROD0772,Phone Mount,214.0,warehouse-d,2024-05-25
+P-0773,T-Shirt,290.0,Warehouse-A,2024-08-03
+P-0774,Plant Pot,,Warehouse-B,2024-03-07
+P-0775,Face Cream,166.0,WH_E,2024-04-06
+PROD-776,Python Cookbook,478.0,warehouse-d,2024-10-05
+PROD-0777,Notebook,17.0,Warehouse-B,2024-06-26
+prod-0778,Bluetooth Speaker,499.0,Warehouse-B,2024-05-16
+prod-0779,Plant Pot,272.0,WH_E,2024-03-28
+P-0780,Wireless Mouse,146.0,Warehouse-A,2024-02-05
+PROD0781,Water Bottle,437.0,warehouse-d,2024-04-25
+PROD-0782,Dumbbell Set,323.0,Warehouse-A,2024-02-15
+prod-0783,USB-C Hub,103.0,WH_E,2024-10-20
+PROD0784,Wireless Mouse,419.0,Warehouse-B,2024-11-18
+PROD-0785,Keyboard,217.0,WH_E,2024-03-29
+prod-0786,Bluetooth Speaker,280.0,Warehouse-B,2025-01-12
+prod-0787,Bluetooth Speaker,372.0,Warehouse-A,2024-06-10
+PROD-788,Wireless Mouse,189.0,Warehouse-C,2024-10-14
+PROD-789,Dumbbell Set,45.0,Warehouse-A,2024-12-03
+prod-0790,Water Bottle,8.0,Warehouse-A,2024-11-17
+PROD-0791,Phone Mount,153.0,Warehouse-A,2024-12-02
+PROD0792,Jeans,359.0,Warehouse-C,2025-02-21
+PROD-0793,Dumbbell Set,206.0,Warehouse-C,2024-12-09
+PROD-794,Face Cream,395.0,warehouse-d,2024-10-30
+PROD0795,Dumbbell Set,472.0,Warehouse-A,2025-02-28
+PROD-0796,Dumbbell Set,459.0,warehouse-d,2024-03-20
+PROD-797,USB-C Hub,193.0,Warehouse-B,2024-06-15
+prod-0798,Water Bottle,439.0,Warehouse-B,2025-02-12
+PROD-0799,Phone Mount,453.0,warehouse-d,2025-03-05
+PROD-0800,Plant Pot,260.0,warehouse-d,2024-06-08
+PROD-0801,Sneakers,4.0,Warehouse-C,2024-02-05
+P-0802,Water Bottle,264.0,Warehouse-B,2024-02-26
+PROD-803,T-Shirt,148.0,Warehouse-C,2025-02-15
+PROD0804,Sneakers,37.0,Warehouse-B,2024-07-01
+prod-0805,Bluetooth Speaker,112.0,WH_E,2024-05-08
+prod-0806,Jeans,427.0,Warehouse-A,2024-09-01
+PROD-807,Python Cookbook,219.0,WH_E,2024-05-03
+PROD0808,Bluetooth Speaker,,Warehouse-B,2024-05-30
+PROD-809,Notebook,101.0,Warehouse-C,2024-07-31
+prod-0810,T-Shirt,170.0,warehouse-d,2024-08-25
+P-0811,Face Cream,353.0,Warehouse-B,2024-12-02
+PROD-812,Plant Pot,283.0,warehouse-d,2024-11-17
+P-0813,Sneakers,177.0,warehouse-d,2024-05-21
+PROD-814,Olive Oil,64.0,Warehouse-A,2024-06-03
+PROD-0815,Webcam,412.0,warehouse-d,2024-05-30
+prod-0816,Pen Set,425.0,Warehouse-B,2024-06-24
+PROD0817,Plant Pot,84.0,Warehouse-A,2024-02-17
+PROD0818,Wireless Mouse,254.0,warehouse-d,2024-11-01
+PROD-819,Building Blocks,314.0,Warehouse-B,2024-12-23
+PROD-0820,Jeans,4.0,warehouse-d,2024-01-16
+PROD0821,Notebook,493.0,Warehouse-A,2024-10-14
+PROD-822,Dumbbell Set,259.0,warehouse-d,2025-02-01
+PROD0823,Phone Mount,346.0,WH_E,2025-02-21
+PROD-824,USB-C Hub,319.0,Warehouse-A,2025-02-18
+P-0825,Yoga Mat,212.0,Warehouse-C,2024-10-27
+PROD0826,Olive Oil,149.0,WH_E,2025-03-06
+PROD0827,Notebook,340.0,,2024-12-21
+PROD-0828,Bluetooth Speaker,154.0,Warehouse-A,2024-03-18
+PROD0829,Notebook,202.0,warehouse-d,2025-01-17
+PROD-830,Water Bottle,-9.0,warehouse-d,2025-01-30
+prod-0831,Dumbbell Set,53.0,Warehouse-B,2024-07-30
+prod-0832,Plant Pot,168.0,warehouse-d,2024-12-10
+PROD-833,Pen Set,229.0,Warehouse-B,2024-02-05
+PROD-0834,Building Blocks,210.0,Warehouse-A,2024-09-25
+PROD-835,LED Bulb,142.0,Warehouse-A,2024-01-30
+P-0836,Pen Set,109.0,Warehouse-B,2024-08-20
+P-0837,LED Bulb,308.0,,2024-07-17
+PROD-0838,Plant Pot,323.0,warehouse-d,2024-09-13
+P-0839,Phone Mount,344.0,warehouse-d,2024-10-23
+prod-0840,Phone Mount,475.0,Warehouse-C,2024-12-13
+PROD-0841,Pen Set,382.0,WH_E,2024-02-18
+PROD-842,Bluetooth Speaker,59.0,Warehouse-A,2024-04-13
+PROD0843,Bluetooth Speaker,372.0,Warehouse-A,2025-02-16
+PROD0844,Pen Set,62.0,Warehouse-A,2025-02-21
+PROD-0845,Water Bottle,3.0,Warehouse-A,2024-11-29
+PROD-0846,Bluetooth Speaker,52.0,warehouse-d,2024-11-29
+P-0847,Olive Oil,472.0,Warehouse-B,2025-02-15
+P-0848,Bluetooth Speaker,396.0,Warehouse-B,2024-09-14
+PROD-849,Olive Oil,253.0,WH_E,2024-07-12
+P-0850,Olive Oil,378.0,WH_E,2024-07-07
+PROD-851,Yoga Mat,123.0,Warehouse-A,2024-05-05
+P-0852,Webcam,226.0,Warehouse-C,2024-07-08
+prod-0853,Dumbbell Set,422.0,warehouse-d,2024-03-21
+P-0854,T-Shirt,307.0,WH_E,2024-04-25
+P-0855,Wireless Mouse,74.0,warehouse-d,2024-12-06
+PROD0856,Dumbbell Set,325.0,Warehouse-B,2024-03-12
+PROD-0857,Notebook,460.0,Warehouse-B,2024-09-17
+P-0858,Plant Pot,214.0,Warehouse-A,2024-12-03
+prod-0859,Dumbbell Set,132.0,WH_E,2024-06-25
+PROD-0860,Yoga Mat,266.0,WH_E,2024-02-12
+P-0861,Plant Pot,60.0,warehouse-d,2024-10-09
+prod-0862,Plant Pot,71.0,Warehouse-C,2024-02-02
+PROD-863,Water Bottle,62.0,Warehouse-A,2025-03-12
+PROD-0864,Sneakers,400.0,Warehouse-C,2024-12-20
+PROD-865,Pen Set,422.0,Warehouse-A,2024-08-22
+prod-0866,Python Cookbook,221.0,warehouse-d,2024-05-03
+PROD0867,LED Bulb,0.0,Warehouse-B,2024-03-17
+prod-0868,Yoga Mat,237.0,WH_E,2025-02-03
+PROD-869,Jeans,192.0,Warehouse-A,2024-08-18
+P-0870,Yoga Mat,-49.0,Warehouse-A,2024-08-10
+P-0871,Pen Set,-8.0,Warehouse-A,2024-11-17
+PROD-0872,Plant Pot,66.0,WH_E,2025-02-03
+prod-0873,USB-C Hub,417.0,Warehouse-C,2024-04-06
+PROD-0874,Webcam,399.0,Warehouse-B,2024-11-11
+prod-0875,Water Bottle,366.0,WH_E,2025-01-01
+PROD-876,Olive Oil,48.0,WH_E,2024-02-26
+PROD-0877,Plant Pot,142.0,Warehouse-C,2024-07-06
+PROD-878,Yoga Mat,70.0,Warehouse-A,2024-10-16
+PROD-879,LED Bulb,330.0,Warehouse-B,2024-09-04
+PROD-0880,Wireless Mouse,382.0,Warehouse-C,2024-12-22
+prod-0881,USB-C Hub,465.0,warehouse-d,2024-09-12
+PROD0882,Pen Set,210.0,Warehouse-B,2025-01-01
+PROD-883,Bluetooth Speaker,243.0,warehouse-d,2025-01-15
+PROD-884,Face Cream,435.0,WH_E,2024-08-15
+PROD-885,Face Cream,4.0,Warehouse-C,2025-02-09
+PROD0886,Python Cookbook,70.0,Warehouse-A,2024-12-29
+prod-0887,Keyboard,422.0,WH_E,2025-01-30
+PROD-0888,Building Blocks,133.0,Warehouse-B,2024-09-05
+PROD0889,Python Cookbook,239.0,Warehouse-C,2024-02-29
+PROD0890,Jeans,198.0,Warehouse-A,2024-10-18
+PROD-0891,Python Cookbook,122.0,Warehouse-A,2024-01-24
+PROD0892,Yoga Mat,302.0,Warehouse-C,2025-02-08
+PROD-0893,T-Shirt,322.0,warehouse-d,2025-03-16
+PROD-894,Pen Set,250.0,Warehouse-A,2024-12-08
+PROD-0895,Sneakers,312.0,Warehouse-C,2024-01-16
+PROD-0896,Olive Oil,439.0,WH_E,2024-08-14
+prod-0897,Bluetooth Speaker,229.0,WH_E,2024-10-24
+PROD-898,Yoga Mat,30.0,Warehouse-C,2024-06-17
+prod-0899,USB-C Hub,161.0,Warehouse-A,2024-10-06
+prod-0900,Sneakers,488.0,warehouse-d,2024-12-07
+prod-0901,Building Blocks,266.0,warehouse-d,2024-09-10
+prod-0902,Water Bottle,359.0,Warehouse-B,2024-01-30
+P-0903,Plant Pot,211.0,WH_E,2024-02-23
+PROD-904,USB-C Hub,303.0,Warehouse-A,
+prod-0905,T-Shirt,208.0,WH_E,2024-02-06
+P-0906,LED Bulb,416.0,WH_E,2024-04-27
+PROD-0907,Building Blocks,262.0,WH_E,2025-03-11
+prod-0908,Face Cream,271.0,warehouse-d,2025-01-12
+P-0909,Phone Mount,382.0,Warehouse-A,2024-10-29
+PROD-910,Wireless Mouse,186.0,WH_E,2024-09-10
+P-0911,Bluetooth Speaker,215.0,warehouse-d,2024-09-24
+PROD0912,Wireless Mouse,-16.0,warehouse-d,2024-06-28
+PROD-0913,Python Cookbook,441.0,Warehouse-C,2024-12-01
+PROD0914,Python Cookbook,412.0,Warehouse-C,2025-02-28
+PROD0915,Building Blocks,478.0,WH_E,2024-02-23
+prod-0916,Olive Oil,58.0,Warehouse-B,2024-11-10
+P-0917,Webcam,240.0,warehouse-d,2024-03-30
+PROD-0918,Sneakers,190.0,warehouse-d,2025-01-04
+prod-0919,Yoga Mat,207.0,warehouse-d,2024-08-31
+PROD0920,Building Blocks,146.0,Warehouse-B,2025-03-16
+PROD0921,Keyboard,224.0,Warehouse-B,2024-05-20
+prod-0922,Face Cream,476.0,Warehouse-C,2024-03-12
+PROD0923,Sneakers,18.0,WH_E,2024-07-02
+PROD-0924,Webcam,137.0,Warehouse-A,
+PROD-925,Notebook,454.0,Warehouse-B,2025-03-14
+prod-0926,Olive Oil,280.0,Warehouse-B,2024-04-25
+P-0927,Wireless Mouse,211.0,Warehouse-B,2024-12-15
+prod-0928,Phone Mount,136.0,warehouse-d,2025-02-12
+prod-0929,T-Shirt,-42.0,warehouse-d,2024-04-05
+PROD-0930,Python Cookbook,110.0,Warehouse-C,2024-12-25
+PROD-0931,Pen Set,34.0,Warehouse-B,2024-07-21
+PROD0932,LED Bulb,-15.0,Warehouse-A,2024-12-05
+PROD-933,Face Cream,286.0,Warehouse-C,2024-09-23
+PROD-0934,Sneakers,3.0,Warehouse-A,2024-05-15
+P-0935,Sneakers,218.0,WH_E,2025-01-04
+PROD-0936,Keyboard,197.0,Warehouse-B,2024-10-28
+PROD0937,Water Bottle,313.0,WH_E,2024-11-28
+PROD0938,Olive Oil,230.0,warehouse-d,2024-06-19
+P-0939,Olive Oil,269.0,warehouse-d,2024-09-13
+prod-0940,Plant Pot,196.0,WH_E,2024-12-01
+PROD-0941,Webcam,215.0,Warehouse-A,2025-01-27
+P-0942,Bluetooth Speaker,75.0,Warehouse-B,2025-01-31
+PROD-0943,LED Bulb,279.0,warehouse-d,2024-12-20
+prod-0944,Sneakers,447.0,WH_E,2024-09-11
+PROD-945,Keyboard,260.0,Warehouse-B,2024-09-03
+prod-0946,Dumbbell Set,,WH_E,2024-04-29
+PROD-947,LED Bulb,31.0,Warehouse-A,2024-09-12
+PROD0948,USB-C Hub,90.0,WH_E,2025-01-28
+PROD-0949,Jeans,101.0,warehouse-d,2024-02-12
+PROD0950,Bluetooth Speaker,275.0,WH_E,2024-04-07
+P-0951,T-Shirt,182.0,Warehouse-B,2024-09-10
+P-0952,Water Bottle,149.0,warehouse-d,2024-12-04
+PROD-953,LED Bulb,100.0,warehouse-d,2025-01-22
+PROD-954,Webcam,361.0,Warehouse-A,2024-02-03
+P-0955,LED Bulb,256.0,WH_E,2024-05-16
+PROD0956,Water Bottle,409.0,Warehouse-B,2024-06-21
+P-0957,Bluetooth Speaker,-47.0,Warehouse-B,2024-03-31
+PROD-0958,Wireless Mouse,143.0,warehouse-d,2025-02-11
+P-0959,Pen Set,225.0,WH_E,2024-02-26
+PROD0960,Face Cream,395.0,Warehouse-B,2024-08-05
+prod-0961,Dumbbell Set,429.0,warehouse-d,2024-12-07
+PROD-962,Olive Oil,85.0,warehouse-d,2025-01-28
+PROD-0963,Water Bottle,5.0,warehouse-d,2024-07-26
+PROD-964,Python Cookbook,380.0,Warehouse-A,2024-02-15
+PROD-0965,USB-C Hub,433.0,Warehouse-A,2024-09-20
+PROD-966,Phone Mount,288.0,Warehouse-A,2024-02-16
+P-0967,Bluetooth Speaker,,Warehouse-B,2025-01-16
+prod-0968,Pen Set,208.0,WH_E,2024-05-23
+PROD-0969,Sneakers,54.0,Warehouse-B,2024-10-19
+prod-0970,Bluetooth Speaker,42.0,Warehouse-C,2024-04-16
+PROD-0971,Bluetooth Speaker,409.0,Warehouse-C,2024-04-05
+PROD-972,Webcam,111.0,,2024-02-15
+PROD-973,Notebook,387.0,WH_E,2024-03-05
+PROD-0974,Olive Oil,212.0,Warehouse-B,2025-03-06
+P-0975,Olive Oil,320.0,warehouse-d,2025-01-30
+PROD-976,Face Cream,91.0,Warehouse-A,2024-08-21
+prod-0977,Jeans,476.0,WH_E,2025-01-23
+PROD-0978,Dumbbell Set,128.0,WH_E,2025-02-15
+PROD-0979,Yoga Mat,149.0,WH_E,2025-02-12
+PROD-980,Face Cream,365.0,Warehouse-C,2024-04-01
+prod-0981,Pen Set,276.0,warehouse-d,
+PROD-982,Olive Oil,452.0,WH_E,2025-01-03
+P-0983,Python Cookbook,412.0,Warehouse-A,2024-04-07
+PROD-0984,Sneakers,387.0,Warehouse-B,2024-05-13
+P-0985,Bluetooth Speaker,372.0,Warehouse-A,2024-12-01
+PROD-0986,Face Cream,214.0,warehouse-d,2024-04-26
+PROD-987,Sneakers,172.0,Warehouse-B,2024-11-14
+PROD-988,T-Shirt,402.0,WH_E,2024-06-18
+P-0989,Yoga Mat,60.0,warehouse-d,2024-03-11
+PROD-990,Jeans,94.0,Warehouse-A,2024-09-25
+prod-0991,Webcam,206.0,WH_E,2024-10-09
+P-0992,Jeans,,Warehouse-B,2024-11-11
+PROD-0993,USB-C Hub,243.0,Warehouse-A,2024-07-23
+PROD0994,Notebook,30.0,Warehouse-B,2024-07-23
+PROD0995,T-Shirt,33.0,,2024-04-11
+PROD-0996,Building Blocks,-4.0,Warehouse-C,2024-10-21
+PROD-997,Face Cream,103.0,Warehouse-A,2024-03-18
+PROD0998,Water Bottle,214.0,WH_E,2025-01-26
+P-0999,Wireless Mouse,244.0,WH_E,2024-02-24
+prod-1000,Jeans,349.0,WH_E,2025-03-10
+PROD-1001,Wireless Mouse,468.0,Warehouse-B,2024-12-02
+PROD-1002,Dumbbell Set,288.0,Warehouse-A,2024-10-08
+PROD-1003,Face Cream,486.0,Warehouse-B,2025-03-14
+P-1004,Face Cream,355.0,Warehouse-A,2024-08-28
+P-1005,Face Cream,370.0,Warehouse-B,2024-05-27
+prod-1006,USB-C Hub,434.0,warehouse-d,2024-11-27
+P-1007,Plant Pot,439.0,warehouse-d,2024-12-28
+PROD1008,Phone Mount,96.0,Warehouse-A,2024-10-25
+PROD-1009,Olive Oil,245.0,Warehouse-A,2024-09-04
+PROD-1010,Olive Oil,321.0,Warehouse-B,2024-04-18
+PROD-1011,Notebook,83.0,Warehouse-C,2024-05-27
+PROD-1012,USB-C Hub,26.0,Warehouse-C,2024-07-14
+PROD-1013,USB-C Hub,137.0,WH_E,2024-09-03
+P-1014,Phone Mount,380.0,Warehouse-B,2024-02-24
+PROD-1015,Yoga Mat,419.0,WH_E,2024-09-13
+PROD1016,T-Shirt,480.0,warehouse-d,2025-01-13
+P-1017,Dumbbell Set,351.0,WH_E,2024-09-28
+P-1018,Wireless Mouse,335.0,Warehouse-B,2024-09-07
+P-1019,Building Blocks,55.0,Warehouse-A,2024-06-19
+P-1020,Building Blocks,329.0,Warehouse-B,2025-03-12
+PROD1021,Webcam,237.0,Warehouse-A,2024-03-02
+prod-1022,,32.0,Warehouse-A,2025-02-06
+PROD-1023,Dumbbell Set,342.0,warehouse-d,2024-04-02
+prod-1024,Jeans,329.0,warehouse-d,2024-07-18
+prod-1025,Plant Pot,424.0,Warehouse-A,2024-03-12
+P-1026,Face Cream,59.0,WH_E,2024-11-17
+prod-1027,USB-C Hub,409.0,Warehouse-A,2024-09-17
+P-1028,T-Shirt,264.0,Warehouse-B,2024-07-27
+PROD-1029,Yoga Mat,25.0,Warehouse-C,2024-06-21
+PROD-1030,USB-C Hub,422.0,WH_E,2024-07-23
+PROD-1031,Phone Mount,208.0,warehouse-d,2025-02-07
+PROD1032,T-Shirt,189.0,Warehouse-B,2024-09-14
+P-1033,Notebook,124.0,WH_E,2024-12-25
+prod-1034,Jeans,306.0,Warehouse-A,2024-11-15
+P-1035,,35.0,Warehouse-A,2024-08-03
+PROD-1036,Building Blocks,147.0,WH_E,2024-06-07
+PROD-1037,Yoga Mat,159.0,WH_E,2024-04-28
+P-1038,Water Bottle,262.0,Warehouse-B,2024-12-28
+PROD-1039,Pen Set,489.0,warehouse-d,2024-02-10
+PROD-1040,Olive Oil,405.0,warehouse-d,2025-01-26
+PROD-1041,Pen Set,441.0,warehouse-d,2025-02-07
+P-1042,Wireless Mouse,58.0,Warehouse-B,2024-06-30
+prod-1043,Jeans,460.0,warehouse-d,2024-01-29
+PROD-1044,Webcam,218.0,Warehouse-A,2024-06-01
+prod-1045,USB-C Hub,170.0,Warehouse-A,2024-06-28
+PROD-1046,Yoga Mat,304.0,Warehouse-A,2025-03-15
+PROD1047,LED Bulb,144.0,Warehouse-C,2024-03-06
+PROD1048,Bluetooth Speaker,163.0,Warehouse-C,2024-12-31
+P-1049,Notebook,382.0,warehouse-d,2024-10-29
+PROD1050,Bluetooth Speaker,442.0,Warehouse-C,2024-08-17
+PROD-1051,Wireless Mouse,330.0,WH_E,2024-09-12
+PROD1052,LED Bulb,388.0,Warehouse-C,2025-03-11
+PROD-1053,Notebook,468.0,warehouse-d,2024-04-17
+PROD-1054,Bluetooth Speaker,-16.0,Warehouse-A,2024-09-12
+PROD-1055,Keyboard,461.0,Warehouse-B,2025-03-14
+PROD1056,Wireless Mouse,239.0,Warehouse-C,2024-09-21
+PROD-1057,Jeans,268.0,WH_E,2025-03-03
+PROD-1058,Water Bottle,-21.0,Warehouse-C,2025-01-01
+P-1059,Keyboard,265.0,WH_E,2025-02-20
+PROD-1060,USB-C Hub,161.0,Warehouse-B,2024-04-21
+prod-1061,Wireless Mouse,404.0,Warehouse-B,2024-08-04
+P-1062,Dumbbell Set,293.0,Warehouse-C,2025-02-12
+PROD-1063,Python Cookbook,199.0,Warehouse-C,2024-11-29
+prod-1064,Wireless Mouse,157.0,WH_E,2025-01-29
+P-1065,Notebook,324.0,Warehouse-B,2024-05-15
+P-1066,Pen Set,250.0,Warehouse-C,2024-07-07
+PROD1067,Notebook,25.0,warehouse-d,2024-03-10
+PROD-1068,Face Cream,-25.0,Warehouse-B,2024-01-28
+PROD-1069,Sneakers,195.0,WH_E,2024-04-07
+PROD-1070,Plant Pot,429.0,Warehouse-B,2024-11-18
+P-1071,Bluetooth Speaker,322.0,warehouse-d,2024-02-09
+PROD-1072,Jeans,456.0,Warehouse-B,2024-07-25
+PROD1073,Python Cookbook,155.0,WH_E,2024-06-18
+prod-1074,LED Bulb,231.0,WH_E,2024-09-26
+P-1075,Face Cream,402.0,WH_E,2024-11-19
+PROD-1076,Sneakers,14.0,Warehouse-C,2024-10-16
+P-1077,Sneakers,60.0,Warehouse-C,2024-11-22
+PROD-1078,LED Bulb,376.0,Warehouse-B,2024-02-02
+PROD1079,Sneakers,496.0,WH_E,2024-09-25
+prod-1080,LED Bulb,330.0,warehouse-d,2025-03-04
+PROD-1081,T-Shirt,208.0,Warehouse-C,2024-10-11
+PROD-1082,Plant Pot,-6.0,Warehouse-C,2024-11-03
+PROD-1083,LED Bulb,479.0,Warehouse-C,2025-02-27
+P-1084,Pen Set,459.0,WH_E,2024-04-06
+PROD-1085,Sneakers,352.0,WH_E,2024-05-17
+PROD-1086,Jeans,440.0,WH_E,2024-02-06
+P-1087,Wireless Mouse,412.0,WH_E,2024-01-20
+PROD-1088,Building Blocks,188.0,WH_E,2024-12-26
+PROD-1089,Jeans,151.0,Warehouse-B,2024-09-07
+prod-1090,Jeans,285.0,WH_E,2025-02-13
+PROD-1091,Face Cream,189.0,Warehouse-C,2024-08-21
+PROD1092,Jeans,36.0,Warehouse-A,2024-10-22
+PROD1093,Keyboard,45.0,Warehouse-B,2024-07-23
+PROD-1094,Python Cookbook,90.0,warehouse-d,2024-06-02
+prod-1095,Wireless Mouse,238.0,warehouse-d,2025-01-12
+prod-1096,Phone Mount,314.0,Warehouse-C,2025-01-15
+PROD-1097,LED Bulb,389.0,Warehouse-C,2024-08-09
+P-1098,Pen Set,66.0,warehouse-d,2024-11-07
+PROD1099,Plant Pot,44.0,Warehouse-B,2024-01-31
+prod-1100,Building Blocks,405.0,Warehouse-A,2024-04-29
+PROD-1101,Face Cream,102.0,WH_E,2024-12-21
+PROD-1102,Plant Pot,200.0,warehouse-d,2025-02-16
+prod-1103,USB-C Hub,74.0,Warehouse-C,2024-12-21
+prod-1104,T-Shirt,224.0,WH_E,2024-12-29
+P-1105,Wireless Mouse,130.0,Warehouse-C,2024-11-17
+PROD-1106,Python Cookbook,393.0,Warehouse-C,2024-06-17
+P-1107,Building Blocks,282.0,Warehouse-C,2024-08-10
+PROD-1108,T-Shirt,490.0,warehouse-d,2024-03-03
+P-1109,Face Cream,170.0,Warehouse-B,2025-01-23
+PROD-1110,Wireless Mouse,424.0,WH_E,2024-11-23
+PROD1111,USB-C Hub,182.0,Warehouse-A,2025-02-13
+PROD-1112,Pen Set,234.0,Warehouse-C,2024-10-26
+PROD-1113,Yoga Mat,191.0,warehouse-d,2025-03-15
+P-1114,Pen Set,430.0,Warehouse-B,2025-02-17
+PROD-1115,Bluetooth Speaker,369.0,WH_E,2025-03-14
+PROD-1116,Notebook,226.0,warehouse-d,2024-07-09
+PROD-1117,Dumbbell Set,227.0,Warehouse-B,2024-04-01
+PROD1118,LED Bulb,-8.0,Warehouse-B,2025-02-21
+PROD-1119,Webcam,323.0,Warehouse-C,2024-06-14
+P-1120,Phone Mount,122.0,Warehouse-B,2024-10-25
+PROD1121,Sneakers,346.0,Warehouse-B,2024-02-13
+P-1122,Bluetooth Speaker,162.0,WH_E,2024-12-08
+prod-1123,Python Cookbook,19.0,WH_E,2024-11-16
+P-1124,Phone Mount,235.0,WH_E,2024-02-05
+prod-1125,Jeans,267.0,WH_E,2024-08-22
+PROD-1126,Wireless Mouse,284.0,Warehouse-A,2025-01-13
+prod-1127,Python Cookbook,14.0,Warehouse-B,2025-01-06
+PROD-1128,Phone Mount,156.0,Warehouse-A,2024-05-05
+P-1129,LED Bulb,140.0,warehouse-d,2024-09-07
+P-1130,Water Bottle,403.0,Warehouse-C,2024-04-09
+PROD1131,T-Shirt,223.0,Warehouse-B,2024-06-12
+PROD-1132,Sneakers,94.0,Warehouse-B,2024-05-06
+PROD1133,USB-C Hub,376.0,Warehouse-B,2024-02-24
+PROD-1134,Face Cream,208.0,Warehouse-C,2024-02-21
+prod-1135,USB-C Hub,481.0,WH_E,2024-09-19
+PROD-1136,USB-C Hub,357.0,Warehouse-B,2024-06-28
+PROD-1137,Phone Mount,170.0,,2024-06-17
+PROD1138,Face Cream,116.0,warehouse-d,2024-04-04
+PROD-1139,Python Cookbook,484.0,Warehouse-A,2024-04-21
+prod-1140,Webcam,173.0,Warehouse-C,2024-06-13
+PROD1141,Webcam,186.0,WH_E,2024-05-29
+prod-1142,Bluetooth Speaker,130.0,Warehouse-A,2024-12-28
+prod-1143,Building Blocks,449.0,Warehouse-C,2024-04-23
+P-1144,Sneakers,331.0,warehouse-d,2025-02-11
+prod-1145,Bluetooth Speaker,,warehouse-d,2024-12-01
+prod-1146,Notebook,328.0,Warehouse-C,2024-04-26
+PROD1147,Wireless Mouse,215.0,WH_E,2024-03-30
+prod-1148,Wireless Mouse,51.0,Warehouse-A,2024-11-27
+PROD1149,Python Cookbook,450.0,Warehouse-B,2024-10-26
+PROD-1150,Sneakers,332.0,Warehouse-C,
+P-1151,Yoga Mat,400.0,warehouse-d,2025-01-21
+prod-1152,Olive Oil,452.0,Warehouse-C,2024-06-06
+P-1153,Keyboard,293.0,Warehouse-C,2024-05-03
+PROD-1154,Pen Set,248.0,warehouse-d,2024-02-17
+P-1155,Keyboard,444.0,Warehouse-C,2025-03-11
+prod-1156,T-Shirt,411.0,Warehouse-C,2024-11-15
+prod-1157,,257.0,Warehouse-B,2025-02-02
+PROD-1158,Face Cream,40.0,Warehouse-B,2024-10-29
+prod-1159,Jeans,175.0,WH_E,2024-10-05
+PROD-1160,Yoga Mat,-13.0,Warehouse-C,2024-05-27
+PROD-1161,LED Bulb,46.0,Warehouse-A,2024-05-23
+P-1162,Face Cream,371.0,warehouse-d,2024-10-22
+PROD-1163,Bluetooth Speaker,12.0,Warehouse-B,2024-03-25
+PROD-1164,USB-C Hub,49.0,warehouse-d,2024-05-29
+PROD-1165,Webcam,50.0,Warehouse-B,2024-01-24
+PROD-1166,Jeans,21.0,warehouse-d,2024-04-06
+PROD-1167,LED Bulb,438.0,Warehouse-C,2024-08-07
+PROD-1168,Python Cookbook,495.0,warehouse-d,2024-10-02
+PROD-1169,Olive Oil,397.0,warehouse-d,2024-09-21
+PROD-1170,LED Bulb,99.0,warehouse-d,2024-03-29
+PROD-1171,Keyboard,310.0,Warehouse-C,2024-09-30
+prod-1172,Keyboard,218.0,WH_E,2024-11-20
+PROD-1173,Keyboard,427.0,Warehouse-C,2024-12-23
+PROD1174,USB-C Hub,408.0,Warehouse-C,2024-02-07
+PROD-1175,Pen Set,161.0,WH_E,2024-12-22
+PROD-1176,Plant Pot,198.0,Warehouse-A,2025-03-11
+PROD-1177,Python Cookbook,314.0,WH_E,2025-02-06
+prod-1178,Keyboard,74.0,Warehouse-A,2024-10-15
+P-1179,Sneakers,-7.0,WH_E,2024-01-28
+PROD1180,Face Cream,193.0,Warehouse-A,2024-07-14
+PROD1181,Bluetooth Speaker,371.0,Warehouse-B,2024-02-13
+PROD1182,Phone Mount,,Warehouse-B,2025-02-21
+PROD-1183,Wireless Mouse,39.0,Warehouse-A,2025-03-15
+PROD-1184,Jeans,451.0,Warehouse-C,2024-07-29
+P-1185,Keyboard,21.0,warehouse-d,2024-07-22
+PROD1186,Dumbbell Set,92.0,Warehouse-C,2024-08-26
+PROD1187,Building Blocks,92.0,Warehouse-B,2025-01-20
+PROD-1188,Pen Set,321.0,Warehouse-B,2024-03-07
+PROD1189,Dumbbell Set,119.0,warehouse-d,2024-03-27
+P-1190,Sneakers,470.0,Warehouse-B,2024-01-22
+PROD-1191,Pen Set,402.0,Warehouse-C,2024-07-04
+PROD-1192,Keyboard,464.0,Warehouse-A,2024-10-16
+PROD-1193,Face Cream,382.0,Warehouse-C,2024-10-12
+P-1194,Bluetooth Speaker,499.0,WH_E,2024-10-28
+P-1195,T-Shirt,361.0,Warehouse-C,2024-06-19
+PROD-1196,Olive Oil,164.0,WH_E,2024-08-25
+PROD-1197,Pen Set,452.0,Warehouse-B,2025-01-21
+PROD1198,USB-C Hub,460.0,Warehouse-C,2024-08-05
+prod-1199,Webcam,375.0,Warehouse-A,2025-01-10
+prod-1200,Dumbbell Set,404.0,WH_E,2024-07-27
+PROD-1201,Keyboard,326.0,Warehouse-B,2024-06-14
+prod-1202,Building Blocks,462.0,warehouse-d,2024-02-24
+PROD-1203,Plant Pot,23.0,Warehouse-C,2025-02-23
+prod-1204,USB-C Hub,434.0,WH_E,2024-11-11
+PROD1205,LED Bulb,360.0,warehouse-d,2025-03-16
+PROD1206,Pen Set,371.0,warehouse-d,2024-07-15
+PROD-1207,Phone Mount,341.0,Warehouse-B,2025-02-16
+prod-1208,Olive Oil,-14.0,WH_E,2024-02-19
+P-1209,Notebook,195.0,WH_E,2024-03-04
+PROD-1210,Water Bottle,93.0,Warehouse-A,2024-10-15
+PROD-1211,Water Bottle,71.0,Warehouse-A,2024-08-18
+PROD-1212,LED Bulb,345.0,Warehouse-B,2024-07-02
+PROD-1213,Yoga Mat,364.0,Warehouse-C,2024-05-05
+prod-1214,Building Blocks,22.0,warehouse-d,2024-08-13
+P-1215,Sneakers,302.0,Warehouse-B,2024-06-14
+prod-1216,Wireless Mouse,154.0,Warehouse-A,2024-09-28
+prod-1217,Water Bottle,348.0,WH_E,2024-08-30
+prod-1218,Wireless Mouse,274.0,Warehouse-B,2024-05-08
+P-1219,Phone Mount,-40.0,Warehouse-A,2024-09-02
+P-1220,USB-C Hub,463.0,WH_E,2025-02-27
+P-1221,Sneakers,38.0,Warehouse-C,2024-07-31
+PROD-1222,Face Cream,102.0,Warehouse-A,2024-06-03
+PROD1223,Sneakers,-24.0,warehouse-d,2024-03-14
+prod-1224,Notebook,218.0,Warehouse-C,2025-03-01
+PROD1225,LED Bulb,78.0,WH_E,2024-03-10
+P-1226,Webcam,420.0,Warehouse-A,2024-06-25
+P-1227,Dumbbell Set,319.0,Warehouse-A,2024-05-20
+PROD-1228,Building Blocks,299.0,warehouse-d,2025-01-16
+PROD-1229,Jeans,478.0,Warehouse-B,2025-02-04
+PROD-1230,Bluetooth Speaker,92.0,Warehouse-A,2024-05-16
+PROD-1231,Notebook,144.0,Warehouse-B,2024-02-10
+PROD-1232,Plant Pot,152.0,warehouse-d,2024-08-18
+PROD-1233,LED Bulb,363.0,Warehouse-B,2024-07-04
+prod-1234,Sneakers,168.0,Warehouse-C,2024-10-12
+prod-1235,LED Bulb,188.0,Warehouse-C,2024-11-16
+PROD1236,Building Blocks,69.0,Warehouse-B,2024-04-22
+PROD1237,USB-C Hub,437.0,Warehouse-B,2024-07-17
+P-1238,Water Bottle,247.0,WH_E,2024-05-31
+PROD1239,T-Shirt,467.0,WH_E,2025-01-12
+prod-1240,T-Shirt,472.0,Warehouse-B,2024-10-18
+PROD-1241,Face Cream,161.0,WH_E,2024-04-12
+P-1242,Keyboard,239.0,Warehouse-C,2025-01-20
+PROD1243,Yoga Mat,-37.0,Warehouse-A,2024-07-04
+PROD-1244,USB-C Hub,423.0,Warehouse-C,2024-07-11
+PROD-1245,USB-C Hub,45.0,Warehouse-C,2024-12-17
+PROD-1246,Python Cookbook,481.0,WH_E,2024-03-12
+PROD-1247,USB-C Hub,388.0,Warehouse-C,2024-04-09
+PROD1248,Sneakers,358.0,WH_E,2024-03-16
+PROD-1249,Building Blocks,-25.0,warehouse-d,2025-03-06
+PROD-1250,Water Bottle,258.0,Warehouse-C,2025-02-24
+PROD1251,Water Bottle,269.0,warehouse-d,2024-08-06
+PROD1252,Pen Set,499.0,WH_E,2024-05-17
+PROD-1253,Jeans,227.0,Warehouse-C,2024-02-21
+P-1254,T-Shirt,54.0,Warehouse-A,2025-01-18
+P-1255,Yoga Mat,447.0,warehouse-d,2024-09-07
+PROD1256,Webcam,377.0,Warehouse-C,2025-01-01
+PROD-1257,Water Bottle,412.0,warehouse-d,2024-04-29
+prod-1258,USB-C Hub,381.0,warehouse-d,2025-01-07
+PROD-1259,Wireless Mouse,59.0,Warehouse-A,2024-10-14
+P-1260,Plant Pot,170.0,WH_E,
+PROD-1261,Water Bottle,22.0,Warehouse-C,2024-04-13
+PROD-1262,Olive Oil,359.0,warehouse-d,2024-11-12
+PROD1263,Building Blocks,87.0,Warehouse-A,2024-06-25
+P-1264,Pen Set,416.0,warehouse-d,2024-04-19
+PROD1265,USB-C Hub,210.0,warehouse-d,2025-03-06
+PROD-1266,Building Blocks,424.0,Warehouse-A,2024-05-17
+prod-1267,Keyboard,276.0,warehouse-d,2024-10-22
+PROD-1268,Plant Pot,-23.0,Warehouse-A,2024-09-08
+P-1269,Wireless Mouse,309.0,Warehouse-C,2025-03-03
+PROD-1270,Water Bottle,391.0,Warehouse-C,2024-06-16
+PROD-1271,Notebook,36.0,Warehouse-B,2024-10-18
+PROD1272,Webcam,174.0,Warehouse-C,2024-04-29
+prod-1273,Pen Set,220.0,Warehouse-C,2024-04-04
+prod-1274,Plant Pot,448.0,Warehouse-A,2024-08-24
+PROD1275,Plant Pot,147.0,warehouse-d,2024-07-24
+PROD-1276,Sneakers,181.0,WH_E,2025-01-30
+PROD-1277,Yoga Mat,371.0,Warehouse-C,2024-09-06
+PROD1278,T-Shirt,81.0,WH_E,2024-10-10
+P-1279,Notebook,404.0,Warehouse-B,2024-07-28
+PROD1280,Plant Pot,145.0,Warehouse-B,2024-05-14
+prod-1281,T-Shirt,162.0,WH_E,2025-03-01
+prod-1282,Plant Pot,271.0,warehouse-d,2024-04-21
+P-1283,Sneakers,240.0,WH_E,2024-05-13
+PROD1284,Wireless Mouse,182.0,WH_E,2025-01-16
+P-1285,Building Blocks,478.0,Warehouse-B,2024-05-15
+PROD-1286,Water Bottle,171.0,WH_E,2024-04-15
+PROD-1287,Jeans,29.0,Warehouse-C,2024-08-31
+P-1288,LED Bulb,357.0,WH_E,2024-06-17
+P-1289,LED Bulb,150.0,Warehouse-B,2024-01-31
+P-1290,USB-C Hub,378.0,warehouse-d,2024-12-08
+PROD-1291,Pen Set,289.0,warehouse-d,2024-07-19
+P-1292,Python Cookbook,,Warehouse-C,2024-04-24
+prod-1293,Dumbbell Set,334.0,Warehouse-C,2024-12-04
+PROD1294,Yoga Mat,416.0,Warehouse-C,2024-12-13
+PROD1295,Python Cookbook,12.0,warehouse-d,2024-04-29
+P-1296,Bluetooth Speaker,340.0,warehouse-d,2024-03-30
+P-1297,Yoga Mat,133.0,Warehouse-C,2024-06-08
+PROD-1298,T-Shirt,266.0,WH_E,2025-01-14
+P-1299,Water Bottle,196.0,Warehouse-B,2024-10-12
+PROD-1300,Building Blocks,432.0,Warehouse-A,2024-10-30
+P-1301,Pen Set,365.0,Warehouse-C,2024-06-05
+PROD-1302,Jeans,130.0,WH_E,2024-03-27
+PROD1303,Pen Set,144.0,WH_E,2024-06-07
+PROD-1304,Python Cookbook,128.0,Warehouse-B,2024-11-13
+P-1305,Phone Mount,105.0,Warehouse-C,2024-08-06
+P-1306,Phone Mount,379.0,Warehouse-C,2024-04-24
+prod-1307,Plant Pot,307.0,Warehouse-A,2025-03-09
+prod-1308,Keyboard,377.0,Warehouse-A,2025-01-25
+P-1309,Water Bottle,383.0,warehouse-d,2025-01-16
+PROD1310,LED Bulb,1.0,WH_E,2024-11-15
+PROD1311,Keyboard,328.0,warehouse-d,2025-02-18
+prod-1312,USB-C Hub,380.0,Warehouse-C,2024-10-12
+PROD-1313,Yoga Mat,450.0,Warehouse-B,2024-01-31
+P-1314,Building Blocks,328.0,Warehouse-C,2024-12-02
+PROD-1315,Plant Pot,92.0,warehouse-d,2024-07-26
+prod-1316,Pen Set,284.0,WH_E,2024-11-20
+prod-1317,Plant Pot,323.0,Warehouse-B,2024-02-27
+P-1318,Webcam,88.0,warehouse-d,2024-02-27
+prod-1319,USB-C Hub,418.0,Warehouse-C,2024-01-20
+PROD1320,T-Shirt,423.0,WH_E,2024-05-24
+P-1321,LED Bulb,481.0,WH_E,2024-06-13
+prod-1322,Python Cookbook,488.0,Warehouse-A,2025-02-17
+P-1323,T-Shirt,118.0,warehouse-d,2024-07-07
+PROD1324,Face Cream,306.0,WH_E,2024-12-13
+P-1325,Jeans,-35.0,Warehouse-A,2025-02-17
+PROD-1326,Phone Mount,102.0,Warehouse-B,2024-04-19
+P-1327,T-Shirt,489.0,Warehouse-A,2024-11-29
+PROD1328,Jeans,108.0,Warehouse-C,2024-06-13
+P-1329,Water Bottle,332.0,WH_E,2024-06-30
+PROD-1330,Building Blocks,459.0,warehouse-d,2024-04-27
+PROD1331,Jeans,52.0,Warehouse-C,2024-07-03
+PROD1332,Wireless Mouse,156.0,Warehouse-A,2024-08-26
+PROD-1333,T-Shirt,433.0,WH_E,2024-03-19
+PROD-1334,Yoga Mat,446.0,warehouse-d,2024-09-29
+PROD1335,Face Cream,386.0,Warehouse-A,2024-08-03
+P-1336,Notebook,479.0,Warehouse-B,2024-06-25
+PROD-1337,T-Shirt,262.0,Warehouse-C,2024-03-08
+PROD-1338,Building Blocks,85.0,Warehouse-B,2024-11-18
+P-1339,Sneakers,263.0,WH_E,2024-07-15
+PROD1340,Olive Oil,454.0,WH_E,2024-07-16
+PROD-1341,Keyboard,451.0,Warehouse-B,2024-10-15
+prod-1342,Yoga Mat,390.0,Warehouse-B,2024-05-11
+PROD-1343,LED Bulb,294.0,warehouse-d,2025-01-15
+prod-1344,Keyboard,8.0,Warehouse-C,2024-08-07
+PROD-1345,Bluetooth Speaker,333.0,Warehouse-B,2024-05-27
+prod-1346,T-Shirt,389.0,WH_E,2024-09-05
+PROD-1347,Notebook,260.0,Warehouse-C,2024-05-17
+PROD-1348,Plant Pot,116.0,Warehouse-A,2024-04-01
+PROD-1349,,353.0,warehouse-d,2024-09-13
+PROD-1350,,88.0,WH_E,2025-01-09
+PROD1351,Keyboard,91.0,Warehouse-A,2024-11-01
+P-1352,Sneakers,273.0,Warehouse-A,2024-05-30
+PROD1353,Sneakers,142.0,Warehouse-A,2024-12-05
+P-1354,Webcam,152.0,Warehouse-A,2024-05-16
+P-1355,Face Cream,476.0,Warehouse-A,2024-10-02
+PROD-1356,Jeans,,Warehouse-B,2024-02-12
+PROD-1357,Phone Mount,188.0,Warehouse-A,2024-07-14
+P-1358,LED Bulb,318.0,Warehouse-C,2024-05-27
+PROD1359,Olive Oil,37.0,warehouse-d,2024-10-26
+P-1360,Pen Set,372.0,Warehouse-A,2024-07-12
+PROD-1361,Bluetooth Speaker,464.0,Warehouse-A,2024-06-09
+PROD-1362,Jeans,330.0,warehouse-d,2024-06-27
+PROD-1363,Python Cookbook,106.0,warehouse-d,2024-05-19
+PROD-1364,Olive Oil,437.0,Warehouse-B,2024-06-11
+PROD-1365,Water Bottle,244.0,Warehouse-A,2024-09-02
+prod-1366,USB-C Hub,153.0,Warehouse-B,2024-06-02
+PROD-1367,Keyboard,142.0,Warehouse-B,2025-02-22
+P-1368,Olive Oil,450.0,Warehouse-C,2025-02-18
+PROD1369,Webcam,260.0,WH_E,2024-12-14
+PROD-1370,Notebook,386.0,warehouse-d,2024-10-04
+prod-1371,Wireless Mouse,353.0,Warehouse-B,2024-10-02
+prod-1372,USB-C Hub,419.0,warehouse-d,2024-08-11
+PROD-1373,Bluetooth Speaker,390.0,warehouse-d,2024-10-16
+prod-1374,T-Shirt,106.0,WH_E,2024-11-05
+PROD-1375,T-Shirt,138.0,WH_E,2024-11-04
+PROD-1376,Bluetooth Speaker,-32.0,WH_E,2024-05-21
+prod-1377,Keyboard,7.0,WH_E,2024-10-11
+prod-1378,Olive Oil,488.0,Warehouse-B,2025-01-02
+PROD1379,Keyboard,214.0,Warehouse-A,2024-06-30
+P-1380,USB-C Hub,411.0,Warehouse-B,2025-01-03
+P-1381,Pen Set,-49.0,warehouse-d,2024-06-19
+prod-1382,Phone Mount,451.0,Warehouse-A,2024-11-07
+PROD-1383,Sneakers,123.0,WH_E,2024-12-20
+P-1384,Dumbbell Set,324.0,Warehouse-A,2024-03-29
+PROD-1385,Yoga Mat,130.0,warehouse-d,2024-11-13
+P-1386,Python Cookbook,496.0,warehouse-d,2025-01-31
+P-1387,Keyboard,362.0,Warehouse-B,2024-04-12
+PROD-1388,Face Cream,25.0,Warehouse-C,2024-05-25
+PROD-1389,Water Bottle,92.0,warehouse-d,2024-11-26
+PROD-1390,Plant Pot,468.0,Warehouse-B,2024-02-08
+prod-1391,Yoga Mat,337.0,warehouse-d,2025-02-08
+prod-1392,LED Bulb,131.0,,2024-12-22
+P-1393,Face Cream,249.0,Warehouse-B,2024-09-17
+P-1394,Yoga Mat,65.0,Warehouse-C,2024-03-26
+PROD-1395,Water Bottle,197.0,Warehouse-B,2024-03-01
+PROD-1396,Dumbbell Set,429.0,Warehouse-B,2024-05-12
+P-1397,T-Shirt,303.0,warehouse-d,2024-01-28
+prod-1398,Building Blocks,236.0,Warehouse-C,2024-02-07
+prod-1399,Yoga Mat,182.0,warehouse-d,2024-07-06
+P-1400,USB-C Hub,376.0,Warehouse-A,2024-09-02
+PROD1401,Plant Pot,131.0,Warehouse-A,2024-04-18
+prod-1402,T-Shirt,34.0,Warehouse-B,2024-04-23
+PROD-1403,USB-C Hub,134.0,warehouse-d,
+prod-1404,Python Cookbook,492.0,WH_E,2024-12-01
+PROD1405,Wireless Mouse,492.0,Warehouse-B,2024-09-24
+PROD-1406,Olive Oil,395.0,Warehouse-B,2024-03-26
+PROD-1407,Jeans,256.0,Warehouse-C,2024-01-30
+PROD-1408,Jeans,325.0,Warehouse-C,2024-12-24
+PROD-1409,Python Cookbook,254.0,WH_E,2024-06-19
+PROD-1410,Keyboard,279.0,Warehouse-A,2024-04-21
+prod-1411,USB-C Hub,475.0,Warehouse-A,2024-11-19
+PROD1412,LED Bulb,249.0,Warehouse-A,2024-09-04
+P-1413,LED Bulb,-2.0,Warehouse-B,2024-07-17
+prod-1414,Building Blocks,267.0,Warehouse-B,2024-01-31
+PROD-1415,T-Shirt,495.0,Warehouse-A,2024-01-30
+PROD-1416,Building Blocks,389.0,WH_E,2024-03-04
+PROD-1417,Plant Pot,76.0,warehouse-d,2025-01-15
+P-1418,Plant Pot,19.0,warehouse-d,2024-03-12
+P-1419,Notebook,433.0,WH_E,2024-03-22
+P-1420,Face Cream,366.0,warehouse-d,2025-02-04
+PROD-1421,LED Bulb,415.0,WH_E,2024-07-31
+PROD-1422,Sneakers,65.0,Warehouse-C,2024-06-22
+PROD1423,Dumbbell Set,492.0,Warehouse-A,2024-06-29
+PROD1424,USB-C Hub,268.0,warehouse-d,2024-12-12
+P-1425,Wireless Mouse,199.0,WH_E,2024-11-18
+PROD1426,Bluetooth Speaker,152.0,Warehouse-B,2024-03-22
+prod-1427,Notebook,302.0,Warehouse-C,2024-06-26
+P-1428,Python Cookbook,329.0,Warehouse-C,2024-05-10
+P-1429,Yoga Mat,160.0,Warehouse-B,2024-09-09
+PROD-1430,Face Cream,289.0,Warehouse-C,2024-06-30
+PROD-1431,Wireless Mouse,496.0,warehouse-d,2024-03-07
+prod-1432,Bluetooth Speaker,330.0,Warehouse-B,2024-10-05
+prod-1433,Wireless Mouse,454.0,warehouse-d,2024-07-17
+PROD-1434,Plant Pot,169.0,Warehouse-C,2024-02-06
+prod-1435,Water Bottle,329.0,Warehouse-B,2024-12-09
+PROD-1436,Webcam,36.0,WH_E,2024-03-16
+PROD1437,Water Bottle,102.0,Warehouse-C,2024-10-15
+PROD1438,Sneakers,461.0,Warehouse-B,2024-06-05
+prod-1439,Jeans,201.0,Warehouse-C,2024-05-23
+prod-1440,Water Bottle,432.0,Warehouse-A,2024-12-27
+P-1441,Face Cream,462.0,Warehouse-C,2024-01-23
+prod-1442,Building Blocks,273.0,warehouse-d,2024-06-17
+P-1443,Face Cream,-18.0,Warehouse-C,2024-06-18
+prod-1444,Wireless Mouse,183.0,Warehouse-A,2025-01-02
+prod-1445,Water Bottle,244.0,Warehouse-B,2024-11-25
+prod-1446,Water Bottle,453.0,warehouse-d,2024-12-28
+P-1447,Yoga Mat,418.0,Warehouse-C,2024-04-06
+P-1448,Notebook,17.0,warehouse-d,2024-07-29
+P-1449,Bluetooth Speaker,18.0,Warehouse-B,2024-01-22
+PROD-1450,LED Bulb,443.0,Warehouse-A,2025-01-20
+PROD1451,T-Shirt,188.0,WH_E,2025-01-29
+PROD1452,Bluetooth Speaker,462.0,,2024-06-14
+PROD1453,Keyboard,88.0,WH_E,2024-01-25
+PROD1454,Water Bottle,254.0,WH_E,2024-03-23
+PROD1455,USB-C Hub,112.0,Warehouse-C,2024-03-16
+PROD-1456,Webcam,483.0,Warehouse-C,2025-02-22
+PROD-1457,Olive Oil,414.0,Warehouse-A,2024-02-21
+PROD-1458,Sneakers,149.0,warehouse-d,2024-11-19
+PROD-1459,Water Bottle,203.0,warehouse-d,2024-07-20
+PROD1460,Water Bottle,218.0,warehouse-d,2024-12-02
+PROD1461,Building Blocks,161.0,Warehouse-A,2025-02-08
+PROD1462,Olive Oil,494.0,Warehouse-A,2024-08-31
+PROD-1463,Water Bottle,377.0,warehouse-d,2024-12-16
+prod-1464,Keyboard,60.0,Warehouse-C,2024-11-18
+prod-1465,T-Shirt,84.0,Warehouse-B,2024-09-23
+P-1466,Water Bottle,51.0,Warehouse-C,2024-06-22
+PROD-1467,Water Bottle,208.0,Warehouse-C,2024-02-16
+PROD-1468,Pen Set,52.0,warehouse-d,2024-03-23
+P-1469,Notebook,103.0,Warehouse-B,2024-09-23
+P-1470,Bluetooth Speaker,200.0,WH_E,2024-03-29
+P-1471,Bluetooth Speaker,173.0,Warehouse-C,2024-12-19
+P-1472,Pen Set,401.0,Warehouse-C,2025-01-30
+P-1473,Olive Oil,229.0,Warehouse-A,2024-05-03
+PROD-1474,Yoga Mat,494.0,WH_E,2024-04-10
+PROD-1475,Python Cookbook,30.0,Warehouse-A,2024-05-12
+P-1476,Face Cream,499.0,Warehouse-C,2024-02-20
+PROD-1477,Pen Set,106.0,Warehouse-C,2025-02-06
+PROD-1478,Phone Mount,324.0,Warehouse-B,2024-11-26
+prod-1479,Notebook,148.0,WH_E,2024-05-03
+PROD1480,Yoga Mat,294.0,warehouse-d,2024-07-10
+prod-1481,Keyboard,281.0,Warehouse-B,2024-10-01
+P-1482,Sneakers,170.0,Warehouse-A,2025-03-09
+P-1483,Plant Pot,219.0,Warehouse-B,2024-08-15
+PROD-1484,Dumbbell Set,491.0,Warehouse-A,2024-03-26
+P-1485,Olive Oil,154.0,warehouse-d,2024-03-28
+prod-1486,Building Blocks,347.0,Warehouse-C,2025-02-24
+prod-1487,Sneakers,176.0,warehouse-d,2024-07-29
+P-1488,Plant Pot,252.0,warehouse-d,2024-08-02
+PROD1489,Water Bottle,121.0,Warehouse-A,2024-09-20
+PROD1490,Keyboard,67.0,Warehouse-C,2024-07-18
+P-1491,Bluetooth Speaker,69.0,Warehouse-B,2025-02-06
+PROD1492,Olive Oil,169.0,WH_E,2024-04-05
+PROD-1493,Plant Pot,157.0,WH_E,2024-09-01
+PROD1494,Notebook,44.0,warehouse-d,2024-06-10
+PROD1495,T-Shirt,468.0,WH_E,2024-02-16
+PROD1496,Olive Oil,457.0,WH_E,2024-11-02
+PROD-1497,Yoga Mat,392.0,Warehouse-C,2024-10-27
+PROD1498,Olive Oil,37.0,Warehouse-A,2024-07-26
+prod-1499,Plant Pot,237.0,Warehouse-C,2024-04-30
+P-1500,Keyboard,283.0,warehouse-d,2024-10-14
+PROD1501,Bluetooth Speaker,3.0,Warehouse-A,2024-03-08
+PROD1502,Bluetooth Speaker,273.0,warehouse-d,2024-08-30
+PROD1503,Face Cream,153.0,WH_E,2024-10-20
+PROD-1504,USB-C Hub,312.0,Warehouse-B,2024-03-01
+P-1505,Water Bottle,299.0,Warehouse-B,2024-07-16
+PROD-1506,Face Cream,132.0,Warehouse-A,2024-06-09
+PROD-1507,T-Shirt,491.0,WH_E,2024-04-12
+PROD-1508,Notebook,234.0,WH_E,2024-08-08
+P-1509,T-Shirt,292.0,warehouse-d,2024-09-23
+PROD1510,Pen Set,422.0,Warehouse-A,2024-12-14
+PROD-1511,Water Bottle,425.0,Warehouse-A,2024-09-15
+PROD-1512,Wireless Mouse,367.0,Warehouse-B,2025-03-08
+PROD1513,Webcam,474.0,warehouse-d,2024-05-18
+P-1514,Plant Pot,9.0,Warehouse-C,2024-09-17
+prod-1515,Wireless Mouse,380.0,WH_E,2025-03-04
+PROD-1516,Phone Mount,402.0,Warehouse-C,2025-03-09
+prod-1517,Bluetooth Speaker,76.0,warehouse-d,2024-05-11
+PROD-1518,Face Cream,1.0,Warehouse-A,2024-12-08
+PROD1519,Keyboard,365.0,,2025-02-18
+PROD-1520,Wireless Mouse,48.0,warehouse-d,2024-09-13
+PROD-1521,USB-C Hub,357.0,WH_E,2024-02-24
+prod-1522,Python Cookbook,36.0,Warehouse-C,2024-08-23
+PROD-1523,Dumbbell Set,326.0,warehouse-d,2024-12-20
+P-1524,Pen Set,444.0,WH_E,2024-09-01
+PROD-1525,USB-C Hub,293.0,WH_E,2025-01-01
+PROD-1526,Yoga Mat,405.0,warehouse-d,2024-07-26
+prod-1527,Olive Oil,498.0,,2024-07-21
+PROD-1528,Jeans,158.0,Warehouse-B,2024-09-19
+prod-1529,Yoga Mat,172.0,WH_E,2024-07-21
+prod-1530,Olive Oil,467.0,warehouse-d,2024-12-28
+prod-1531,Yoga Mat,247.0,Warehouse-B,2025-02-05
+prod-1532,Wireless Mouse,444.0,WH_E,2024-04-20
+P-1533,Face Cream,445.0,WH_E,2024-03-12
+PROD-1534,Water Bottle,347.0,Warehouse-C,2025-01-11
+prod-1535,Plant Pot,491.0,WH_E,2024-03-20
+PROD1536,Webcam,189.0,WH_E,2024-08-06
+PROD1537,Face Cream,65.0,WH_E,2024-07-01
+prod-1538,Building Blocks,123.0,Warehouse-C,2024-05-08
+PROD-1539,Sneakers,363.0,warehouse-d,2024-05-24
+P-1540,Pen Set,374.0,Warehouse-C,2025-02-26
+P-1541,Python Cookbook,397.0,Warehouse-B,2024-10-03
+prod-1542,T-Shirt,17.0,WH_E,2024-02-10
+P-1543,Keyboard,137.0,Warehouse-A,2024-09-24
+PROD1544,Notebook,-42.0,warehouse-d,2024-10-26
+PROD-1545,Building Blocks,311.0,WH_E,2024-09-27
+P-1546,Pen Set,383.0,Warehouse-B,2024-03-01
+PROD-1547,USB-C Hub,269.0,warehouse-d,2025-01-25
+prod-1548,Pen Set,409.0,Warehouse-A,2024-03-15
+PROD-1549,Face Cream,140.0,Warehouse-B,2024-09-01
+prod-1550,Jeans,26.0,Warehouse-B,2024-05-24
+PROD-1551,Sneakers,313.0,WH_E,2024-07-07
+PROD-1552,USB-C Hub,286.0,WH_E,2024-01-24
+PROD-1553,Wireless Mouse,181.0,Warehouse-B,2025-01-26
+P-1554,Face Cream,268.0,warehouse-d,2024-02-22
+PROD-1555,Phone Mount,497.0,warehouse-d,2024-04-17
+PROD-1556,Yoga Mat,130.0,Warehouse-C,2024-08-24
+PROD-1557,Pen Set,404.0,Warehouse-C,2024-08-17
+PROD1558,Dumbbell Set,52.0,WH_E,2025-02-09
+PROD-1559,Water Bottle,52.0,Warehouse-B,2024-11-09
+prod-1560,Notebook,133.0,Warehouse-C,2024-11-15
+P-1561,Notebook,119.0,Warehouse-A,2024-11-22
+PROD-1562,Building Blocks,434.0,Warehouse-A,2024-12-15
+PROD-1563,Building Blocks,162.0,Warehouse-B,2024-05-18
+prod-1564,Wireless Mouse,249.0,Warehouse-A,2024-09-04
+prod-1565,T-Shirt,464.0,,2025-01-18
+prod-1566,Building Blocks,249.0,warehouse-d,2024-01-28
+PROD-1567,Face Cream,356.0,warehouse-d,2024-02-26
+prod-1568,Wireless Mouse,162.0,Warehouse-C,2024-05-24
+PROD-1569,Phone Mount,31.0,WH_E,2024-09-26
+PROD1570,Jeans,225.0,warehouse-d,2024-08-07
+PROD1571,Sneakers,166.0,warehouse-d,2025-02-24
+P-1572,Webcam,272.0,Warehouse-B,2024-04-15
+PROD-1573,Pen Set,164.0,Warehouse-A,2024-02-27
+prod-1574,Phone Mount,106.0,Warehouse-A,2024-06-11
+PROD1575,Bluetooth Speaker,60.0,warehouse-d,2024-02-12
+P-1576,Bluetooth Speaker,344.0,Warehouse-A,2024-03-15
+PROD-1577,T-Shirt,453.0,warehouse-d,2024-06-10
+PROD1578,Python Cookbook,157.0,Warehouse-A,2024-07-15
+PROD1579,Dumbbell Set,471.0,WH_E,2024-09-08
+PROD-1580,Sneakers,220.0,Warehouse-B,2025-01-02
+prod-1581,Webcam,156.0,Warehouse-A,2024-06-25
+P-1582,Plant Pot,351.0,Warehouse-A,2024-03-10
+prod-1583,Python Cookbook,433.0,WH_E,2024-07-08
+PROD1584,Webcam,201.0,Warehouse-B,2024-02-26
+PROD-1585,T-Shirt,93.0,warehouse-d,2025-03-11
+PROD-1586,Pen Set,46.0,Warehouse-A,2024-04-27
+PROD-1587,Sneakers,185.0,Warehouse-A,2024-10-03
+PROD1588,Building Blocks,424.0,WH_E,2024-12-10
+P-1589,Keyboard,345.0,WH_E,2024-02-18
+PROD1590,Wireless Mouse,434.0,Warehouse-C,2024-03-01
+PROD-1591,Jeans,192.0,Warehouse-A,2024-02-24
+P-1592,Python Cookbook,445.0,Warehouse-A,2025-01-13
+P-1593,Building Blocks,369.0,Warehouse-A,2024-08-08
+PROD-1594,,236.0,Warehouse-C,2024-06-20
+prod-1595,Dumbbell Set,242.0,warehouse-d,2024-12-06
+PROD-1596,T-Shirt,173.0,Warehouse-B,2024-04-01
+PROD-1597,Olive Oil,-33.0,Warehouse-C,2024-02-29
+PROD-1598,Phone Mount,129.0,Warehouse-A,2024-03-12
+PROD-1599,Building Blocks,345.0,Warehouse-A,2024-11-19
+prod-1600,Building Blocks,242.0,WH_E,2024-04-21
+PROD-1601,Sneakers,427.0,warehouse-d,2024-10-08
+P-1602,Keyboard,76.0,Warehouse-A,2024-12-30
+PROD1603,Olive Oil,248.0,Warehouse-B,2024-07-16
+PROD-1604,Sneakers,111.0,WH_E,2024-10-23
+P-1605,Water Bottle,428.0,Warehouse-C,2024-05-08
+PROD1606,Water Bottle,9.0,Warehouse-C,2024-02-01
+prod-1607,Plant Pot,492.0,Warehouse-B,2025-03-15
+P-1608,LED Bulb,329.0,warehouse-d,2024-02-16
+PROD1609,Phone Mount,38.0,Warehouse-C,2024-11-14
+PROD1610,Jeans,135.0,Warehouse-B,2024-02-23
+P-1611,USB-C Hub,302.0,warehouse-d,2025-01-16
+PROD1612,Yoga Mat,460.0,warehouse-d,2025-01-27
+PROD-1613,Python Cookbook,159.0,WH_E,2025-02-21
+PROD-1614,T-Shirt,466.0,WH_E,2024-11-16
+PROD-1615,Sneakers,425.0,Warehouse-C,2024-10-16
+P-1616,Jeans,95.0,WH_E,2024-09-13
+PROD-1617,USB-C Hub,19.0,Warehouse-A,2024-03-05
+P-1618,Wireless Mouse,213.0,Warehouse-A,2024-09-08
+PROD-1619,Bluetooth Speaker,435.0,Warehouse-A,2024-02-20
+PROD-1620,USB-C Hub,109.0,Warehouse-B,2025-02-06
+PROD1621,Pen Set,393.0,warehouse-d,2024-08-23
+prod-1622,Keyboard,201.0,Warehouse-C,2024-05-16
+P-1623,Keyboard,-12.0,Warehouse-A,2024-04-09
+P-1624,Notebook,334.0,Warehouse-B,2024-10-23
+prod-1625,Jeans,131.0,,2024-07-05
+P-1626,Webcam,481.0,WH_E,2024-11-05
+prod-1627,T-Shirt,287.0,WH_E,2024-05-21
+PROD1628,Webcam,358.0,Warehouse-B,2024-06-16
+P-1629,Bluetooth Speaker,216.0,Warehouse-B,2024-12-23
+prod-1630,T-Shirt,73.0,Warehouse-B,2024-12-28
+PROD-1631,Dumbbell Set,136.0,WH_E,2024-10-13
+PROD-1632,Phone Mount,111.0,Warehouse-A,2025-01-23
+PROD1633,USB-C Hub,400.0,Warehouse-B,2024-08-19
+PROD-1634,Yoga Mat,455.0,warehouse-d,2024-07-04
+prod-1635,Keyboard,393.0,Warehouse-C,2024-06-29
+PROD-1636,Sneakers,97.0,Warehouse-A,2024-08-06
+PROD-1637,Dumbbell Set,64.0,Warehouse-C,2025-03-01
+prod-1638,Dumbbell Set,348.0,,2024-08-31
+P-1639,LED Bulb,467.0,WH_E,2024-12-25
+PROD1640,USB-C Hub,145.0,Warehouse-B,2024-07-17
+PROD-1641,USB-C Hub,403.0,Warehouse-C,2024-07-29
+prod-1642,Pen Set,203.0,WH_E,2024-05-25
+PROD-1643,Dumbbell Set,324.0,warehouse-d,2025-02-15
+P-1644,Olive Oil,311.0,WH_E,2024-08-13
+P-1645,Notebook,177.0,Warehouse-B,2025-02-27
+PROD1646,Dumbbell Set,186.0,WH_E,2024-01-16
+PROD1647,Building Blocks,382.0,Warehouse-B,2024-05-07
+PROD1648,LED Bulb,180.0,Warehouse-C,2024-03-08
+PROD-1649,Pen Set,184.0,WH_E,2024-11-05
+PROD-1650,Face Cream,57.0,Warehouse-B,2024-06-21
+PROD-1651,Building Blocks,,Warehouse-B,2024-05-06
+prod-1652,Python Cookbook,463.0,Warehouse-C,2025-01-03
+PROD-1653,Building Blocks,-41.0,WH_E,2024-01-21
+prod-1654,Notebook,234.0,Warehouse-B,2025-01-16
+PROD-1655,,163.0,Warehouse-A,2024-03-23
+PROD-1656,Jeans,496.0,WH_E,2024-08-21
+prod-1657,Building Blocks,367.0,Warehouse-A,2024-11-10
+PROD1658,Yoga Mat,75.0,Warehouse-C,2025-02-05
+prod-1659,Yoga Mat,168.0,Warehouse-A,2024-12-30
+P-1660,Face Cream,308.0,warehouse-d,2024-11-07
+prod-1661,Bluetooth Speaker,27.0,warehouse-d,2025-01-30
+prod-1662,T-Shirt,321.0,,2024-11-29
+PROD-1663,Jeans,217.0,WH_E,2024-03-11
+PROD1664,Sneakers,104.0,WH_E,2024-09-20
+PROD-1665,Bluetooth Speaker,244.0,Warehouse-C,2024-02-25
+PROD-1666,Keyboard,109.0,Warehouse-A,2024-11-17
+prod-1667,Water Bottle,197.0,Warehouse-C,2024-12-24
+PROD-1668,USB-C Hub,81.0,Warehouse-A,2024-10-05
+prod-1669,Plant Pot,474.0,WH_E,2024-02-15
+P-1670,Olive Oil,23.0,Warehouse-C,2025-01-07
+prod-1671,Sneakers,304.0,warehouse-d,2024-03-08
+prod-1672,Jeans,107.0,WH_E,
+prod-1673,Pen Set,351.0,Warehouse-C,2024-09-04
+PROD1674,Face Cream,24.0,WH_E,2024-02-25
+P-1675,Pen Set,152.0,Warehouse-C,2024-09-14
+PROD-1676,LED Bulb,297.0,WH_E,2024-05-17
+PROD-1677,Jeans,459.0,Warehouse-C,2024-10-08
+PROD-1678,Notebook,421.0,Warehouse-C,2024-03-07
+P-1679,LED Bulb,253.0,Warehouse-A,2025-02-06
+P-1680,Bluetooth Speaker,226.0,Warehouse-C,2024-03-10
+PROD1681,Face Cream,266.0,WH_E,2024-04-09
+PROD-1682,Python Cookbook,400.0,warehouse-d,
+PROD-1683,Dumbbell Set,151.0,warehouse-d,2024-04-17
+P-1684,LED Bulb,116.0,warehouse-d,2024-06-14
+PROD-1685,LED Bulb,475.0,warehouse-d,2024-11-15
+PROD-1686,T-Shirt,406.0,warehouse-d,2024-08-17
+PROD1687,Keyboard,500.0,,2024-10-27
+PROD1688,Webcam,169.0,Warehouse-C,2024-10-04
+PROD1689,Olive Oil,316.0,Warehouse-C,2024-02-24
+PROD-1690,LED Bulb,205.0,Warehouse-C,2024-12-05
+PROD1691,Building Blocks,123.0,warehouse-d,2025-02-20
+prod-1692,Wireless Mouse,490.0,warehouse-d,2024-04-21
+PROD1693,Webcam,202.0,Warehouse-A,2024-08-31
+prod-1694,Pen Set,413.0,warehouse-d,2025-01-27
+PROD1695,Face Cream,487.0,Warehouse-A,2025-01-02
+P-1696,Sneakers,122.0,Warehouse-B,2025-01-31
+PROD1697,Bluetooth Speaker,228.0,Warehouse-C,2024-03-02
+P-1698,,136.0,warehouse-d,2024-09-09
+PROD1699,Webcam,175.0,WH_E,2024-05-23
+P-1700,Wireless Mouse,319.0,Warehouse-A,2024-07-23
+PROD-1701,Keyboard,392.0,warehouse-d,2024-08-16
+P-1702,Dumbbell Set,341.0,Warehouse-C,2025-01-16
+prod-1703,USB-C Hub,269.0,Warehouse-C,2024-02-02
+PROD-1704,Python Cookbook,132.0,WH_E,2024-11-13
+P-1705,Water Bottle,284.0,Warehouse-C,2024-11-30
+PROD1706,Webcam,116.0,Warehouse-B,2025-03-16
+P-1707,Pen Set,219.0,Warehouse-A,2025-01-12
+PROD1708,Phone Mount,291.0,Warehouse-A,2024-01-16
+P-1709,Webcam,64.0,Warehouse-A,2025-03-09
+PROD1710,Wireless Mouse,426.0,WH_E,2025-01-19
+P-1711,Face Cream,481.0,Warehouse-B,2024-08-13
+prod-1712,Phone Mount,142.0,warehouse-d,2025-01-17
+PROD1713,T-Shirt,321.0,,2024-05-28
+PROD1714,Wireless Mouse,-24.0,Warehouse-A,2024-12-03
+P-1715,Face Cream,34.0,Warehouse-B,2025-01-18
+PROD-1716,LED Bulb,279.0,warehouse-d,2024-08-19
+prod-1717,Yoga Mat,46.0,Warehouse-A,2024-02-17
+prod-1718,Sneakers,405.0,Warehouse-C,2024-09-25
+P-1719,Building Blocks,315.0,Warehouse-A,2024-03-11
+PROD-1720,Yoga Mat,73.0,Warehouse-B,2025-01-17
+P-1721,T-Shirt,362.0,,2024-08-22
+PROD1722,Building Blocks,69.0,Warehouse-C,2024-12-22
+P-1723,T-Shirt,158.0,WH_E,2024-06-10
+P-1724,Sneakers,159.0,Warehouse-A,2024-07-15
+PROD-1725,Notebook,221.0,Warehouse-A,2024-06-20
+PROD-1726,Python Cookbook,330.0,WH_E,2024-04-19
+PROD-1727,Plant Pot,369.0,Warehouse-C,2025-02-11
+PROD1728,Water Bottle,252.0,Warehouse-A,2024-02-16
+PROD1729,Webcam,148.0,WH_E,2025-01-26
+PROD-1730,Wireless Mouse,250.0,,2024-11-29
+prod-1731,Yoga Mat,311.0,Warehouse-A,2024-07-17
+PROD1732,Webcam,132.0,Warehouse-A,2024-06-30
+PROD1733,Dumbbell Set,362.0,WH_E,2024-05-11
+P-1734,Building Blocks,358.0,warehouse-d,2024-10-23
+PROD-1735,Keyboard,182.0,Warehouse-B,2024-11-19
+P-1736,Olive Oil,300.0,warehouse-d,2024-05-21
+PROD1737,Bluetooth Speaker,312.0,warehouse-d,2024-11-24
+P-1738,Dumbbell Set,333.0,Warehouse-B,2024-11-16
+PROD-1739,Building Blocks,92.0,Warehouse-C,2024-03-14
+PROD1740,Olive Oil,347.0,Warehouse-B,2025-02-14
+PROD-1741,Plant Pot,142.0,Warehouse-B,2024-05-20
+prod-1742,Keyboard,86.0,Warehouse-A,2024-10-27
+PROD1743,Pen Set,-44.0,Warehouse-B,
+PROD1744,Building Blocks,106.0,warehouse-d,2024-04-07
+PROD-1745,Face Cream,183.0,Warehouse-B,2024-06-11
+P-1746,Dumbbell Set,-45.0,warehouse-d,2024-11-08
+PROD1747,Webcam,319.0,Warehouse-B,2025-01-02
+PROD-1748,Pen Set,142.0,Warehouse-A,2024-03-17
+prod-1749,Webcam,330.0,Warehouse-B,2024-03-05
+PROD-1750,Dumbbell Set,427.0,WH_E,2024-10-12
+P-1751,Keyboard,214.0,Warehouse-B,2024-03-27
+prod-1752,Bluetooth Speaker,36.0,WH_E,2024-06-08
+PROD1753,Yoga Mat,-12.0,Warehouse-B,2024-02-25
+prod-1754,Jeans,467.0,warehouse-d,2024-09-16
+PROD1755,Jeans,202.0,Warehouse-A,2024-09-12
+P-1756,Water Bottle,145.0,Warehouse-B,
+P-1757,USB-C Hub,186.0,warehouse-d,2025-01-01
+PROD-1758,Bluetooth Speaker,492.0,WH_E,2024-02-23
+PROD1759,T-Shirt,401.0,warehouse-d,2024-11-13
+PROD-1760,Notebook,344.0,warehouse-d,2024-09-10
+P-1761,Webcam,354.0,warehouse-d,2024-01-29
+PROD-1762,Jeans,158.0,Warehouse-C,2024-04-13
+P-1763,LED Bulb,124.0,Warehouse-A,2024-01-18
+PROD-1764,Building Blocks,21.0,Warehouse-C,2024-11-27
+PROD-1765,Building Blocks,64.0,Warehouse-C,2024-08-15
+P-1766,Olive Oil,248.0,Warehouse-C,2025-01-31
+PROD-1767,Webcam,278.0,warehouse-d,2025-03-06
+PROD-1768,Face Cream,336.0,WH_E,2024-12-09
+P-1769,Face Cream,0.0,Warehouse-A,2024-11-09
+PROD-1770,Building Blocks,210.0,warehouse-d,2024-01-22
+PROD1771,Wireless Mouse,161.0,WH_E,2024-02-20
+P-1772,Pen Set,271.0,warehouse-d,2024-02-18
+PROD1773,Face Cream,113.0,WH_E,2024-03-31
+PROD-1774,Plant Pot,344.0,Warehouse-A,2024-10-16
+PROD1775,Sneakers,307.0,warehouse-d,2024-09-08
+prod-1776,Bluetooth Speaker,16.0,Warehouse-A,2024-06-08
+PROD1777,Building Blocks,377.0,Warehouse-B,2024-06-05
+PROD1778,T-Shirt,86.0,Warehouse-C,2024-10-26
+PROD-1779,Phone Mount,-29.0,Warehouse-B,2024-03-02
+PROD-1780,Dumbbell Set,485.0,Warehouse-A,2025-01-16
+PROD1781,Plant Pot,475.0,Warehouse-B,2024-02-18
+prod-1782,Python Cookbook,367.0,Warehouse-B,2024-05-26
+prod-1783,Water Bottle,220.0,WH_E,2024-02-10
+PROD1784,Sneakers,417.0,warehouse-d,2024-04-22
+PROD-1785,Python Cookbook,168.0,warehouse-d,2024-09-19
+prod-1786,Keyboard,-19.0,Warehouse-A,2024-10-13
+prod-1787,USB-C Hub,402.0,warehouse-d,2025-01-13
+P-1788,T-Shirt,59.0,WH_E,2024-01-27
+prod-1789,Python Cookbook,125.0,Warehouse-B,2024-02-07
+PROD-1790,Keyboard,46.0,Warehouse-C,2024-06-09
+PROD-1791,Yoga Mat,460.0,Warehouse-C,2024-04-11
+PROD1792,Face Cream,105.0,Warehouse-C,2024-02-10
+PROD-1793,Jeans,274.0,Warehouse-C,2024-06-26
+PROD-1794,Notebook,216.0,Warehouse-A,2024-11-15
+P-1795,Yoga Mat,190.0,Warehouse-A,2024-06-11
+P-1796,Plant Pot,480.0,WH_E,2024-08-31
+prod-1797,Sneakers,178.0,Warehouse-A,2024-06-19
+PROD1798,Bluetooth Speaker,499.0,Warehouse-C,2024-06-26
+P-1799,Python Cookbook,371.0,WH_E,2024-10-26
+prod-1800,Pen Set,133.0,Warehouse-C,2024-08-16
+prod-1801,Olive Oil,276.0,WH_E,2024-04-05
+PROD-1802,Pen Set,487.0,Warehouse-B,2024-07-20
+prod-1803,Phone Mount,162.0,WH_E,2024-08-01
+prod-1804,Phone Mount,335.0,Warehouse-C,2024-11-03
+PROD-1805,Yoga Mat,394.0,WH_E,2024-12-19
+PROD-1806,Dumbbell Set,494.0,Warehouse-C,2024-03-19
+PROD-1807,Webcam,358.0,Warehouse-C,2024-04-13
+prod-1808,Keyboard,378.0,Warehouse-C,2025-01-02
+P-1809,LED Bulb,233.0,Warehouse-A,2025-01-29
+prod-1810,LED Bulb,343.0,Warehouse-C,2024-07-24
+P-1811,Face Cream,427.0,warehouse-d,2024-09-23
+prod-1812,Phone Mount,60.0,Warehouse-B,2024-02-21
+PROD-1813,Olive Oil,484.0,Warehouse-C,2024-12-17
+PROD-1814,Webcam,445.0,Warehouse-B,2024-06-27
+PROD1815,Wireless Mouse,173.0,warehouse-d,2024-02-15
+PROD-1816,T-Shirt,388.0,Warehouse-C,2024-06-19
+P-1817,Olive Oil,176.0,Warehouse-B,2024-06-17
+PROD-1818,Notebook,8.0,warehouse-d,2024-03-28
+PROD1819,Webcam,447.0,Warehouse-B,2024-08-16
+PROD-1820,Water Bottle,68.0,Warehouse-A,2024-08-30
+PROD1821,Sneakers,9.0,warehouse-d,2024-07-11
+P-1822,Water Bottle,33.0,warehouse-d,2024-04-09
+PROD1823,Plant Pot,204.0,Warehouse-C,2024-07-05
+PROD-1824,Yoga Mat,446.0,Warehouse-C,2024-08-19
+P-1825,Yoga Mat,272.0,warehouse-d,2025-02-14
+PROD-1826,Notebook,,WH_E,2024-12-30
+PROD1827,Bluetooth Speaker,350.0,WH_E,2025-02-04
+PROD-1828,Notebook,241.0,Warehouse-B,2024-05-07
+P-1829,Face Cream,46.0,Warehouse-C,2024-06-21
+PROD-1830,Pen Set,393.0,Warehouse-C,2024-01-17
+P-1831,Keyboard,306.0,Warehouse-B,2024-03-07
+P-1832,LED Bulb,469.0,Warehouse-A,2024-12-29
+prod-1833,Keyboard,28.0,Warehouse-B,2024-08-14
+PROD-1834,Sneakers,136.0,WH_E,2024-10-21
+PROD-1835,Plant Pot,427.0,Warehouse-B,2024-01-23
+P-1836,Jeans,36.0,Warehouse-B,2024-09-24
+P-1837,Python Cookbook,341.0,warehouse-d,2024-10-07
+PROD-1838,Keyboard,124.0,Warehouse-C,2024-11-01
+PROD-1839,Notebook,19.0,warehouse-d,2025-02-01
+PROD-1840,Webcam,124.0,Warehouse-B,2024-11-26
+P-1841,Dumbbell Set,187.0,Warehouse-C,2025-01-13
+PROD-1842,Jeans,230.0,WH_E,2024-04-29
+PROD-1843,Dumbbell Set,64.0,Warehouse-B,2024-06-12
+PROD-1844,Wireless Mouse,48.0,warehouse-d,2025-02-11
+P-1845,Yoga Mat,-40.0,WH_E,2024-06-18
+PROD-1846,Dumbbell Set,185.0,Warehouse-B,
+PROD-1847,USB-C Hub,89.0,Warehouse-B,2024-08-15
+PROD-1848,T-Shirt,431.0,Warehouse-C,2025-01-16
+PROD-1849,Sneakers,252.0,Warehouse-C,2024-12-14
+PROD-1850,Building Blocks,275.0,Warehouse-A,2024-11-25
+prod-1851,Webcam,282.0,WH_E,2024-12-27
+prod-1852,Wireless Mouse,364.0,Warehouse-A,2024-07-23
+P-1853,Bluetooth Speaker,427.0,Warehouse-A,2025-02-22
+PROD-1854,Sneakers,-35.0,WH_E,2025-01-06
+PROD-1855,Webcam,416.0,warehouse-d,2024-02-13
+PROD1856,Jeans,194.0,Warehouse-A,2025-01-15
+PROD-1857,Bluetooth Speaker,58.0,Warehouse-A,2024-10-04
+PROD-1858,T-Shirt,474.0,Warehouse-B,2024-08-05
+PROD-1859,Notebook,39.0,Warehouse-A,2024-06-05
+PROD-1860,Face Cream,448.0,Warehouse-A,2024-03-06
+PROD1861,Water Bottle,121.0,WH_E,2024-09-28
+prod-1862,Python Cookbook,57.0,WH_E,2024-10-31
+prod-1863,Water Bottle,152.0,Warehouse-C,2024-03-22
+prod-1864,Water Bottle,412.0,warehouse-d,2024-08-07
+PROD-1865,Olive Oil,251.0,Warehouse-B,2025-02-28
+prod-1866,Wireless Mouse,131.0,WH_E,2025-01-11
+PROD-1867,Pen Set,154.0,Warehouse-C,2024-07-12
+P-1868,Water Bottle,226.0,Warehouse-C,2024-10-10
+PROD1869,Phone Mount,114.0,Warehouse-A,2025-02-04
+PROD-1870,Olive Oil,411.0,Warehouse-A,2024-07-02
+prod-1871,Face Cream,325.0,Warehouse-C,2024-07-31
+PROD-1872,Water Bottle,455.0,Warehouse-B,2024-02-12
+PROD-1873,Notebook,285.0,warehouse-d,2024-03-27
+PROD-1874,Keyboard,158.0,warehouse-d,2024-12-07
+PROD-1875,Jeans,178.0,warehouse-d,2024-10-05
+PROD-1876,T-Shirt,65.0,WH_E,2025-03-13
+PROD-1877,Python Cookbook,455.0,WH_E,2024-05-03
+PROD1878,Phone Mount,205.0,Warehouse-B,2024-11-23
+PROD1879,Phone Mount,93.0,Warehouse-C,2024-11-02
+P-1880,Keyboard,-43.0,Warehouse-A,2024-12-14
+PROD-1881,Webcam,201.0,Warehouse-C,2024-12-27
+prod-1882,Sneakers,410.0,Warehouse-C,2024-03-11
+prod-1883,Olive Oil,,Warehouse-C,2024-01-30
+PROD1884,T-Shirt,122.0,Warehouse-C,2024-06-06
+PROD-1885,Python Cookbook,109.0,warehouse-d,2024-08-29
+PROD-1886,Plant Pot,430.0,Warehouse-C,2025-01-12
+P-1887,Building Blocks,299.0,Warehouse-C,2024-10-24
+prod-1888,Python Cookbook,149.0,Warehouse-B,2024-02-09
+PROD1889,T-Shirt,352.0,warehouse-d,2025-03-01
+P-1890,Phone Mount,265.0,warehouse-d,2024-08-30
+prod-1891,T-Shirt,30.0,warehouse-d,2024-05-26
+PROD-1892,USB-C Hub,159.0,warehouse-d,2025-01-12
+PROD1893,USB-C Hub,340.0,Warehouse-C,2024-01-20
+PROD-1894,Plant Pot,102.0,WH_E,2025-02-11
+prod-1895,Dumbbell Set,185.0,WH_E,2024-08-18
+PROD-1896,USB-C Hub,357.0,warehouse-d,2024-08-02
+prod-1897,Plant Pot,335.0,WH_E,2024-07-16
+PROD1898,Wireless Mouse,167.0,Warehouse-A,2024-06-06
+P-1899,Water Bottle,403.0,Warehouse-C,2024-09-03
+PROD1900,T-Shirt,240.0,Warehouse-A,2024-04-07
+PROD-1901,Notebook,365.0,Warehouse-A,2024-06-26
+P-1902,Building Blocks,458.0,Warehouse-C,2024-12-27
+PROD-1903,Wireless Mouse,358.0,Warehouse-A,2024-06-27
+PROD-1904,Face Cream,160.0,WH_E,2024-10-26
+P-1905,Pen Set,169.0,warehouse-d,2024-02-07
+PROD-1906,Face Cream,67.0,Warehouse-B,2025-01-31
+P-1907,Notebook,151.0,WH_E,2024-05-02
+prod-1908,Olive Oil,474.0,Warehouse-A,2024-07-06
+PROD-1909,Notebook,314.0,warehouse-d,2024-06-24
+PROD-1910,Python Cookbook,-12.0,warehouse-d,2024-06-05
+PROD-1911,Face Cream,227.0,WH_E,2024-09-23
+PROD1912,Phone Mount,322.0,warehouse-d,2024-09-02
+prod-1913,Pen Set,248.0,Warehouse-B,2024-11-03
+PROD-1914,Face Cream,153.0,Warehouse-B,2024-07-22
+prod-1915,Webcam,50.0,warehouse-d,2024-07-11
+PROD-1916,Building Blocks,124.0,Warehouse-B,2025-01-01
+PROD-1917,LED Bulb,185.0,Warehouse-C,2024-03-21
+PROD-1918,USB-C Hub,302.0,Warehouse-C,2024-04-23
+PROD-1919,Building Blocks,88.0,Warehouse-A,2024-02-16
+PROD1920,Dumbbell Set,44.0,WH_E,2024-02-02
+P-1921,Python Cookbook,392.0,warehouse-d,2024-06-22
+PROD1922,Bluetooth Speaker,200.0,Warehouse-A,2024-03-15
+PROD-1923,Yoga Mat,286.0,Warehouse-B,2024-05-24
+prod-1924,Face Cream,0.0,warehouse-d,2024-08-23
+PROD1925,LED Bulb,156.0,Warehouse-C,2024-03-01
+prod-1926,T-Shirt,150.0,Warehouse-C,2024-04-28
+PROD-1927,Olive Oil,212.0,Warehouse-A,2024-02-18
+PROD1928,Bluetooth Speaker,329.0,Warehouse-C,2024-04-17
+PROD-1929,Building Blocks,488.0,Warehouse-C,2024-12-11
+P-1930,Plant Pot,143.0,Warehouse-B,2024-10-26
+PROD-1931,Phone Mount,57.0,warehouse-d,2025-02-20
+PROD1932,Jeans,163.0,warehouse-d,2024-07-27
+P-1933,Notebook,453.0,Warehouse-C,2025-01-07
+PROD1934,Water Bottle,102.0,Warehouse-B,2025-02-23
+P-1935,T-Shirt,-16.0,Warehouse-A,2025-01-20
+PROD1936,Water Bottle,148.0,Warehouse-A,2025-01-22
+prod-1937,Notebook,426.0,WH_E,2024-04-06
+PROD-1938,Jeans,199.0,Warehouse-B,2024-07-06
+PROD1939,T-Shirt,189.0,Warehouse-C,2024-03-28
+PROD-1940,Bluetooth Speaker,187.0,Warehouse-B,2024-06-02
+P-1941,USB-C Hub,3.0,warehouse-d,2024-02-22
+prod-1942,Phone Mount,131.0,warehouse-d,2024-12-08
+PROD1943,USB-C Hub,321.0,Warehouse-A,2025-01-31
+P-1944,Yoga Mat,373.0,WH_E,2024-03-30
+PROD-1945,Water Bottle,378.0,WH_E,2025-01-06
+PROD-1946,Bluetooth Speaker,211.0,WH_E,2025-02-21
+PROD-1947,Face Cream,476.0,Warehouse-B,2024-08-12
+P-1948,USB-C Hub,76.0,Warehouse-A,2025-03-11
+P-1949,T-Shirt,79.0,WH_E,2024-12-03
+PROD-1950,Building Blocks,204.0,WH_E,2024-08-04
+prod-1951,Keyboard,477.0,Warehouse-A,2024-09-09
+P-1952,Dumbbell Set,362.0,WH_E,2024-03-30
+PROD-1953,Face Cream,307.0,Warehouse-A,2024-10-19
+PROD1954,Water Bottle,469.0,Warehouse-C,2024-11-05
+P-1955,Python Cookbook,268.0,Warehouse-C,2024-02-14
+PROD-1956,Notebook,408.0,Warehouse-B,2024-01-19
+PROD-1957,Bluetooth Speaker,64.0,warehouse-d,2024-07-22
+prod-1958,Pen Set,-28.0,Warehouse-A,2024-11-30
+PROD-1959,Webcam,84.0,warehouse-d,2024-06-01
+P-1960,USB-C Hub,488.0,WH_E,2024-07-14
+prod-1961,Keyboard,417.0,WH_E,2024-03-05
+prod-1962,USB-C Hub,,warehouse-d,2024-05-25
+PROD1963,USB-C Hub,219.0,Warehouse-C,2024-04-06
+prod-1964,T-Shirt,145.0,Warehouse-C,2024-08-03
+P-1965,Pen Set,74.0,Warehouse-A,2024-07-17
+PROD-1966,Dumbbell Set,272.0,Warehouse-C,2024-03-08
+PROD-1967,Water Bottle,43.0,Warehouse-A,2024-06-24
+P-1968,Face Cream,332.0,Warehouse-C,2024-04-17
+P-1969,Jeans,164.0,warehouse-d,2024-03-21
+PROD-1970,Keyboard,54.0,Warehouse-A,2024-10-03
+P-1971,Keyboard,34.0,warehouse-d,2024-10-24
+PROD1972,Wireless Mouse,336.0,warehouse-d,2025-01-14
+prod-1973,Olive Oil,381.0,warehouse-d,2024-09-02
+prod-1974,Face Cream,212.0,WH_E,2024-11-03
+PROD-1975,Bluetooth Speaker,131.0,warehouse-d,2024-02-16
+PROD-1976,Water Bottle,420.0,Warehouse-C,2024-08-08
+prod-1977,,420.0,warehouse-d,2024-05-03
+prod-1978,Yoga Mat,451.0,Warehouse-B,2024-09-09
+P-1979,Phone Mount,318.0,Warehouse-B,2024-07-02
+PROD-1980,Notebook,334.0,Warehouse-B,2025-02-17
+PROD1981,Python Cookbook,164.0,WH_E,2024-12-01
+P-1982,USB-C Hub,389.0,,2024-07-07
+PROD-1983,Face Cream,28.0,Warehouse-C,2024-12-03
+PROD1984,Plant Pot,168.0,warehouse-d,2024-08-04
+prod-1985,Dumbbell Set,289.0,warehouse-d,2024-10-30
+P-1986,Olive Oil,-8.0,WH_E,2025-02-26
+prod-1987,Jeans,424.0,warehouse-d,2024-03-16
+P-1988,USB-C Hub,180.0,warehouse-d,2025-01-24
+PROD-1989,T-Shirt,95.0,Warehouse-A,2024-04-28
+PROD1990,Keyboard,359.0,Warehouse-A,2025-01-03
+PROD-1991,Keyboard,241.0,WH_E,2024-12-10
+prod-1992,Python Cookbook,18.0,Warehouse-A,2024-08-29
+PROD-1993,Olive Oil,401.0,Warehouse-C,2025-03-15
+P-1994,T-Shirt,457.0,warehouse-d,2024-05-23
+PROD-1995,USB-C Hub,16.0,WH_E,2024-06-27
+PROD-1996,Wireless Mouse,470.0,Warehouse-C,2024-09-09
+PROD1997,Plant Pot,149.0,warehouse-d,2024-08-25
+PROD-1998,USB-C Hub,91.0,Warehouse-C,2025-01-07
+prod-1999,LED Bulb,312.0,Warehouse-C,2024-07-25
