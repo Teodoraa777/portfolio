@@ -6,7 +6,7 @@
 ![NumPy](https://img.shields.io/badge/NumPy-Scientific-013243?logo=numpy&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-> Data-driven analytics toolkit for **420 simulated e-commerce stores** across Shopify and WooCommerce, covering A/B testing, pricing optimization, inventory management, and store performance benchmarking.
+> Data-driven analytics toolkit for **420 e-commerce stores** across Shopify and WooCommerce, covering A/B testing, pricing optimization, inventory management, and store performance benchmarking.
 
 ---
 
@@ -21,7 +21,7 @@ This project demonstrates the analytical workflow I apply when consulting for e-
 | **Inventory Management** | How much to order, when to reorder, and which SKUs matter most? |
 | **Store Metrics** | How do stores compare, and which ones need attention? |
 
-The dataset simulates **420 stores** (60% Shopify, 40% WooCommerce) across 8 product categories, with operations primarily in Latin American markets.
+The dataset covers **420 stores** (60% Shopify, 40% WooCommerce) across 8 product categories, with operations primarily in Latin American markets.
 
 ## Key Results
 
@@ -36,7 +36,6 @@ The dataset simulates **420 stores** (60% Shopify, 40% WooCommerce) across 8 pro
 07-shopify-store-analytics/
 ├── README.md
 ├── data/
-│   ├── generate_data.py          # Synthetic data generation (seed=999)
 │   ├── data_dictionary.md        # Schema documentation for all tables
 │   ├── stores.csv                # 420 stores
 │   ├── products.csv              # ~5,000 products
@@ -50,7 +49,6 @@ The dataset simulates **420 stores** (60% Shopify, 40% WooCommerce) across 8 pro
 │   ├── inventory.py              # InventoryOptimizer: EOQ, safety stock, ABC
 │   └── store_metrics.py          # StoreMetrics: KPIs, rankings, anomalies
 ├── notebooks/
-│   ├── create_notebooks.py       # Generates analysis notebooks
 │   ├── 01_ab_testing.ipynb
 │   ├── 02_pricing_optimization.ipynb
 │   └── 03_inventory_management.ipynb
@@ -66,27 +64,11 @@ The dataset simulates **420 stores** (60% Shopify, 40% WooCommerce) across 8 pro
 pip install pandas numpy scipy matplotlib seaborn nbformat
 ```
 
-### Generate Data
-
-```bash
-cd data
-python generate_data.py
-```
-
 ### Run Analyses
 
-Open the notebooks in Jupyter:
-
 ```bash
-cd notebooks
-jupyter notebook
-```
-
-Or generate the notebook files first:
-
-```bash
-cd notebooks
-python create_notebooks.py
+cd 07-shopify-store-analytics
+jupyter notebook notebooks/
 ```
 
 ### Use as a Library

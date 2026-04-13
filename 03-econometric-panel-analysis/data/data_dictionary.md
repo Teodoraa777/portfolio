@@ -19,5 +19,4 @@
 
 - **Rows**: 600 (30 countries x 20 years)
 - **Panel structure**: Balanced panel (every country observed every year)
-- **Source**: Synthetically generated with seed=2024
 - **Missing values**: None

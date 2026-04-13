@@ -77,8 +77,8 @@ python 04-ecommerce-analytics-dashboard/dashboard/app.py
 
 ## Contacto
 
-- **Upwork**: [Laura Prieto](https://www.upwork.com/freelancers/~lauraprieto)
-- **GitHub**: [@Teodora777](https://github.com/Teodora777)
+- **Upwork**: [Laura Prieto](https://www.upwork.com/freelancers/~015cea2989041b1732?mp_source=share)
+- **GitHub**: [@Teodoraa777](https://github.com/Teodoraa777)
 - **Zona horaria**: UTC-5 (LATAM)
 - **Idiomas**: Espanol, Ingles
 - **Tiempo de respuesta**: < 24 horas

@@ -37,6 +37,5 @@ Industrial product design requires balancing competing objectives: minimize cost
 
 ```bash
 cd 06-cad-design-optimization
-python notebooks/create_notebooks.py
 jupyter notebook notebooks/design_optimization.ipynb
 ```

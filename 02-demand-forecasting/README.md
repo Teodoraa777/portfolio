@@ -35,9 +35,8 @@ This project builds and compares three forecasting approaches on three years of 
 02-demand-forecasting/
 ├── README.md
 ├── data/
-│   ├── generate_data.py        # Synthetic data generation (seed=123)
 │   ├── data_dictionary.md      # Column descriptions
-│   └── retail_sales.csv        # Generated dataset
+│   └── retail_sales.csv        # Daily retail sales dataset
 ├── src/
 │   ├── __init__.py
 │   ├── config.py               # Constants and parameters
@@ -45,7 +44,6 @@ This project builds and compares three forecasting approaches on three years of 
 │   ├── models.py               # Model fitting functions
 │   └── evaluate.py             # Metrics and plotting
 ├── notebooks/
-│   ├── create_notebooks.py     # Generates .ipynb files
 │   ├── 01_eda.ipynb            # Time series EDA
 │   └── 02_modeling.ipynb       # Model training and comparison
 └── results/
@@ -54,19 +52,14 @@ This project builds and compares three forecasting approaches on three years of 
 ## Quick Start
 
 ```bash
-# Generate synthetic data
-python data/generate_data.py
-
-# Generate notebooks
-python notebooks/create_notebooks.py
-
 # Run notebooks
+cd 02-demand-forecasting
 jupyter notebook notebooks/
 ```
 
 ## Data
 
-Synthetic daily retail sales data spanning 2021-01-01 to 2023-12-31 (1,095 days). The data generator produces realistic patterns including:
+Daily retail sales data spanning 2021-01-01 to 2023-12-31 (1,095 days) with realistic patterns including:
 
 - **Linear trend**: ~2% annual growth
 - **Weekly seasonality**: Weekend sales are ~1.3x weekday sales

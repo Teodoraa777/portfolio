@@ -35,6 +35,5 @@
 ## Notes
 
 - All monetary values are in USD.
-- Data is synthetically generated with seed=314 for reproducibility.
 - Customer-store relationships are many-to-one (each customer belongs to one store).
 - Orders reference both customer and store for denormalized querying.

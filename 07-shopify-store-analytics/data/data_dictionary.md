@@ -1,6 +1,6 @@
 # Data Dictionary
 
-Documentation for all datasets in the Shopify/WooCommerce Store Analytics project. All data is synthetically generated with `seed=999`.
+Documentation for all datasets in the Shopify/WooCommerce Store Analytics project.
 
 ---
 

@@ -66,11 +66,9 @@ Retail datasets frequently arrive with inconsistent formatting, missing values, 
 |   +-- pipeline_config.yaml    # Pipeline configuration
 |   +-- schema.yaml             # Expected schemas per file
 +-- data/
-|   +-- raw/
-|   |   +-- generate_messy_data.py  # Synthetic dirty data generator
+|   +-- raw/                    # Raw messy input files
 |   +-- processed/              # Cleaned output (generated)
 +-- notebooks/
-|   +-- create_notebooks.py     # Generates comparison notebook
 +-- pipeline/
 |   +-- __init__.py
 |   +-- extract.py              # DataExtractor
@@ -84,14 +82,12 @@ Retail datasets frequently arrive with inconsistent formatting, missing values, 
 ## Quick Start
 
 ```bash
-# 1. Generate raw messy data
-python data/raw/generate_messy_data.py
+cd 05-automated-data-pipeline
 
-# 2. Run the automated pipeline
+# 1. Run the automated pipeline
 python -m pipeline.orchestrator
 
-# 3. Generate the comparison notebook
-python notebooks/create_notebooks.py
+# 2. Explore the comparison notebook
 jupyter notebook notebooks/before_after_comparison.ipynb
 ```
 

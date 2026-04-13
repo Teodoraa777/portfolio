@@ -19,7 +19,6 @@ This project provides a comprehensive analytics platform for multi-store e-comme
 04-ecommerce-analytics-dashboard/
 ├── README.md
 ├── data/
-│   ├── generate_data.py        # Synthetic data generation (seed=314)
 │   ├── data_dictionary.md      # Field definitions and descriptions
 │   ├── stores.csv              # 420 stores
 │   ├── customers.csv           # 15,000 customers
@@ -33,7 +32,6 @@ This project provides a comprehensive analytics platform for multi-store e-comme
 ├── dashboard/
 │   └── app.py                  # Plotly Dash interactive dashboard
 ├── notebooks/
-│   ├── create_notebooks.py     # Notebook generator
 │   ├── 01_rfm_analysis.ipynb
 │   ├── 02_cohort_analysis.ipynb
 │   └── 03_clv_analysis.ipynb
@@ -48,7 +46,7 @@ This project provides a comprehensive analytics platform for multi-store e-comme
 | customers  | 15,000 | Customer profiles with acquisition channels      |
 | orders     | 60,000 | Transactions from Jan 2022 -- Dec 2024           |
 
-Data is synthetically generated with realistic distributions:
+Data characteristics:
 - Order amounts follow a lognormal distribution (mean ~$50)
 - Platform split: Shopify (60%), WooCommerce (40%)
 - Countries span 10 LATAM markets
@@ -57,14 +55,13 @@ Data is synthetically generated with realistic distributions:
 ## Setup
 
 ```bash
-# Generate synthetic data
-python data/generate_data.py
-
-# Generate analysis notebooks
-python notebooks/create_notebooks.py
+cd 04-ecommerce-analytics-dashboard
 
 # Launch dashboard
 python dashboard/app.py
+
+# Or explore notebooks
+jupyter notebook notebooks/
 ```
 
 The dashboard will be available at `http://localhost:8050`.

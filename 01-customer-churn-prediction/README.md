@@ -19,7 +19,12 @@ Customer churn is one of the largest revenue risks in subscription-based industr
 
 ## Dataset
 
-Synthetic telecom dataset modeled after the [Kaggle Telco Customer Churn](https://www.kaggle.com/blastchar/telco-customer-churn) dataset. Generated with realistic statistical relationships between features and the churn target.
+[Telco Customer Churn](https://www.kaggle.com/blastchar/telco-customer-churn) dataset from Kaggle (by BlastChar). Downloaded via `kagglehub`:
+
+```python
+import kagglehub
+path = kagglehub.dataset_download("blastchar/telco-customer-churn")
+```
 
 | Property | Value |
 |----------|-------|
@@ -27,12 +32,6 @@ Synthetic telecom dataset modeled after the [Kaggle Telco Customer Churn](https:
 | Features | 20 |
 | Target | `Churn` (binary) |
 | Churn rate | ~26.5% |
-
-To generate the dataset:
-
-```bash
-python data/generate_data.py
-```
 
 ## Methodology
 
@@ -73,9 +72,8 @@ Raw Data --> EDA --> Feature Engineering --> Model Training --> Evaluation --> S
 01-customer-churn-prediction/
 ├── README.md
 ├── data/
-│   ├── generate_data.py        # Synthetic data generator
 │   ├── data_dictionary.md      # Column descriptions
-│   └── telco_churn.csv         # Generated dataset (after running generator)
+│   └── telco_churn.csv         # Kaggle dataset (blastchar/telco-customer-churn)
 ├── notebooks/
 │   ├── 01_eda.ipynb            # Exploratory data analysis
 │   └── 02_modeling.ipynb       # Model training and evaluation
@@ -97,11 +95,12 @@ Raw Data --> EDA --> Feature Engineering --> Model Training --> Evaluation --> S
 pip install pandas numpy scikit-learn xgboost shap matplotlib seaborn nbformat
 ```
 
-### 1. Generate the dataset
+### 1. Download the dataset
 
-```bash
-cd 01-customer-churn-prediction
-python data/generate_data.py
+```python
+import kagglehub
+path = kagglehub.dataset_download("blastchar/telco-customer-churn")
+# Copy WA_Fn-UseC_-Telco-Customers-Churn.csv to data/telco_churn.csv
 ```
 
 ### 2. Run the notebooks

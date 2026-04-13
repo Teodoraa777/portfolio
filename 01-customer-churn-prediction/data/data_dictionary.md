@@ -5,6 +5,7 @@
 | Property | Value |
 |----------|-------|
 | File | `telco_churn.csv` |
+| Source | [Kaggle: blastchar/telco-customer-churn](https://www.kaggle.com/blastchar/telco-customer-churn) |
 | Rows | 7,043 |
 | Columns | 21 |
 | Target variable | `Churn` |

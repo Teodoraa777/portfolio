@@ -34,13 +34,21 @@ def load_and_clean(path: str | None = None) -> pd.DataFrame:
 
     # TotalCharges may have blanks for new customers
     df["TotalCharges"] = pd.to_numeric(df["TotalCharges"], errors="coerce")
-    df["TotalCharges"].fillna(df["TotalCharges"].median(), inplace=True)
+    df["TotalCharges"] = df["TotalCharges"].fillna(df["TotalCharges"].median())
 
     # Encode target
     df[TARGET_COL] = df[TARGET_COL].map({"Yes": 1, "No": 0})
 
     # Convert SeniorCitizen to string categorical for uniform encoding later
     df["SeniorCitizen"] = df["SeniorCitizen"].astype(str)
+
+    # Fill any remaining NaNs: median for numerics, mode for categoricals
+    for col in df.columns:
+        if df[col].isna().any():
+            if df[col].dtype == object:
+                df[col] = df[col].fillna(df[col].mode()[0])
+            else:
+                df[col] = df[col].fillna(df[col].median())
 
     return df
 
@@ -75,7 +83,7 @@ def create_interaction_features(df: pd.DataFrame) -> pd.DataFrame:
 
     df["tenure_x_monthly"] = df["tenure"] * df["MonthlyCharges"]
 
-    df["charge_per_month_tenure"] = df["MonthlyCharges"] / np.log1p(df["tenure"])
+    df["charge_per_month_tenure"] = df["MonthlyCharges"] / (np.log1p(df["tenure"]) + 1e-9)
 
     df["is_new_customer"] = (df["tenure"] <= 6).astype(int)
 
@@ -118,7 +126,11 @@ def split_data(
         derived = ["tenure_x_monthly", "charge_per_month_tenure"]
         num_cols += [c for c in derived if c in X_train.columns]
 
-        X_train[num_cols] = scaler.fit_transform(X_train[num_cols])
-        X_test[num_cols] = scaler.transform(X_test[num_cols])
+        X_train = X_train.copy()
+        X_test = X_test.copy()
+        X_train[num_cols] = X_train[num_cols].astype(float)
+        X_test[num_cols] = X_test[num_cols].astype(float)
+        X_train.loc[:, num_cols] = scaler.fit_transform(X_train[num_cols])
+        X_test.loc[:, num_cols] = scaler.transform(X_test[num_cols])
 
     return X_train, X_test, y_train, y_test

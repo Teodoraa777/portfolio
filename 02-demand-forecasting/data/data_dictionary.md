@@ -11,5 +11,4 @@
 
 - **Rows**: 1,095 (3 full years: 2021-01-01 to 2023-12-31)
 - **Granularity**: Daily, single-store aggregate
-- **Source**: Synthetically generated with seed=123
 - **Missing values**: None

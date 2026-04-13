@@ -44,7 +44,7 @@ class DataTransformer:
                 continue
             original_nulls = df[col].isnull().sum()
             # Try multiple common formats via dayfirst permutations
-            parsed = pd.to_datetime(df[col], infer_datetime_format=True, errors="coerce")
+            parsed = pd.to_datetime(df[col], errors="coerce")
             df[col] = parsed.dt.strftime(target_format)
             # Replace NaT-formatted strings back to NaN
             df[col] = df[col].replace("NaT", np.nan)
