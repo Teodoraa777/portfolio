@@ -28,6 +28,10 @@ desktop.ini
 *.sqlite
 *.db
 
+# Generated outputs (notebooks results, processed data)
+*/results/*.ipynb
+*/data/processed/
+
 # Environment
 .env
 *.log
